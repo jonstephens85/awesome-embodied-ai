@@ -2,9 +2,9 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-11-29 22:29 UTC
+**Last updated:** 2026-11-30 03:01 UTC
 
-**Papers shown:** 15 (relevance ≥ 2, last 7 days)
+**Papers shown:** 13 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
 
@@ -362,41 +362,6 @@ Code: https://github.com/shawnliang420/PAVE
 
 ---
 
-### [Ego-HMB: Human Motion Bridging from Egocentric Images via A Motion Bridge Diffusion Model](https://arxiv.org/abs/2611.29218)
-
-**Authors:** Gaoge Han, Yongkang Cheng, Shaoli Huang, Jing Zhang, Mingming Gong et al. (7 authors)
-
-**Published:** 2026-11-22 | **Categories:** cs.CV, cs.AI | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "egocentric human" in abstract; code repo
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.29218) | [PDF](https://arxiv.org/pdf/2611.29218) | [Code](https://github.com/gaogehan/Ego-HMB)
-
-<details>
-<summary>Abstract</summary>
-
-We introduce Egocentric Human Motion Bridging, a task that generates a coherent 3D human motion sequence from two endpoint egocentric images. Unlike conventional motion in-betweening, which requires structured 3D endpoint poses, this setting uses raw first-person observations available from wearable devices in VR/AR and robotics. It presents challenges due to viewpoint variations, partial body visibility, and temporal ambiguity under cross-modal endpoint constraints. To address these challenges, we propose Ego-HMB, a unified diffusion-based framework that learns endpoint pose estimation and te...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Ego-HMB: Human Motion Bridging from Egocentric Images via A Motion Bridge Diffusion Model
-
-We introduce Egocentric Human Motion Bridging, a task that generates a coherent 3D human motion sequence from two endpoint egocentric images.
-
-arXiv: https://arxiv.org/abs/2611.29218
-Code: https://github.com/gaogehan/Ego-HMB
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
 ### [Ego2Real: Learning Bimanual Dexterous Manipulation from Egocentric Visuo-Tactile Demonstrations](https://arxiv.org/abs/2611.32101)
 
 **Authors:** Ange Bao, Haishan Zhang, Lingzi Xie, Shuang Li, Pei Zhao et al. (7 authors)
@@ -491,40 +456,6 @@ LiteSTAR: Low-Rank Channel Modulation for Temporally Consistent CVD Video Compen
 Color Vision Deficiency (CVD) affects a large population worldwide, yet practical recoloring must run continuously on-device.
 
 arXiv: https://arxiv.org/abs/2611.32140
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [HandiVid: A High-Quality Dataset for Hand-Driven Interactive Video Generation](https://arxiv.org/abs/2611.29693)
-
-**Authors:** Chaoyang Zhang, Shaohao Rui, Xiaofeng Mao, Yuanxun Xu, Haoyuan Xia et al. (8 authors)
-
-**Published:** 2026-11-22 | **Categories:** cs.CV, cs.AI | **Relevance:** ★☆☆☆☆
-
-**Why surfaced:** "egocentric video" in abstract
-
-**Links:** [arXiv](https://arxiv.org/abs/2611.29693) | [PDF](https://arxiv.org/pdf/2611.29693)
-
-<details>
-<summary>Abstract</summary>
-
-Hand-driven egocentric interactive video generation aims to generate dynamic scenes with realistic interaction responses conditioned on hand movements and camera motion. However, existing egocentric video datasets struggle to provide scene diversity, meaningful hand-object interactions, and reliable motion annotations simultaneously. To address these limitations, we introduce HandiVid, a high-quality dataset comprising 200K curated and annotated egocentric interaction video clips for hand-driven interactive video generation. We develop a unified data processing pipeline that integrates public...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-HandiVid: A High-Quality Dataset for Hand-Driven Interactive Video Generation
-
-Hand-driven egocentric interactive video generation aims to generate dynamic scenes with realistic interaction responses conditioned on hand movements and camera motion.
-
-arXiv: https://arxiv.org/abs/2611.29693
 
 #egocentric #robotlearning
 ```

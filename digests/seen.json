@@ -13157,7 +13157,7 @@
   },
   "2611.31715": {
     "first_seen": "2026-11-25",
-    "title": "Sparks of Weight-Space Programming for Robot Foundation Models",
+    "title": "Weight-Space Programming for Targeted Repair of Robot Foundation Models",
     "topics": [
       "vla"
     ]
@@ -13937,6 +13937,76 @@
     "title": "Tracking Any Point with Agentic Visual Reasoning",
     "topics": [
       "egocentric_data"
+    ]
+  },
+  "2611.35062": {
+    "first_seen": "2026-11-30",
+    "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2611.35161": {
+    "first_seen": "2026-11-30",
+    "title": "What Transfers from Judging Grasps? Graded Action Assessment as Pre-Training for Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2611.35176": {
+    "first_seen": "2026-11-30",
+    "title": "Predicting Pulse Responses in Water Radiolysis with Compact World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2611.35226": {
+    "first_seen": "2026-11-30",
+    "title": "Counterfactual Debugging the World Model Transfer Gap",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2611.35251": {
+    "first_seen": "2026-11-30",
+    "title": "A World Model for Assembly Sequence Planning",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2611.35314": {
+    "first_seen": "2026-11-30",
+    "title": "ZenAttention: 4-bit Attention Directly on a Quantized KV Cache for Streaming Video Diffusion",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2611.35375": {
+    "first_seen": "2026-11-30",
+    "title": "VideoCoS: When Do Executable World States Help Video Reasoning and Generation?",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2611.35392": {
+    "first_seen": "2026-11-30",
+    "title": "Benchmarking Without Teaching: Unlearnable Robotic Demonstrations for Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2611.35507": {
+    "first_seen": "2026-11-30",
+    "title": "SteerUMI: Robot-Free Human-in-the-Loop Post-Training on Distributed UMI Devices",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2611.36088": {
+    "first_seen": "2026-11-30",
+    "title": "LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction",
+    "topics": [
+      "world_models"
     ]
   }
 }

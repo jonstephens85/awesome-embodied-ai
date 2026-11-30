@@ -2,9 +2,9 @@
 
 Papers on world models for robotics, video prediction, interactive simulation, and planning.
 
-**Last updated:** 2026-11-29 22:29 UTC
+**Last updated:** 2026-11-30 03:01 UTC
 
-**Papers shown:** 78 (relevance ≥ 2, last 7 days)
+**Papers shown:** 75 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
 
@@ -82,77 +82,6 @@ Code: https://github.com/syed-nazmus-sakib/graph-anchors
 
 ---
 
-### [JEPA-Shield: Safe Diffusion Planning with Latent World Models via Conformal Shielding](https://arxiv.org/abs/2611.29609)
-
-**Authors:** Taekyung Kim, Ege Yuceel, Steven Hong, Georgios Fainekos, Dimitra Panagou et al. (6 authors)
-
-**Published:** 2026-11-22 | **Categories:** cs.RO, cs.AI | **Relevance:** ★★★★☆
-
-**Why surfaced:** "world model" in title; project page; robotics / embodied focus
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.29609) | [PDF](https://arxiv.org/pdf/2611.29609) | [Project Page](https://www.taekyung.me/jepa-shield)
-
-<details>
-<summary>Abstract</summary>
-
-Latent world models enable planning from images, but their predictions do not directly establish whether a robot will satisfy physical constraints. We present JEPA-Shield, which connects a frozen action-conditioned Joint-Embedding Predictive Architecture (JEPA) world model to task-space safety enforcement. Two downstream models predict relative motion from imagined latent rollouts and decode unsafe geometry from the current image. Split conformal prediction turns end-to-end motion-prediction errors into multi-horizon uncertainty tubes. A backup-based shield checks these tubes against physical...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-JEPA-Shield: Safe Diffusion Planning with Latent World Models via Conformal Shielding
-
-Latent world models enable planning from images, but their predictions do not directly establish whether a robot will satisfy physical constraints.
-
-arXiv: https://arxiv.org/abs/2611.29609
-Project page: https://www.taekyung.me/jepa-shield
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
-### [DriveOddsBench: Are Driving Video World Models Aligned with Real-World Odds?](https://arxiv.org/abs/2611.29275)
-
-**Authors:** Jiaxi Liu, Keshu Wu, Bin Ran, Xiaopeng Li
-
-**Published:** 2026-11-22 | **Categories:** cs.CV, cs.AI, cs.LG | **Relevance:** ★★★★☆
-
-**Why surfaced:** "world model" in title; project page; code repo
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.29275) | [PDF](https://arxiv.org/pdf/2611.29275) | [Project Page](https://hhjj233.github.io/DriveOddsBench-page/) | [Code](https://github.com/hhjj233/DriveOddsBench)
-
-<details>
-<summary>Abstract</summary>
-
-Video world models predict how a scene will evolve, and their sampled futures are increasingly used in place of the real one, from planning to simulation. These uses assume that the samples are aligned with real-world odds, with each future appearing among them as often as it would follow the same history in reality, yet current evaluations only score how real each sample looks. Testing this assumption on real driving data is hard for three reasons. Each recorded history has only one real future, so the true probabilities are unknown. Physical quantities must be read from video, where reading...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-DriveOddsBench: Are Driving Video World Models Aligned with Real-World Odds?
-
-Video world models predict how a scene will evolve, and their sampled futures are increasingly used in place of the real one, from planning to simulation.
-
-arXiv: https://arxiv.org/abs/2611.29275
-Project page: https://hhjj233.github.io/DriveOddsBench-page/
-Code: https://github.com/hhjj233/DriveOddsBench
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
 ### [SPAR: Self-Referenced World-Model Rewards for Physical Alignment in Video Generation](https://arxiv.org/abs/2611.31958)
 
 **Authors:** Junyi Zhang, Qichao Wang, Wenzhe Qian, Yuanchuan Wang, Min Zhang
@@ -216,6 +145,41 @@ Write, Evolve, Read: Streaming Cameras into a Persistent World State for 4D Occu
 arXiv: https://arxiv.org/abs/2611.30573
 Project page: https://wangzian828.github.io/PersistWorld
 Code: https://github.com/wangzian828/PersistWorld
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [A World Model for Assembly Sequence Planning](https://arxiv.org/abs/2611.35251)
+
+**Authors:** Xilun Chen, Roozbeh Mottaghi
+
+**Published:** 2026-11-25 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "world model" in title; project page; robotics / embodied focus
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.35251) | [PDF](https://arxiv.org/pdf/2611.35251) | [Project Page](https://assembly-world-model.github.io/)
+
+<details>
+<summary>Abstract</summary>
+
+This paper proposes a world model for planning assembly sequences for LEGO structures. The model predicts placement feasibility by looking ahead in a learned latent space, without invoking a physical simulator inside the look-ahead search. The primary technical challenge lies in judging whether committing to a placement leaves the remaining structure buildable, which requires reasoning over future steps. To address this, we represent the assembly with a multi-granularity heterogeneous graph, in which a master node aggregates the overall geometry of the assembled structure as a set of anchor to...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+A World Model for Assembly Sequence Planning
+
+This paper proposes a world model for planning assembly sequences for LEGO structures.
+
+arXiv: https://arxiv.org/abs/2611.35251
+Project page: https://assembly-world-model.github.io/
 
 #worldmodels #robotics
 ```
@@ -602,6 +566,76 @@ As AI models evolve from text and vision to physical agents, embodied AI faces a
 
 arXiv: https://arxiv.org/abs/2611.30004
 Code: https://github.com/INKSIR/Envtrap
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [Predicting Pulse Responses in Water Radiolysis with Compact World Models](https://arxiv.org/abs/2611.35176)
+
+**Authors:** Humza Nusrat, Omar Nusrat
+
+**Published:** 2026-11-25 | **Categories:** physics.chem-ph, cs.AI, cs.CE | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in title; code repo
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.35176) | [PDF](https://arxiv.org/pdf/2611.35176) | [Code](https://github.com/hnusrat1/water-radiolysis-world-models)
+
+<details>
+<summary>Abstract</summary>
+
+A world model that compresses a particle cloud must retain enough geometry to predict its response to an intervention. We tested which geometry transfers when the energy of a radiation track or the timing of a later molecular pulse changes. We trained at 200 eV per electron and predicted the change in seven species counts at 20 ns against repeated Geant4-DNA simulations of water radiolysis. At 400 eV, a model retaining each species' center and spread (600 bytes per branch, 4,377 weights) had 57% lower normalized mean squared error (NMSE) than equivariant pooling with C64 (608 bytes, 64,517 wei...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Predicting Pulse Responses in Water Radiolysis with Compact World Models
+
+A world model that compresses a particle cloud must retain enough geometry to predict its response to an intervention.
+
+arXiv: https://arxiv.org/abs/2611.35176
+Code: https://github.com/hnusrat1/water-radiolysis-world-models
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [Toward Social World Models: Emergent Stories and Playable Cinematic Worlds](https://arxiv.org/abs/2611.35062)
+
+**Authors:** Zoooo Team, Zeyu Zhang, Xianghao Kong, Songlin Yang, Longji Huang et al. (15 authors)
+
+**Published:** 2026-11-25 | **Categories:** cs.AI | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in title; project page
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.35062) | [PDF](https://arxiv.org/pdf/2611.35062) | [Project Page](https://research.zoooo.ai/Zoooo-WM)
+
+<details>
+<summary>Abstract</summary>
+
+We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and influence. Realizing this vision requires preserving the social causes and consequences that connect events, relationships, and user actions over time. We present Zoooo-WM, a step toward this vision built around three key capabilities: long-horizon social evolution, explicit state control, and multi-agent interaction. These capabilities support continuously unfolding social histories...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Toward Social World Models: Emergent Stories and Playable Cinematic Worlds
+
+We envision social world models that sustain persistent, evolving virtual societies, where autonomous characters accumulate experiences, develop relationships, and create stories that people can watch, enter, and infl...
+
+arXiv: https://arxiv.org/abs/2611.35062
+Project page: https://research.zoooo.ai/Zoooo-WM
 
 #worldmodels #robotics
 ```
@@ -1162,20 +1196,20 @@ arXiv: https://arxiv.org/abs/2611.30064
 
 ---
 
-### [CarlHOI: Counterfactual Predictive Imagination for Generalizable Multi-Humanoid Object Interaction under Constrained Environments](https://arxiv.org/abs/2611.29749)
+### [VideoCoS: When Do Executable World States Help Video Reasoning and Generation?](https://arxiv.org/abs/2611.35375)
 
-**Authors:** Wenjie Lin, Jin Wei-Kocsis
+**Authors:** Shoubin Yu, Daeun Lee, Zun Wang, Han Lin, Yue Zhang et al. (6 authors)
 
-**Published:** 2026-11-22 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
+**Published:** 2026-11-26 | **Categories:** cs.CV, cs.AI | **Relevance:** ★★☆☆☆
 
 **Why surfaced:** "world model" in abstract; project page
 
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.29749) | [PDF](https://arxiv.org/pdf/2611.29749) | [Project Page](https://carlhoi.github.io)
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.35375) | [PDF](https://arxiv.org/pdf/2611.35375) | [Project Page](https://videocos.github.io/)
 
 <details>
 <summary>Abstract</summary>
 
-Recent advances in physics-based humanoid control enable teams of varying sizes to coordinate their movements and cooperatively transport shared objects. However, adapting learned cooperative behaviors to unseen environmental constraints remains challenging, particularly when obstacles require coordinated detours and changes in team configuration. We propose CarlHOI, a counterfactual predictive imagination framework built upon a counterfactual-anchored relational latent world model (CarlWM) for human-object interaction (HOI), enabling multi-humanoid teams to adapt to unseen environmental const...
+Video reasoning and generation often depend on the underlying world state, e.g., scene entities, their spatial layouts, and object and camera motion. We investigate whether and when representing this state as an executable program improves video reasoning, generation, and embodied planning. We introduce a unified read-write formulation that casts reasoning as state queries and generation as state edits, alongside Video Reasoning and Generation via Code States (VideoCoS), a decoupled agentic framework operating via Blender code. A perception-grounded codification agent first reconstructs a reus...
 
 </details>
 
@@ -1183,12 +1217,47 @@ Recent advances in physics-based humanoid control enable teams of varying sizes 
 <summary>Share</summary>
 
 ```
-CarlHOI: Counterfactual Predictive Imagination for Generalizable Multi-Humanoid Object Interaction under Constrained Environments
+VideoCoS: When Do Executable World States Help Video Reasoning and Generation?
 
-Recent advances in physics-based humanoid control enable teams of varying sizes to coordinate their movements and cooperatively transport shared objects.
+Video reasoning and generation often depend on the underlying world state, e.g., scene entities, their spatial layouts, and object and camera motion.
 
-arXiv: https://arxiv.org/abs/2611.29749
-Project page: https://carlhoi.github.io
+arXiv: https://arxiv.org/abs/2611.35375
+Project page: https://videocos.github.io/
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [ZenAttention: 4-bit Attention Directly on a Quantized KV Cache for Streaming Video Diffusion](https://arxiv.org/abs/2611.35314)
+
+**Authors:** Yingwei Song, Tony Zhu, Kelly Peng, Yuan Gao, Huanrui Yang
+
+**Published:** 2026-11-25 | **Categories:** cs.CV, cs.LG | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in abstract; code repo
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.35314) | [PDF](https://arxiv.org/pdf/2611.35314) | [Code](https://github.com/wrencanfly/ZenAttention)
+
+<details>
+<summary>Abstract</summary>
+
+In long-video generation, streaming video diffusion models spend up to 58% of denoising time attending to a key-value (KV) cache of past frames at every step. Keeping both the cache and the attention computation in 4-bit precision would save substantial memory and time, yet existing methods achieve only one of the two: FP4 attention requantizes a bf16 cache at every call and loses 4-28% of high-frequency latent detail in streaming rollouts, whereas 4-bit KV caches dequantize back to bf16 before attention. We trace the quality drop of 4-bit attention on a cache to two causes: FP4 attention erro...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+ZenAttention: 4-bit Attention Directly on a Quantized KV Cache for Streaming Video Diffusion
+
+In long-video generation, streaming video diffusion models spend up to 58% of denoising time attending to a key-value (KV) cache of past frames at every step.
+
+arXiv: https://arxiv.org/abs/2611.35314
+Code: https://github.com/wrencanfly/ZenAttention
 
 #worldmodels #robotics
 ```
@@ -1325,40 +1394,6 @@ Zhengrong: World Models with Pole-Based Action-Response Factorization for Direct
 Direct visual world models predict the effects of candidate action sequences without recursive latent rollout, yet they leave the temporal structure of action effects unspecified.
 
 arXiv: https://arxiv.org/abs/2611.30666
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
-### [SilentWAM: Planning in the Masked State of a Diffusion World Model](https://arxiv.org/abs/2611.29125)
-
-**Authors:** Ziyu Zhao, Casey Sun, Zeyu Wang, Shicong Ma, Emily T Zhang et al. (6 authors)
-
-**Published:** 2026-11-22 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "world model" in title; robotics / embodied focus
-
-**Links:** [arXiv](https://arxiv.org/abs/2611.29125) | [PDF](https://arxiv.org/pdf/2611.29125)
-
-<details>
-<summary>Abstract</summary>
-
-World-action models learn from future prediction, but accessing their future representations directly at test time can require costly frame generation. Methods that generate future frames before planning incur additional forward passes, while future co-training methods omit explicit future predictions at inference. We introduce \method, a planner that reads the hidden states of masked future tokens without decoding future frames. We pretrain MMaDA-Parallel-M on driving video using frame-level masked world modeling, which predicts a masked suffix of future frames and explicitly includes inputs...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-SilentWAM: Planning in the Masked State of a Diffusion World Model
-
-World-action models learn from future prediction, but accessing their future representations directly at test time can require costly frame generation.
-
-arXiv: https://arxiv.org/abs/2611.29125
 
 #worldmodels #robotics
 ```
@@ -1607,20 +1642,20 @@ arXiv: https://arxiv.org/abs/2611.30022
 
 ---
 
-### [Dynamics Forcing: Mitigating Error Accumulation in Causal Video World Models](https://arxiv.org/abs/2611.29839)
+### [LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction](https://arxiv.org/abs/2611.36088)
 
-**Authors:** Xin Zhou, Cong Miao
+**Authors:** Jiaming Wang, Yufei Chen, Jiangtao Wu, Zhiqi Bai, Ziming Pan et al. (14 authors)
 
-**Published:** 2026-11-22 | **Categories:** cs.CV, cs.AI, cs.RO | **Relevance:** ★★☆☆☆
+**Published:** 2026-11-26 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "world model" in title
+**Why surfaced:** "world model" in abstract; 2 distinct keyword hits
 
-**Links:** [arXiv](https://arxiv.org/abs/2611.29839) | [PDF](https://arxiv.org/pdf/2611.29839)
+**Links:** [arXiv](https://arxiv.org/abs/2611.36088) | [PDF](https://arxiv.org/pdf/2611.36088)
 
 <details>
 <summary>Abstract</summary>
 
-Causal video world models generate block by block from their own previous outputs. Small errors in early blocks are fed back as history and grow until the scene and the robot fall apart. Teacher forcing trains on clean ground-truth history, so the model never sees the history it will actually condition on, and it also finds a shortcut: copying the previous frame instead of predicting how the scene changes. We present Dynamics Forcing, a training scheme that keeps real video as the only supervision and reshapes how history is presented. History is perturbed in three ways: random noising, self-r...
+Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. Two task suites evaluate sustained control and revisit memory through combined inputs, repeated changes in control, and six families of trajectories with delayed and repeated revisits. We combine automatic visual and motion measurements with checklists tailored to each scene to assess visual quality, temporal consistency, revisit retention, physical a...
 
 </details>
 
@@ -1628,11 +1663,11 @@ Causal video world models generate block by block from their own previous output
 <summary>Share</summary>
 
 ```
-Dynamics Forcing: Mitigating Error Accumulation in Causal Video World Models
+LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction
 
-Causal video world models generate block by block from their own previous outputs.
+Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use.
 
-arXiv: https://arxiv.org/abs/2611.29839
+arXiv: https://arxiv.org/abs/2611.36088
 
 #worldmodels #robotics
 ```
@@ -1641,20 +1676,20 @@ arXiv: https://arxiv.org/abs/2611.29839
 
 ---
 
-### [What Test-Time Training Corrects in Latent World Models? A Slow-Fast Approach](https://arxiv.org/abs/2611.29453)
+### [Counterfactual Debugging the World Model Transfer Gap](https://arxiv.org/abs/2611.35226)
 
-**Authors:** Shuaicheng Niu, Guohao Chen, Kevin Z. Shen, Yunbei Zhang, Peilin Zhao et al. (7 authors)
+**Authors:** Mingxuan Li, Kai-Zhan Lee, Michael Dennis, Elias Bareinboim
 
-**Published:** 2026-11-22 | **Categories:** cs.RO, cs.LG | **Relevance:** ★★☆☆☆
+**Published:** 2026-11-25 | **Categories:** cs.LG, cs.AI | **Relevance:** ★★☆☆☆
 
 **Why surfaced:** "world model" in title
 
-**Links:** [arXiv](https://arxiv.org/abs/2611.29453) | [PDF](https://arxiv.org/pdf/2611.29453)
+**Links:** [arXiv](https://arxiv.org/abs/2611.35226) | [PDF](https://arxiv.org/pdf/2611.35226)
 
 <details>
 <summary>Abstract</summary>
 
-Latent world models plan toward a goal by predicting the outcomes of candidate actions, but under the distribution shift, prediction errors can lead the planner astray. Test-time training using executed actions helps, yet what it corrects and whether its updates should persist across episodes remains unclear. We address both by analyzing the world model's prediction error. On PushObj, an object-pushing task, we probe multiple actions from the same state and decompose the error into an offset shared across actions and an action-dependent component. The offset effectively shifts the planner's go...
+Policies achieving strong performance in simulators or learned world models can fail when deployed into the real environment. While there must be environmental differences that account for these failures, not all differences are equally responsible. A benign error of irrelevant visual details may co-exist with a failure to predict a single critical transition causing an inevitable catastrophic failure. In this paper, we introduce counterfactual debugging as an approach for world model transfer gap attribution to identify the time steps whose transition or reward errors are causally responsible...
 
 </details>
 
@@ -1662,11 +1697,11 @@ Latent world models plan toward a goal by predicting the outcomes of candidate a
 <summary>Share</summary>
 
 ```
-What Test-Time Training Corrects in Latent World Models? A Slow-Fast Approach
+Counterfactual Debugging the World Model Transfer Gap
 
-Latent world models plan toward a goal by predicting the outcomes of candidate actions, but under the distribution shift, prediction errors can lead the planner astray.
+Policies achieving strong performance in simulators or learned world models can fail when deployed into the real environment.
 
-arXiv: https://arxiv.org/abs/2611.29453
+arXiv: https://arxiv.org/abs/2611.35226
 
 #worldmodels #robotics
 ```
@@ -2287,74 +2322,6 @@ arXiv: https://arxiv.org/abs/2611.29856
 
 ---
 
-### [What Should World Models Plan Over? Learning Geometry-Aligned Representations of Body Motion](https://arxiv.org/abs/2611.29759)
-
-**Authors:** Renhao Zhang, Abhranil Chandra, Bruno Castro da Silva
-
-**Published:** 2026-11-22 | **Categories:** cs.LG | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "world model" in title
-
-**Links:** [arXiv](https://arxiv.org/abs/2611.29759) | [PDF](https://arxiv.org/pdf/2611.29759)
-
-<details>
-<summary>Abstract</summary>
-
-We introduce MotionPort, which learns low-dimensional latent representations of body motion for accurate dynamics prediction and effective long-horizon planning. Existing world-model planners often search over action representations learned for prediction, yet we show that predictive accuracy alone does not ensure that optimization can discover successful trajectories. MotionPort addresses this mismatch by representing body trajectories rather than action chunks and organizing the search space by motion similarity, helping predicted improvements translate into successful execution. Without fin...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-What Should World Models Plan Over? Learning Geometry-Aligned Representations of Body Motion
-
-We introduce MotionPort, which learns low-dimensional latent representations of body motion for accurate dynamics prediction and effective long-horizon planning.
-
-arXiv: https://arxiv.org/abs/2611.29759
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
-### [RadioWorld: Transferring World Models to Radio-Frequency Radiance Fields](https://arxiv.org/abs/2611.29282)
-
-**Authors:** Hu Zhou, Jiazhou Zhou, Shuowen Zhang, Ying-Chang Liang, Liang Liu
-
-**Published:** 2026-11-22 | **Categories:** cs.CV, cs.NI, eess.SP | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "world model" in title
-
-**Links:** [arXiv](https://arxiv.org/abs/2611.29282) | [PDF](https://arxiv.org/pdf/2611.29282)
-
-<details>
-<summary>Abstract</summary>
-
-Electromagnetic (EM) wave propagation in the physical world constitutes a Radio-Frequency (RF) radiance field, providing rich information for 6G communication and sensing. However, existing neural RF field methods suffer from three fundamental limitations: (1) they predominantly rely on per-scene optimization and cannot generalize to unseen scenes; (2) they require costly reference RF measurements in each target scene; and (3) they degrade severely when extrapolating beyond the vicinity of reference measurements. To overcome these limitations, we present RadioWorld, a general framework that ad...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-RadioWorld: Transferring World Models to Radio-Frequency Radiance Fields
-
-Electromagnetic (EM) wave propagation in the physical world constitutes a Radio-Frequency (RF) radiance field, providing rich information for 6G communication and sensing.
-
-arXiv: https://arxiv.org/abs/2611.29282
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
 ### [A Simple Yet Effective Agent for Open-World Aerial Object Search](https://arxiv.org/abs/2611.34115)
 
 **Authors:** Jitai Hao, Liangxing Yang, Zhenyang Li, Fan Liu, Qiang Huang et al. (6 authors)
@@ -2619,74 +2586,6 @@ ActField: Learning Action Effects as Continuous-Time Latent Dynamics
 Learning how actions change visual states is essential for prediction and decision-making in embodied tasks.
 
 arXiv: https://arxiv.org/abs/2611.30659
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
-### [From States to Dynamics: Detecting Rule Violations in OthelloGPT](https://arxiv.org/abs/2611.29715)
-
-**Authors:** David L. Cao, Sai Sumedh R. Hindupur, Demba Ba
-
-**Published:** 2026-11-22 | **Categories:** cs.LG | **Relevance:** ★☆☆☆☆
-
-**Why surfaced:** "world model" in abstract
-
-**Links:** [arXiv](https://arxiv.org/abs/2611.29715) | [PDF](https://arxiv.org/pdf/2611.29715)
-
-<details>
-<summary>Abstract</summary>
-
-Sequence models trained on game moves have been shown to encode world models, with structured linear probes revealing the underlying game states. World models, however, are inherently dynamic: in deterministic board games, a set of rules constrain how states evolve over time. We therefore ask if and how OthelloGPT, a transformer trained only on Othello move sequences, manifests the rules of the game in its activation space. We divide the rules of Othello, and symmetrically their violations, into three classes: placing a disc on an empty square (R1), flanking an opponent's disc (R2), and moving...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-From States to Dynamics: Detecting Rule Violations in OthelloGPT
-
-Sequence models trained on game moves have been shown to encode world models, with structured linear probes revealing the underlying game states.
-
-arXiv: https://arxiv.org/abs/2611.29715
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
-### [ClothCast: Generative Cloth World Modeling under Partial Observability](https://arxiv.org/abs/2611.29369)
-
-**Authors:** Yushen Hu, Yilong Song, Zhen Zhou, Apurv Kushwaha, Harshvardhan Chandirasekar et al. (6 authors)
-
-**Published:** 2026-11-22 | **Categories:** cs.CV | **Relevance:** ★☆☆☆☆
-
-**Why surfaced:** "world model" in abstract
-
-**Links:** [arXiv](https://arxiv.org/abs/2611.29369) | [PDF](https://arxiv.org/pdf/2611.29369)
-
-<details>
-<summary>Abstract</summary>
-
-World models support robotic manipulation by predicting how the scene evolves under a planned action. For garments this prediction is notoriously difficult: deformations are complex, and self-occlusion leaves much of the cloth unobserved. Planned gripper trajectories provide a useful motion prior because cloth held by a gripper moves with it, while the remaining deformation must be predicted. We introduce ClothCast, a world model that applies this prior to the cloth's points and learns the residual motion. ClothCast takes one RGB-D observation, the camera pose, the robot's own model and the pl...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-ClothCast: Generative Cloth World Modeling under Partial Observability
-
-World models support robotic manipulation by predicting how the scene evolves under a planned action.
-
-arXiv: https://arxiv.org/abs/2611.29369
 
 #worldmodels #robotics
 ```
