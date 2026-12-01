@@ -2,30 +2,30 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-11-30 03:01 UTC
+**Last updated:** 2026-12-01 06:26 UTC
 
-**Papers shown:** 13 (relevance ≥ 2, last 7 days)
+**Papers shown:** 24 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
 
 ---
 
-### [World Models as Native Latent Action Models](https://arxiv.org/abs/2611.30898)
+### [Demo2Skill: Equipping Robo-Use Agents with Dexterous Skills through Demonstration and Simulation](https://arxiv.org/abs/2611.39453)
 
-**Authors:** Qinyue Li, Weijie Qiao, Qingyi Tao, Zerui Gong, Zhe Yang et al. (10 authors)
+**Authors:** Zijian Xiao, Jinkun Hao, Yibin Liu, Zipeng Ye, Zilin Zhou et al. (8 authors)
 
-**Published:** 2026-11-23 | **Categories:** cs.CV, cs.LG, cs.RO | **Relevance:** ★★★☆☆
+**Published:** 2026-11-29 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
 
-**Why surfaced:** "world model" in title; project page
+**Why surfaced:** "egocentric human" in abstract; 2 distinct keyword hits; project page; posted in last 2 days
 
-**Also relevant to:** Vision-Language-Action Models, World Models
+**Also relevant to:** Vision-Language-Action Models
 
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.30898) | [PDF](https://arxiv.org/pdf/2611.30898) | [Project Page](https://pawteam-eai.github.io/native-lam/)
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.39453) | [PDF](https://arxiv.org/pdf/2611.39453) | [Project Page](https://orangerangeangenge.github.io/Demo2Skill/)
 
 <details>
 <summary>Abstract</summary>
 
-Large and diverse video sources, such as egocentric human video and heterogeneous robot recordings, carry rich dynamics but come either without actions or without a shared action space. Latent action models (LAMs) can recover these dynamics, but they train their inverse- and forward-dynamics models (IDM, FDM) from scratch, trading off pixel reconstruction against latent capacity and accuracy. Pretrained video world models natively generate high-fidelity dynamics, yet represent them densely, entangled across all layers. Viewing the world model as a LAM, we show that these dynamics can be extrac...
+Robo-use agents can accumulate reusable skills, but learning dexterous manipulation from scratch is costly. Egocentric human videos offer interaction priors whose transfer requires interactive scene reconstruction and cross-embodiment motion adaptation. We present Demo2Skill, a Real-to-sim-to-real framework that converts demonstrations into executable trajectories and callable skills. Agentic code-based Real2Sim grounds a parameterized scene in video, then refines its geometry and dynamics through multi-view comparison and MuJoCo tests, retaining verified modeling procedures. Agent-driven dext...
 
 </details>
 
@@ -33,12 +33,151 @@ Large and diverse video sources, such as egocentric human video and heterogeneou
 <summary>Share</summary>
 
 ```
-World Models as Native Latent Action Models
+Demo2Skill: Equipping Robo-Use Agents with Dexterous Skills through Demonstration and Simulation
 
-Large and diverse video sources, such as egocentric human video and heterogeneous robot recordings, carry rich dynamics but come either without actions or without a shared action space.
+Robo-use agents can accumulate reusable skills, but learning dexterous manipulation from scratch is costly.
 
-arXiv: https://arxiv.org/abs/2611.30898
-Project page: https://pawteam-eai.github.io/native-lam/
+arXiv: https://arxiv.org/abs/2611.39453
+Project page: https://orangerangeangenge.github.io/Demo2Skill/
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [CATCH: Contact-Aware Trajectory Diffusion for Coupled Hand-Object Reconstruction from Egocentric Video](https://arxiv.org/abs/2611.40662)
+
+**Authors:** Sangjun Noh, Jongwon Kim, Dongwoo Nam, Donghyun Hwang, Kyoobin Lee
+
+**Published:** 2026-11-30 | **Categories:** cs.CV | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "egocentric video" in title; project page; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.40662) | [PDF](https://arxiv.org/pdf/2611.40662) | [Project Page](https://dinnno.github.io/catch)
+
+<details>
+<summary>Abstract</summary>
+
+Reconstructing how two hands and a manipulated object move together in 3D is central to understanding hand-object interaction (HOI) and to transferring human manipulation to robots. For robots learning from human videos, the object trajectory is particularly important. While hand estimators already perform well, the object is often occluded by the hands and remains hard to track. Single-frame methods lose consistency when chained over a video. Generative trajectory priors keep the interaction plausible over time, but rely on separate object pose estimators or external contact labels to locate...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+CATCH: Contact-Aware Trajectory Diffusion for Coupled Hand-Object Reconstruction from Egocentric Video
+
+Reconstructing how two hands and a manipulated object move together in 3D is central to understanding hand-object interaction (HOI) and to transferring human manipulation to robots.
+
+arXiv: https://arxiv.org/abs/2611.40662
+Project page: https://dinnno.github.io/catch
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data](https://arxiv.org/abs/2611.35934)
+
+**Authors:** Hongwei Fan, Xinyu Wang, Chenbo Xin, Yuxuan Yao, Chengwei Zhang et al. (9 authors)
+
+**Published:** 2026-11-26 | **Categories:** cs.RO, cs.CV, cs.GR | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "egocentric data" in title; 3 distinct keyword hits
+
+**Links:** [arXiv](https://arxiv.org/abs/2611.35934) | [PDF](https://arxiv.org/pdf/2611.35934)
+
+<details>
+<summary>Abstract</summary>
+
+General-purpose robot learning requires diverse demonstration data, yet collecting such data on physical robots is costly. Egocentric human videos offer a scalable alternative, but converting them into robot demonstrations remains challenging due to the observation gap between human egocentric views and multi-view robotic observations. To bridge this gap, we propose EgoMirror, a framework that converts egocentric human demonstrations into multi-view robot demonstrations. Our multi-view video generation model jointly generates head and wrist videos conditioned on shared 4D scene geometry, robot...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data
+
+General-purpose robot learning requires diverse demonstration data, yet collecting such data on physical robots is costly.
+
+arXiv: https://arxiv.org/abs/2611.35934
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [EgoM3: Multi-View Multi-Human Mesh Reconstruction from Egocentric Videos](https://arxiv.org/abs/2611.38950)
+
+**Authors:** Yamato Hokari, Zhifan Zhu, Ryosuke Hori, Hiroyuki Deguchi, Hideo Saito
+
+**Published:** 2026-11-28 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric video" in title; project page
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.38950) | [PDF](https://arxiv.org/pdf/2611.38950) | [Project Page](https://shigurex.github.io/egom3)
+
+<details>
+<summary>Abstract</summary>
+
+We address the problem of reconstructing a group of people using only egocentric videos, without any stationary or third-person cameras. Several participants wear egocentric cameras and perform a group activity while moving freely. The participants cannot see their own bodies, but can see the others, and we aim to reconstruct the body meshes of all participants in a shared coordinate system. This setting is challenging because the cameras are constantly moving, the same person must be matched across views, and participants may temporarily go out of view. We address these challenges by proposin...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+EgoM3: Multi-View Multi-Human Mesh Reconstruction from Egocentric Videos
+
+We address the problem of reconstructing a group of people using only egocentric videos, without any stationary or third-person cameras.
+
+arXiv: https://arxiv.org/abs/2611.38950
+Project page: https://shigurex.github.io/egom3
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [PREP: Predictive Polymorphic Memory for Long-form Egocentric Videos](https://arxiv.org/abs/2611.37686)
+
+**Authors:** Lorenzo Venturoli, Nikola Popovic, Alessio Tonioni, Yongqin Xian, Luc Van Gool et al. (7 authors)
+
+**Published:** 2026-11-27 | **Categories:** cs.CV, cs.AI, cs.LG | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric video" in title; project page
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.37686) | [PDF](https://arxiv.org/pdf/2611.37686) | [Project Page](http://prep.insait.ai)
+
+<details>
+<summary>Abstract</summary>
+
+Long-form memory is crucial for egocentric video understanding and its applications in augmented reality and robotics, since questions often hinge on what happened, who was involved, when, and where, minutes or hours earlier. However, existing memory methods are too specialized. Episodic methods lose visual and spatial detail, while spatial methods ignore events and time. None holistically outperforms a general-purpose vision-language model (VLM), and most cannot process streaming video or require hundreds of megabytes per hour. We propose PREP, a streaming memory framework with two branches....
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+PREP: Predictive Polymorphic Memory for Long-form Egocentric Videos
+
+Long-form memory is crucial for egocentric video understanding and its applications in augmented reality and robotics, since questions often hinge on what happened, who was involved, when, and where, minutes or hours...
+
+arXiv: https://arxiv.org/abs/2611.37686
+Project page: http://prep.insait.ai
 
 #egocentric #robotlearning
 ```
@@ -86,7 +225,7 @@ Project page: https://egomyo.github.io/
 
 **Authors:** Saif Mahmud, Vineet Parikh, Bharath Hariharan, Cheng Zhang
 
-**Published:** 2026-11-25 | **Categories:** cs.CV, cs.HC | **Relevance:** ★★☆☆☆
+**Published:** 2026-11-25 (updated 2026-11-27) | **Categories:** cs.CV, cs.HC | **Relevance:** ★★☆☆☆
 
 **Why surfaced:** "egocentric video" in title; project page
 
@@ -152,20 +291,20 @@ Project page: https://irmvlab.github.io/memhand.github.io
 
 ---
 
-### [Ego2Wrist: Bootstrapping Wrist-View Synthesis from Egocentric Video](https://arxiv.org/abs/2611.29850)
+### [Who Is Ego? Scaling Cross-View Camera Wearer Identification and Segmentation beyond Humans](https://arxiv.org/abs/2611.34489)
 
-**Authors:** Ziyao Zeng, Xiatao Sun, Hao Wang, Ziyu Guo, Youheng Yao et al. (11 authors)
+**Authors:** Yifan Jin, Zheng Zhang, Tianwen Qian, Dong Wang, Bo Zhao et al. (7 authors)
 
-**Published:** 2026-11-23 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+**Published:** 2026-11-25 (updated 2026-11-27) | **Categories:** cs.CV, cs.RO | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "egocentric video" in title; project page
+**Why surfaced:** "Ego-Exo" in abstract; project page
 
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.29850) | [PDF](https://arxiv.org/pdf/2611.29850) | [Project Page](https://adonis-galaxy.github.io/Ego2Wrist/)
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.34489) | [PDF](https://arxiv.org/pdf/2611.34489) | [Project Page](https://travor278.github.io/EgoRay/)
 
 <details>
 <summary>Abstract</summary>
 
-Wrist cameras provide an action-centric view that is directly relevant to robot manipulation. However, collecting human wrist-camera videos at scale is challenging due to cumbersome setups that can interfere with natural hand movements. In contrast, head-mounted human egocentric videos are much easier to scale. We introduce Ego2Wrist, which synthesizes synchronized wrist-camera views from human egocentric videos and task descriptions. Trained on approximately 940 hours of paired head- and wrist-camera recordings, Ego2Wrist jointly generates three views. To evaluate generated wrist views withou...
+A first-person (ego) image reveals what a camera sees, but not who or what carries it. Given a synchronized third-person (exo) image, camera wearer identification asks who is ego: which candidate carries the ego camera? We extend this task beyond humans to robots, vehicles, animals, and drones, and broaden its spatial scope (where is ego) from selecting a provided candidate mask to wearer segmentation with absence prediction and mutual camera localization across ego-exo views. We introduce FindEgo-1M, comprising 1.16M real and simulated ego-exo pairs across 12 wearer types, 17 domains, and 111...
 
 </details>
 
@@ -173,47 +312,12 @@ Wrist cameras provide an action-centric view that is directly relevant to robot 
 <summary>Share</summary>
 
 ```
-Ego2Wrist: Bootstrapping Wrist-View Synthesis from Egocentric Video
+Who Is Ego? Scaling Cross-View Camera Wearer Identification and Segmentation beyond Humans
 
-Wrist cameras provide an action-centric view that is directly relevant to robot manipulation.
+A first-person (ego) image reveals what a camera sees, but not who or what carries it.
 
-arXiv: https://arxiv.org/abs/2611.29850
-Project page: https://adonis-galaxy.github.io/Ego2Wrist/
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [ViDiHand2: Unifying Video Diffusion Priors and Hand Geometry for 3D Hand Motion Reconstruction in the Wild](https://arxiv.org/abs/2611.30597)
-
-**Authors:** Yuxi Wang, Yufei Liu, Chengkai Jin, Qingyue Chen, Wenqi Ouyang et al. (11 authors)
-
-**Published:** 2026-11-23 (updated 2026-11-24) | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "egocentric human" in abstract; 2 distinct keyword hits; project page
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.30597) | [PDF](https://arxiv.org/pdf/2611.30597) | [Project Page](https://vidihand2.github.io/)
-
-<details>
-<summary>Abstract</summary>
-
-Learning robot manipulation from egocentric human videos requires accurate metric 3D hand motion. Recent methods leverage pretrained video diffusion model (VDM) priors to recover occluded hands directly from full-frame videos, but their appearance-based depth regression generalizes poorly to unseen cameras. In this work, we propose ViDiHand2, a geometry-driven framework that reformulates VDM-based hand depth estimation from direct regression into fine-grained geometric constraint solving. Specifically, we introduce Fine-Grained Geometric Lifting and Clip-Level Ray Fitting, which recover metric...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-ViDiHand2: Unifying Video Diffusion Priors and Hand Geometry for 3D Hand Motion Reconstruction in the Wild
-
-Learning robot manipulation from egocentric human videos requires accurate metric 3D hand motion.
-
-arXiv: https://arxiv.org/abs/2611.30597
-Project page: https://vidihand2.github.io/
+arXiv: https://arxiv.org/abs/2611.34489
+Project page: https://travor278.github.io/EgoRay/
 
 #egocentric #robotlearning
 ```
@@ -226,7 +330,7 @@ Project page: https://vidihand2.github.io/
 
 **Authors:** Zixiao Gu, Qiren Qin, Yu He, Zhengyang Liu, Da Huang et al. (11 authors)
 
-**Published:** 2026-11-24 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
+**Published:** 2026-11-24 (updated 2026-11-27) | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
 
 **Why surfaced:** "egocentric perception" in title; 2 distinct keyword hits
 
@@ -284,6 +388,110 @@ EgoLoAF: Learning Humanoid Loco-Manipulation from Egocentric Demonstrations with
 Training humanoid vision-language-action (VLA) models relies heavily on costly real-robot teleoperation.
 
 arXiv: https://arxiv.org/abs/2611.32260
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [EgoSPARK: Do Video Models Find the Right Evidence for Egocentric Causal Question Answering?](https://arxiv.org/abs/2611.40737)
+
+**Authors:** Junghye Kim, Sehun Lee, Soohyun Oh, Yoonjin Oh, Eunseo Lee et al. (7 authors)
+
+**Published:** 2026-11-30 | **Categories:** cs.CV, cs.AI | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric video" in abstract; 2 distinct keyword hits; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2611.40737) | [PDF](https://arxiv.org/pdf/2611.40737)
+
+<details>
+<summary>Abstract</summary>
+
+Answering causal questions about egocentric videos requires more than localizing visual evidence: a model must identify which events matter, which objects are manipulated and with which tools, and how earlier events cause or enable later ones. Existing benchmarks evaluate answer correctness, evidence localization or reasoning traces, but do not jointly assess the functional roles (hand, tool or target) and associations of interaction participants, and typed event dependencies. We introduce EgoSPARK, a benchmark for grounded causal question answering comprising 29.8K question-video pairs from 1...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+EgoSPARK: Do Video Models Find the Right Evidence for Egocentric Causal Question Answering?
+
+Answering causal questions about egocentric videos requires more than localizing visual evidence: a model must identify which events matter, which objects are manipulated and with which tools, and how earlier events c...
+
+arXiv: https://arxiv.org/abs/2611.40737
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [CoPlay: Learning When to Speak and What to Say as Game Companions](https://arxiv.org/abs/2611.37162)
+
+**Authors:** Chenkai Pan, Xinglong Xu, Yuxia Zhu, Wenhui Ren, Jintao Chen et al. (7 authors)
+
+**Published:** 2026-11-27 | **Categories:** cs.AI | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "first-person video" in abstract; code repo
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.37162) | [PDF](https://arxiv.org/pdf/2611.37162) | [Code](https://github.com/openraiser/CoPlayer)
+
+<details>
+<summary>Abstract</summary>
+
+A game companion watches the player's screen and must decide both what to say and whether to speak at all. A warning about an incoming threat is useful only while the player can still act on it, and for most of a session silence is the right response. Question-driven video benchmarks score answers to questions that accompany a clip or a stream. They evaluate the answer rather than the decision to intervene, and a posed question marks when a reply is expected. We formulate game companionship as two complementary modes, reactive answering and proactive intervention, and build CoPlayBench: 818 fi...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+CoPlay: Learning When to Speak and What to Say as Game Companions
+
+A game companion watches the player's screen and must decide both what to say and whether to speak at all.
+
+arXiv: https://arxiv.org/abs/2611.37162
+Code: https://github.com/openraiser/CoPlayer
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [StereoHand: Geometry-Aware Hand Motion Reconstruction from Egocentric Stereo Videos](https://arxiv.org/abs/2611.36203)
+
+**Authors:** Kerui Ren, Linning Xu, Tenghui Wang, Weipeng Zhong, Kaiwen Song et al. (8 authors)
+
+**Published:** 2026-11-26 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric video" in abstract; project page
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.36203) | [PDF](https://arxiv.org/pdf/2611.36203) | [Project Page](https://stereohand.github.io/)
+
+<details>
+<summary>Abstract</summary>
+
+Recovering metric world-space hand motion from egocentric video provides essential geometric demonstrations for embodied learning. Monocular approaches achieve plausible 2D alignment but incur centimeter-scale errors in absolute 3D position, whereas calibrated stereo remains vulnerable to camera tracking drift that corrupts world-space trajectories. To overcome both limitations, we present StereoHand, a unified framework that jointly resolves metric hand localization and stereo camera tracking through a shared geometric foundation model. Specifically, we fuse geometric and stereo foundation fe...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+StereoHand: Geometry-Aware Hand Motion Reconstruction from Egocentric Stereo Videos
+
+Recovering metric world-space hand motion from egocentric video provides essential geometric demonstrations for embodied learning.
+
+arXiv: https://arxiv.org/abs/2611.36203
+Project page: https://stereohand.github.io/
 
 #egocentric #robotlearning
 ```
@@ -362,6 +570,144 @@ Code: https://github.com/shawnliang420/PAVE
 
 ---
 
+### [EgoMIP: Learning Multi-Level Interaction Priors for Robot Manipulation](https://arxiv.org/abs/2611.40708)
+
+**Authors:** Bowen Yang, Ruizhe Yang, Xinke Lyu, Zhongzhong Liu, Xin Qiu et al. (8 authors)
+
+**Published:** 2026-11-30 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric video" in abstract; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2611.40708) | [PDF](https://arxiv.org/pdf/2611.40708)
+
+<details>
+<summary>Abstract</summary>
+
+Human egocentric videos provide rich observations of object interactions and environmental changes, yet embodiment differences make such experience difficult to transfer directly into robotic control. We introduce EgoMIP, a unified framework that learns multi-level interaction priors by combining transferable visual foresight with embodiment specific contact learning. Leveraging public and in-house egocentric videos, EgoMIP constructs interaction-aware world supervision through task alignment, camera-motion compensation, interaction-region masking, and future visual representation learning. Ou...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+EgoMIP: Learning Multi-Level Interaction Priors for Robot Manipulation
+
+Human egocentric videos provide rich observations of object interactions and environmental changes, yet embodiment differences make such experience difficult to transfer directly into robotic control.
+
+arXiv: https://arxiv.org/abs/2611.40708
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos](https://arxiv.org/abs/2611.40739)
+
+**Authors:** Angyuan Ma, Boyuan Wang, Bingyao Yu, Chaojun Ni, Fengnian Zhang et al. (33 authors)
+
+**Published:** 2026-11-30 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric dataset" in abstract; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2611.40739) | [PDF](https://arxiv.org/pdf/2611.40739)
+
+<details>
+<summary>Abstract</summary>
+
+Dexterous manipulation is essential for many real-world tasks, yet robots still struggle to achieve human-like agility under occlusion and complex hand-object interactions. World-action models (WAMs) offer a promising approach by jointly learning action generation and visual dynamics. However, robot demonstrations are costly and limited in diversity. Compared with gripper-based manipulation, dexterous manipulation also demands more complex coordination and contact control, resulting in conservative demonstration speeds that imitation-learned policies inherit. We introduce GigaWorld-Policy-0.6,...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+GigaWorld-Policy-0.6: Learning Dexterous Manipulation from Human Videos
+
+Dexterous manipulation is essential for many real-world tasks, yet robots still struggle to achieve human-like agility under occlusion and complex hand-object interactions.
+
+arXiv: https://arxiv.org/abs/2611.40739
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [Gravis: Embodied-Native Pretraining for Generalizable World Action Models](https://arxiv.org/abs/2611.40617)
+
+**Authors:** Shuhe Huang, Hengkai Tan, Gang Yue, Chendong Xiang, Zeyuan Wang et al. (13 authors)
+
+**Published:** 2026-11-30 | **Categories:** cs.RO, cs.AI | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric human" in abstract; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2611.40617) | [PDF](https://arxiv.org/pdf/2611.40617)
+
+<details>
+<summary>Abstract</summary>
+
+Building embodied-native foundation models requires learning both physical dynamics and executable behavior. However, general-purpose video pretraining prioritizes content generation over embodied interaction, while heterogeneous embodiments, action spaces, and camera configurations complicate joint embodied learning. To address these challenges, we introduce Gravis, a two-stage embodied-native pretraining framework that learns visual interaction priors from curated real-world videos and grounds them in executable actions through unified learning from aligned heterogeneous embodied experience....
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Gravis: Embodied-Native Pretraining for Generalizable World Action Models
+
+Building embodied-native foundation models requires learning both physical dynamics and executable behavior.
+
+arXiv: https://arxiv.org/abs/2611.40617
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [ZEGO: Large-Scale Egocentric Human Manipulation Video Curation from Unconstrained Web Videos](https://arxiv.org/abs/2611.37282)
+
+**Authors:** Qiushen Pan, Haoming Zhao, Chen Lin, Song Ran, Ruicheng Zhong
+
+**Published:** 2026-11-27 | **Categories:** cs.CV, cs.RO | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "VLA" in abstract; 2 distinct keyword hits
+
+**Also relevant to:** Vision-Language-Action Models
+
+**Links:** [arXiv](https://arxiv.org/abs/2611.37282) | [PDF](https://arxiv.org/pdf/2611.37282)
+
+<details>
+<summary>Abstract</summary>
+
+Large-scale egocentric human manipulation video provides essential physical interaction priors for embodied intelligence and vision-language-action (VLA) pretraining. Although open web videos span diverse chores, crafts, and repairs, clean continuous manipulation is scarce---diluted by non-manipulative footage, narration, and rapid cuts, while tool occlusions and blur cause single hand detectors to drop frames intermittently. We present a scalable multi-stage curation and annotation methodology for mining egocentric manipulation clips from web videos, together with the ZEGO dataset. Across $\s...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+ZEGO: Large-Scale Egocentric Human Manipulation Video Curation from Unconstrained Web Videos
+
+Large-scale egocentric human manipulation video provides essential physical interaction priors for embodied intelligence and vision-language-action (VLA) pretraining.
+
+arXiv: https://arxiv.org/abs/2611.37282
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
 ### [Ego2Real: Learning Bimanual Dexterous Manipulation from Egocentric Visuo-Tactile Demonstrations](https://arxiv.org/abs/2611.32101)
 
 **Authors:** Ange Bao, Haishan Zhang, Lingzi Xie, Shuang Li, Pei Zhao et al. (7 authors)
@@ -396,20 +742,20 @@ arXiv: https://arxiv.org/abs/2611.32101
 
 ---
 
-### [Who Is Ego? Scaling Cross-View Camera Wearer Identification and Segmentation beyond Humans](https://arxiv.org/abs/2611.34489)
+### [MultiControl: A Geometry-Aware Multi-Agent Egocentric Video World Model with 3D Full-Body Pose Control](https://arxiv.org/abs/2611.38893)
 
-**Authors:** Yifan Jin, Zheng Zhang, Tianwen Qian, Dong Wang, Bo Zhao et al. (7 authors)
+**Authors:** Sina Mokhtarzadeh Azar, Enrico Pallotta, Sina Raoufi, Lars Doorenbos, Serdar Ozsoy et al. (7 authors)
 
-**Published:** 2026-11-25 | **Categories:** cs.CV, cs.RO | **Relevance:** ★☆☆☆☆
+**Published:** 2026-11-28 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "Ego-Exo" in abstract
+**Why surfaced:** "egocentric video" in title
 
-**Links:** [arXiv](https://arxiv.org/abs/2611.34489) | [PDF](https://arxiv.org/pdf/2611.34489)
+**Links:** [arXiv](https://arxiv.org/abs/2611.38893) | [PDF](https://arxiv.org/pdf/2611.38893)
 
 <details>
 <summary>Abstract</summary>
 
-A first-person (ego) image reveals what a camera sees, but not who or what carries it. Given a synchronized third-person (exo) image, camera wearer identification asks who is ego: which candidate carries the ego camera? We extend this task beyond humans to robots, vehicles, animals, and drones, and broaden its spatial scope (where is ego) from selecting a provided candidate mask to wearer segmentation with absence prediction and mutual camera localization across ego-exo views. We introduce FindEgo-1M, comprising 1.16M real and simulated ego-exo pairs across 12 wearer types, 17 domains, and 111...
+Video world models are capable of generating and exploring new worlds mostly through the perspective of a single agent. These isolated worlds do not take into account the other agents that may share the same world and interact with it and with one another. We introduce MultiControl, the first multi-agent egocentric video world model with 3D full-body pose control, as a step toward shared worlds where people can act and interact. To keep the views of agents mutually consistent, we introduce cross-view attention blocks with URoPE as the geometric positional embedding. We also propose Body-Ray, a...
 
 </details>
 
@@ -417,11 +763,45 @@ A first-person (ego) image reveals what a camera sees, but not who or what carri
 <summary>Share</summary>
 
 ```
-Who Is Ego? Scaling Cross-View Camera Wearer Identification and Segmentation beyond Humans
+MultiControl: A Geometry-Aware Multi-Agent Egocentric Video World Model with 3D Full-Body Pose Control
 
-A first-person (ego) image reveals what a camera sees, but not who or what carries it.
+Video world models are capable of generating and exploring new worlds mostly through the perspective of a single agent.
 
-arXiv: https://arxiv.org/abs/2611.34489
+arXiv: https://arxiv.org/abs/2611.38893
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction](https://arxiv.org/abs/2611.35954)
+
+**Authors:** Zhenyu Wei, Haoyang Luo, Chixuan Zhang, Guo Chen, Suting Ni et al. (8 authors)
+
+**Published:** 2026-11-26 | **Categories:** cs.CV, cs.RO | **Relevance:** ★☆☆☆☆
+
+**Why surfaced:** "egocentric data" in abstract
+
+**Links:** [arXiv](https://arxiv.org/abs/2611.35954) | [PDF](https://arxiv.org/pdf/2611.35954)
+
+<details>
+<summary>Abstract</summary>
+
+Humanoid whole-body loco-manipulation requires scalable and physically reliable demonstrations, yet existing human-object interaction (HOI) datasets lack direct contact supervision and egocentric observability, often resulting in physically inconsistent interactions. We present DexHLM, a multimodal egocentric HOI benchmark for humanoid whole-body dexterous manipulation, featuring synchronized tactile sensing, egocentric RGB-D, body motion, object trajectories, and hand motion across diverse spatial layouts and long-horizon activities. To improve physical consistency, we introduce a tactile-gui...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids with Tactile Prediction
+
+Humanoid whole-body loco-manipulation requires scalable and physically reliable demonstrations, yet existing human-object interaction (HOI) datasets lack direct contact supervision and egocentric observability, often...
+
+arXiv: https://arxiv.org/abs/2611.35954
 
 #egocentric #robotlearning
 ```
