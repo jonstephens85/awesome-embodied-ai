@@ -2,9 +2,9 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-12-01 06:26 UTC
+**Last updated:** 2026-12-01 10:16 UTC
 
-**Papers shown:** 24 (relevance ≥ 2, last 7 days)
+**Papers shown:** 27 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
 
@@ -82,11 +82,46 @@ Project page: https://dinnno.github.io/catch
 
 ---
 
+### [Elucidating the Design Space of End-to-end Latent Representation Learning in World Action Models](https://arxiv.org/abs/2611.41351)
+
+**Authors:** Junming Zhao, Shi Sheng, Jiacheng You, Chenxi Li, Bowen Hu et al. (9 authors)
+
+**Published:** 2026-11-30 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "egocentric human" in abstract; project page; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.41351) | [PDF](https://arxiv.org/pdf/2611.41351) | [Project Page](http://e2ewam.github.io)
+
+<details>
+<summary>Abstract</summary>
+
+World-Action Models (WAMs) rely on visual latent spaces for both policy perception and future prediction. Yet most prevailing WAMs inherit frozen latents from pixel VAEs or general vision encoders, which are optimized independently of action. In this paper, we explore a direct alternative: jointly learning a WAM and its latent space representation end-to-end. We elucidate this design space from a manipulation-oriented perspective, exposing differences between embodied control and previous general visual representation learning. Through controlled studies, we derive empirical insights into shap...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Elucidating the Design Space of End-to-end Latent Representation Learning in World Action Models
+
+World-Action Models (WAMs) rely on visual latent spaces for both policy perception and future prediction.
+
+arXiv: https://arxiv.org/abs/2611.41351
+Project page: http://e2ewam.github.io
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
 ### [EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data](https://arxiv.org/abs/2611.35934)
 
 **Authors:** Hongwei Fan, Xinyu Wang, Chenbo Xin, Yuxuan Yao, Chengwei Zhang et al. (9 authors)
 
-**Published:** 2026-11-26 | **Categories:** cs.RO, cs.CV, cs.GR | **Relevance:** ★★★☆☆
+**Published:** 2026-11-26 (updated 2026-11-30) | **Categories:** cs.RO, cs.CV, cs.GR | **Relevance:** ★★★☆☆
 
 **Why surfaced:** "egocentric data" in title; 3 distinct keyword hits
 
@@ -108,6 +143,41 @@ EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data
 General-purpose robot learning requires diverse demonstration data, yet collecting such data on physical robots is costly.
 
 arXiv: https://arxiv.org/abs/2611.35934
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World](https://arxiv.org/abs/2611.41695)
+
+**Authors:** Runyu Chen, Peiwei Lin, Gaohui Liang, Li Luo, Liang Fan et al. (11 authors)
+
+**Published:** 2026-11-30 | **Categories:** cs.CV, cs.AI | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric video" in abstract; project page; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.41695) | [PDF](https://arxiv.org/pdf/2611.41695) | [Project Page](https://dynamics-claw.pages.dev/)
+
+<details>
+<summary>Abstract</summary>
+
+Understanding a physical scene from streaming egocentric video requires following how objects are handled, moved, and related to one another while the observer moves, often after the relevant objects have left view. Past observations may remain accurate records yet no longer describe the scene at the moment a question is asked. We introduce Dynamics-Claw, an agentic framework for streaming video understanding in the physical 4D world. Its core is an event-and-object-aware 4D state graph, in which persistent object identities link time-scoped spatial states, interaction events, and supporting e...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World
+
+Understanding a physical scene from streaming egocentric video requires following how objects are handled, moved, and related to one another while the observer moves, often after the relevant objects have left view.
+
+arXiv: https://arxiv.org/abs/2611.41695
+Project page: https://dynamics-claw.pages.dev/
 
 #egocentric #robotlearning
 ```
@@ -734,6 +804,40 @@ Ego2Real: Learning Bimanual Dexterous Manipulation from Egocentric Visuo-Tactile
 Learning dexterous manipulation from egocentric human demonstrations offers a scalable path toward robot skill acquisition.
 
 arXiv: https://arxiv.org/abs/2611.32101
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [Sparse Autoencoders Reveal Interpretable Egocentric State-Change Features in Frozen V-JEPA Representations](https://arxiv.org/abs/2611.41299)
+
+**Authors:** Eduardus Tjitrahardja
+
+**Published:** 2026-11-30 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "Ego4D" in abstract; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2611.41299) | [PDF](https://arxiv.org/pdf/2611.41299)
+
+<details>
+<summary>Abstract</summary>
+
+Self-supervised video encoders produce transferable spatiotemporal representations, but their internal features remain difficult to inspect. We train a Top-$K$ sparse autoencoder (SAE) on frozen V-JEPA 2 token representations from 5,000 balanced clips sampled from Ego4D's Object State Change Classification benchmark. We evaluate the resulting sparse codes using linear probes and PNR-grounded qualitative analyses. SAE t32 achieves 0.751 AUROC and 0.682 balanced accuracy on one video-disjoint validation split, compared with 0.702 and 0.654 for the corresponding dense representation. Each token a...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Sparse Autoencoders Reveal Interpretable Egocentric State-Change Features in Frozen V-JEPA Representations
+
+Self-supervised video encoders produce transferable spatiotemporal representations, but their internal features remain difficult to inspect.
+
+arXiv: https://arxiv.org/abs/2611.41299
 
 #egocentric #robotlearning
 ```

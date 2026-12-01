@@ -15092,5 +15092,267 @@
       "egocentric_data",
       "world_models"
     ]
+  },
+  "2611.41101": {
+    "first_seen": "2026-12-01",
+    "title": "GOALPOST: Where Does the Planning Gain from Test-Time Adaptation Come From?",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2611.41120": {
+    "first_seen": "2026-12-01",
+    "title": "ForeSay: Reading World-Model Predictions with Language",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2611.41170": {
+    "first_seen": "2026-12-01",
+    "title": "Act on the Low Frequencies: Prefix Execution of Vision-Language-Action Chunks",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2611.41225": {
+    "first_seen": "2026-12-01",
+    "title": "SPINDLE: Real-Time Proprioceptive Correction for Execution-Robust Action-Chunked VLAs",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2611.41228": {
+    "first_seen": "2026-12-01",
+    "title": "Supervise Relations, Not Answers: Relational State Identification for Spatial World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2611.41235": {
+    "first_seen": "2026-12-01",
+    "title": "Venture: Long-Term Exploration with a Novelty Reward for Vision-Language-Action Policies",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2611.41246": {
+    "first_seen": "2026-12-01",
+    "title": "Heed: Obedience Reward and Written Memory for Vision-Language-Action Policies",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2611.41252": {
+    "first_seen": "2026-12-01",
+    "title": "ReCal-VLA: Sample-Efficient VLA Reinforcement Learning via Replay-Calibrated World-Model Mixing",
+    "topics": [
+      "vla",
+      "world_models"
+    ]
+  },
+  "2611.41277": {
+    "first_seen": "2026-12-01",
+    "title": "Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2611.41299": {
+    "first_seen": "2026-12-01",
+    "title": "Sparse Autoencoders Reveal Interpretable Egocentric State-Change Features in Frozen V-JEPA Representations",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2611.41337": {
+    "first_seen": "2026-12-01",
+    "title": "HUMANO: A Large-Scale Benchmark for Generalist Humanoid Loco-Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2611.41351": {
+    "first_seen": "2026-12-01",
+    "title": "Elucidating the Design Space of End-to-end Latent Representation Learning in World Action Models",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2611.41406": {
+    "first_seen": "2026-12-01",
+    "title": "Look Before You Jump In: A Closed-Loop Benchmark of Household Hazards for VLM Agents and VLAs",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2611.41449": {
+    "first_seen": "2026-12-01",
+    "title": "A Dataset and Benchmark for End-of-Life Desktop Disassembly",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2611.41455": {
+    "first_seen": "2026-12-01",
+    "title": "Zetta-RSR: Scaling VLA Post-Training with Interface-Guided Real-Sim-Real Data Collection",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2611.41463": {
+    "first_seen": "2026-12-01",
+    "title": "GeoSCope: Grounded, Stable and Controllable Driving World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2611.41524": {
+    "first_seen": "2026-12-01",
+    "title": "GenOne: Generate Once, Render Multiple Views for Multi-Camera Driving Video Generation",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2611.41536": {
+    "first_seen": "2026-12-01",
+    "title": "GOLeWM: Learning Object-Centric World Models with Joint Global and Slot Prediction",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2611.41603": {
+    "first_seen": "2026-12-01",
+    "title": "Two Bits per Weight, One Demo per Task: Data-Efficient W2A4 Quantization of VLA Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2611.41627": {
+    "first_seen": "2026-12-01",
+    "title": "Ninety-Six Percent Correct: What an Evaluator's Agreement with Reality Guarantees About Decision Regret",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2611.41634": {
+    "first_seen": "2026-12-01",
+    "title": "SkilledVLA: Integrating Classical Skills into Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2611.41640": {
+    "first_seen": "2026-12-01",
+    "title": "Says Left, Reaches Right: Language and Action Diverge in a Hybrid VLA",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2611.41642": {
+    "first_seen": "2026-12-01",
+    "title": "MIKASA-Robo-MMM: Evaluating Memory in Mobile Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2611.41643": {
+    "first_seen": "2026-12-01",
+    "title": "HoloMotion-2 Technical Report",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2611.41658": {
+    "first_seen": "2026-12-01",
+    "title": "RAPID: Architecture-Agnostic Post-Training for Real-World Humanoid Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2611.41672": {
+    "first_seen": "2026-12-01",
+    "title": "RAAG: Training-Free Retrieval-Augmented Action Generation Guided by Gripper--Object Geometry from Successful Experience",
+    "topics": [
+      "vla",
+      "world_models"
+    ]
+  },
+  "2611.41679": {
+    "first_seen": "2026-12-01",
+    "title": "Adapting Vision-Language-Action Policies to Moving Objects with Kinematic Residuals",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2611.41695": {
+    "first_seen": "2026-12-01",
+    "title": "Dynamics-Claw: Harnessing Streaming Video in the Physical 4D World",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2611.41697": {
+    "first_seen": "2026-12-01",
+    "title": "WB-RSI: Recursive Self-Improvement for Humanoid Whole-Body Manipulation through World-Model Planning and Active Perception",
+    "topics": [
+      "vla",
+      "world_models"
+    ]
+  },
+  "2611.41729": {
+    "first_seen": "2026-12-01",
+    "title": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2611.41730": {
+    "first_seen": "2026-12-01",
+    "title": "Robot-to-Robot Transfer of Public VLA Checkpoints: Policy-Specific Failure Modes and Training-Free Corrections",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2611.41757": {
+    "first_seen": "2026-12-01",
+    "title": "WorldOlympiad 2.0: Evaluating Embodied World Models with a Self-Evolving Agent Harness and Continuous Action Evaluation",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2611.41771": {
+    "first_seen": "2026-12-01",
+    "title": "Terrain-Grounded Imagination: A Recipe for Training Perceptive Legged Locomotion through a World Model",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2611.41797": {
+    "first_seen": "2026-12-01",
+    "title": "RoMA: VLM as Universal Robot Policy via Environment Scaling",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2611.41827": {
+    "first_seen": "2026-12-01",
+    "title": "Reciprocal World Models: Mutual Refinement of Planning and Imagination",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2611.41846": {
+    "first_seen": "2026-12-01",
+    "title": "Harness$^2$: Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2611.41903": {
+    "first_seen": "2026-12-01",
+    "title": "LoopCA: Joint Embodied 4D World Modeling with Looped Computation and Aligned Camera-Action Control",
+    "topics": [
+      "world_models"
+    ]
   }
 }
