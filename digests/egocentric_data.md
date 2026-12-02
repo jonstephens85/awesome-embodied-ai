@@ -2,30 +2,28 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-12-01 10:16 UTC
+**Last updated:** 2026-12-02 17:06 UTC
 
-**Papers shown:** 27 (relevance ≥ 2, last 7 days)
+**Papers shown:** 28 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
 
 ---
 
-### [Demo2Skill: Equipping Robo-Use Agents with Dexterous Skills through Demonstration and Simulation](https://arxiv.org/abs/2611.39453)
+### [RETAIN: Online Visual Query Localisation with Bounded Object-Level Memory](https://arxiv.org/abs/2612.00920)
 
-**Authors:** Zijian Xiao, Jinkun Hao, Yibin Liu, Zipeng Ye, Zilin Zhou et al. (8 authors)
+**Authors:** Sparsh Rastogi, Toan Nguyen, Chinmaya Panigrahy, Jatin Bedi, Flora D. Salim
 
-**Published:** 2026-11-29 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
+**Published:** 2026-12-01 | **Categories:** cs.CV, cs.AI, cs.ET | **Relevance:** ★★★★☆
 
-**Why surfaced:** "egocentric human" in abstract; 2 distinct keyword hits; project page; posted in last 2 days
+**Why surfaced:** "egocentric video" in abstract; 2 distinct keyword hits; project page; code repo; posted in last 2 days
 
-**Also relevant to:** Vision-Language-Action Models
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.39453) | [PDF](https://arxiv.org/pdf/2611.39453) | [Project Page](https://orangerangeangenge.github.io/Demo2Skill/)
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.00920) | [PDF](https://arxiv.org/pdf/2612.00920) | [Project Page](https://sparshrastogi.github.io/RETAIN) | [Code](https://github.com/SparshRastogi/RETAIN)
 
 <details>
 <summary>Abstract</summary>
 
-Robo-use agents can accumulate reusable skills, but learning dexterous manipulation from scratch is costly. Egocentric human videos offer interaction priors whose transfer requires interactive scene reconstruction and cross-embodiment motion adaptation. We present Demo2Skill, a Real-to-sim-to-real framework that converts demonstrations into executable trajectories and callable skills. Agentic code-based Real2Sim grounds a parameterized scene in video, then refines its geometry and dynamics through multi-view comparison and MuJoCo tests, retaining verified modeling procedures. Agent-driven dext...
+With the growing adoption of smart glasses, wearable cameras and embodied agents such as autonomous robots, an increasing amount of egocentric video is becoming available, powering applications such as lost-object retrieval, personalised assistance and robot navigation. Many of these applications rely on visual query localisation (VQL), which involves localising the most recent occurrence of a given object in previously observed video. However, existing VQL methods mostly operate offline, storing the entire recording and searching it for every query, which causes storage and latency to grow wi...
 
 </details>
 
@@ -33,12 +31,48 @@ Robo-use agents can accumulate reusable skills, but learning dexterous manipulat
 <summary>Share</summary>
 
 ```
-Demo2Skill: Equipping Robo-Use Agents with Dexterous Skills through Demonstration and Simulation
+RETAIN: Online Visual Query Localisation with Bounded Object-Level Memory
 
-Robo-use agents can accumulate reusable skills, but learning dexterous manipulation from scratch is costly.
+With the growing adoption of smart glasses, wearable cameras and embodied agents such as autonomous robots, an increasing amount of egocentric video is becoming available, powering applications such as lost-object ret...
 
-arXiv: https://arxiv.org/abs/2611.39453
-Project page: https://orangerangeangenge.github.io/Demo2Skill/
+arXiv: https://arxiv.org/abs/2612.00920
+Project page: https://sparshrastogi.github.io/RETAIN
+Code: https://github.com/SparshRastogi/RETAIN
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [RePin: Benchmarking Interaction-Grounded Object Memory in Egocentric Video](https://arxiv.org/abs/2612.01173)
+
+**Authors:** Wenqi Jia, Junho Kim, James Matthew Rehg
+
+**Published:** 2026-12-01 | **Categories:** cs.CV | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "egocentric video" in title; project page; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.01173) | [PDF](https://arxiv.org/pdf/2612.01173) | [Project Page](https://vjwq.github.io/RePin)
+
+<details>
+<summary>Abstract</summary>
+
+We introduce RePin, a benchmark for interaction-grounded object memory in egocentric video. Its three connected tasks (Instance Identification, Place Tracking, and Direction Estimation) link a past use event to a specific instance among similar objects, its latest resting place, and that place's direction from the current view. The target object is out of view for place and direction queries. Matched questions about the same object support controlled reference and evidence comparisons, measure joint correctness across tasks, and test whether answers update after the object moves. Built on HD-E...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+RePin: Benchmarking Interaction-Grounded Object Memory in Egocentric Video
+
+We introduce RePin, a benchmark for interaction-grounded object memory in egocentric video.
+
+arXiv: https://arxiv.org/abs/2612.01173
+Project page: https://vjwq.github.io/RePin
 
 #egocentric #robotlearning
 ```
@@ -117,6 +151,43 @@ Project page: http://e2ewam.github.io
 
 ---
 
+### [Demo2Skill: Equipping Robo-Use Agents with Dexterous Skills through Demonstration and Simulation](https://arxiv.org/abs/2611.39453)
+
+**Authors:** Zijian Xiao, Jinkun Hao, Yibin Liu, Zipeng Ye, Zilin Zhou et al. (8 authors)
+
+**Published:** 2026-11-29 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "egocentric human" in abstract; 2 distinct keyword hits; project page
+
+**Also relevant to:** Vision-Language-Action Models
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.39453) | [PDF](https://arxiv.org/pdf/2611.39453) | [Project Page](https://orangerangeangenge.github.io/Demo2Skill/)
+
+<details>
+<summary>Abstract</summary>
+
+Robo-use agents can accumulate reusable skills, but learning dexterous manipulation from scratch is costly. Egocentric human videos offer interaction priors whose transfer requires interactive scene reconstruction and cross-embodiment motion adaptation. We present Demo2Skill, a Real-to-sim-to-real framework that converts demonstrations into executable trajectories and callable skills. Agentic code-based Real2Sim grounds a parameterized scene in video, then refines its geometry and dynamics through multi-view comparison and MuJoCo tests, retaining verified modeling procedures. Agent-driven dext...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Demo2Skill: Equipping Robo-Use Agents with Dexterous Skills through Demonstration and Simulation
+
+Robo-use agents can accumulate reusable skills, but learning dexterous manipulation from scratch is costly.
+
+arXiv: https://arxiv.org/abs/2611.39453
+Project page: https://orangerangeangenge.github.io/Demo2Skill/
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
 ### [EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data](https://arxiv.org/abs/2611.35934)
 
 **Authors:** Hongwei Fan, Xinyu Wang, Chenbo Xin, Yuxuan Yao, Chengwei Zhang et al. (9 authors)
@@ -143,6 +214,76 @@ EgoMirror: Generating Multi-View Robot Demonstrations from Egocentric Data
 General-purpose robot learning requires diverse demonstration data, yet collecting such data on physical robots is costly.
 
 arXiv: https://arxiv.org/abs/2611.35934
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [FoundationFlow: Simple, Direct, and Zero-Shot Scene Flow Estimation](https://arxiv.org/abs/2612.02196)
+
+**Authors:** Tianwei Shen, Aleksandr Efitorov, Zixi Liu, Daniel Zou, Soha Pouya et al. (8 authors)
+
+**Published:** 2026-12-01 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric video" in abstract; project page; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.02196) | [PDF](https://arxiv.org/pdf/2612.02196) | [Project Page](https://nvidia-isaac.github.io/FoundationFlow/)
+
+<details>
+<summary>Abstract</summary>
+
+Scene flow for embodied systems has to be precise, metric, and generalizable. Currently, no method achieves all three. We present FoundationFlow, a scene-flow model that, trained only on simulated data, performs strongly on out-of-distribution (OOD) benchmarks it was never trained on. To achieve this, we build the recurrent coarse-to-fine refinement over correlation volumes on top of frozen vision foundation models. To close the data gap in the missing regimes, we create the FoundationFlow Synthetic Dataset (FFSD), which covers robot manipulation and moving people. Together, this model and dat...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+FoundationFlow: Simple, Direct, and Zero-Shot Scene Flow Estimation
+
+Scene flow for embodied systems has to be precise, metric, and generalizable.
+
+arXiv: https://arxiv.org/abs/2612.02196
+Project page: https://nvidia-isaac.github.io/FoundationFlow/
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [GROW: A Diagnostic Egocentric VideoQA Benchmark for Orchard Decision Reasoning](https://arxiv.org/abs/2612.00853)
+
+**Authors:** Risa Shinoda, Wei Guo, Masashi Hatano, Kuniaki Saito, Siyao Chen et al. (8 authors)
+
+**Published:** 2026-12-01 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric video" in abstract; project page; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.00853) | [PDF](https://arxiv.org/pdf/2612.00853) | [Project Page](https://dahlian00.github.io/GROWPage/)
+
+<details>
+<summary>Abstract</summary>
+
+Agricultural decision making requires workers to combine fine-grained visual observations with specialized cultivation knowledge. Understanding the reasoning behind such decisions is essential for developing intelligent agricultural systems, yet remains largely unexplored in real-world agricultural operations. In this work, we introduce GROW (Grounded Reasoning in Orchard Work), a diagnostic egocentric VideoQA benchmark for understanding agricultural decisions in real-world orchard operations and, to our knowledge, the first agricultural video QA dataset. Our dataset comprises three question t...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+GROW: A Diagnostic Egocentric VideoQA Benchmark for Orchard Decision Reasoning
+
+Agricultural decision making requires workers to combine fine-grained visual observations with specialized cultivation knowledge.
+
+arXiv: https://arxiv.org/abs/2612.00853
+Project page: https://dahlian00.github.io/GROWPage/
 
 #egocentric #robotlearning
 ```
@@ -326,41 +467,6 @@ Project page: https://saif-mahmud.github.io/projects/ego-carbs
 
 ---
 
-### [MemHand: Memory-Enhanced World-Space Hand Motion Reconstruction from Egocentric Videos](https://arxiv.org/abs/2611.32876)
-
-**Authors:** Junyi Ma, Zhangshuo Qi, Erhang Zhang, Mingjie Li, Hesheng Wang
-
-**Published:** 2026-11-24 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "egocentric video" in title; project page
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.32876) | [PDF](https://arxiv.org/pdf/2611.32876) | [Project Page](https://irmvlab.github.io/memhand.github.io)
-
-<details>
-<summary>Abstract</summary>
-
-Recovering the continuous world-space motion of both hands from egocentric video is essential for applications such as human-to-robot policy transfer and augmented reality. Achieving this goes beyond reconstructing the hands from each individual frame, as the context that a frame needs is often spread over time, especially around occlusions or when a hand moves out of sight. Recent works have explored how to exploit temporal context, yet they mostly draw it from fixed-length windows. Such windows cannot guarantee that every frame has the context required to reconstruct the hands in world space...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-MemHand: Memory-Enhanced World-Space Hand Motion Reconstruction from Egocentric Videos
-
-Recovering the continuous world-space motion of both hands from egocentric video is essential for applications such as human-to-robot policy transfer and augmented reality.
-
-arXiv: https://arxiv.org/abs/2611.32876
-Project page: https://irmvlab.github.io/memhand.github.io
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
 ### [Who Is Ego? Scaling Cross-View Camera Wearer Identification and Segmentation beyond Humans](https://arxiv.org/abs/2611.34489)
 
 **Authors:** Yifan Jin, Zheng Zhang, Tianwen Qian, Dong Wang, Bo Zhao et al. (7 authors)
@@ -388,76 +494,6 @@ A first-person (ego) image reveals what a camera sees, but not who or what carri
 
 arXiv: https://arxiv.org/abs/2611.34489
 Project page: https://travor278.github.io/EgoRay/
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [ActiveBridge: Scaling Active Prior for Robots through Egocentric Perception-Interaction Modeling](https://arxiv.org/abs/2611.32098)
-
-**Authors:** Zixiao Gu, Qiren Qin, Yu He, Zhengyang Liu, Da Huang et al. (11 authors)
-
-**Published:** 2026-11-24 (updated 2026-11-27) | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "egocentric perception" in title; 2 distinct keyword hits
-
-**Links:** [arXiv](https://arxiv.org/abs/2611.32098) | [PDF](https://arxiv.org/pdf/2611.32098)
-
-<details>
-<summary>Abstract</summary>
-
-Robotics foundation models are now widely used for manipulation, and egocentric videos offer rich data for scaling. However, existing methods overlook the human active priors captured in egocentric videos, which limits performance in unstructured scenes. They act on given observations instead of actively seeking information as humans do. We propose ActiveBridge, a training framework that learns these human active priors and transfers them to robots through world-action modeling. We design a robot that actively controls its viewpoint through head actions to acquire the visual information needed...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-ActiveBridge: Scaling Active Prior for Robots through Egocentric Perception-Interaction Modeling
-
-Robotics foundation models are now widely used for manipulation, and egocentric videos offer rich data for scaling.
-
-arXiv: https://arxiv.org/abs/2611.32098
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [EgoLoAF: Learning Humanoid Loco-Manipulation from Egocentric Demonstrations with Hand-Object Affordances](https://arxiv.org/abs/2611.32260)
-
-**Authors:** Yiming Zeng, Jiangyuxuan Dai, Yuheng Na, Tan Zhu Xuan, Zihan Lin et al. (15 authors)
-
-**Published:** 2026-11-24 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "egocentric demonstration" in title; 2 distinct keyword hits
-
-**Also relevant to:** Vision-Language-Action Models
-
-**Links:** [arXiv](https://arxiv.org/abs/2611.32260) | [PDF](https://arxiv.org/pdf/2611.32260)
-
-<details>
-<summary>Abstract</summary>
-
-Training humanoid vision-language-action (VLA) models relies heavily on costly real-robot teleoperation. Recent efforts convert egocentric human demonstrations into humanoid training data. However, most methods still require wearable motion trackers and leave important hand-object interaction cues implicit. Many also mix in real-robot teleoperation data for VLA post-training. These dependencies limit scalable data collection, while implicit interaction cues make precise contact harder to learn. To overcome these limitations, we propose EgoLoAF, the first paradigm to derive all training data fo...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-EgoLoAF: Learning Humanoid Loco-Manipulation from Egocentric Demonstrations with Hand-Object Affordances
-
-Training humanoid vision-language-action (VLA) models relies heavily on costly real-robot teleoperation.
-
-arXiv: https://arxiv.org/abs/2611.32260
 
 #egocentric #robotlearning
 ```
@@ -605,20 +641,20 @@ Project page: https://agentap.cs.virginia.edu
 
 ---
 
-### [PAVE: Preference-Aligned Visual Egocentric Learning for the Blind and Low-Vision Users](https://arxiv.org/abs/2611.32996)
+### [RIVEN: Reaction Intent Vector and Evidence Network for Egocentric Reaction Motion Generation](https://arxiv.org/abs/2612.02003)
 
-**Authors:** Nan Li, Shaofeng Liang, Shiyun Zhao, Keni Shi, Zhencheng Huang et al. (11 authors)
+**Authors:** Wenshuo Chen, Kan Cheng, Zhenhao Wang, Junze Zhu, Shaofeng Liang et al. (9 authors)
 
-**Published:** 2026-11-24 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-01 | **Categories:** cs.CV, cs.RO | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "egocentric video" in abstract; code repo
+**Why surfaced:** "first-person video" in abstract; posted in last 2 days
 
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.32996) | [PDF](https://arxiv.org/pdf/2611.32996) | [Code](https://github.com/shawnliang420/PAVE)
+**Links:** [arXiv](https://arxiv.org/abs/2612.02003) | [PDF](https://arxiv.org/pdf/2612.02003)
 
 <details>
 <summary>Abstract</summary>
 
-Egocentric video question answering enables blind and low-vision (BLV) users to query their immediate surroundings through natural language. However, existing benchmarks and models primarily optimize for semantic agreement with reference answers, reducing visual assistance to a purely factual matching task. In real-world scenarios, a factually correct response remains practically unhelpful if it lacks the spatial orientation, actionable detail, or conciseness required by the immediate task of the user. Drawing upon real BLV egocentric videos and authentic user queries from EgoBlind, we constru...
+Egocentric reaction motion generation requires predicting how a camera wearer may physically respond to an observed event, rather than recognizing the event or synthesizing motion from an explicit action description. We study this task with real first-person videos that end before the reaction begins. Given such a clip and a fixed, sample-independent instruction, the goal is to generate a plausible 3D whole-body reaction for the wearer. Existing datasets provide incomplete supervision: egocentric benchmarks focus on action labels, text-to-motion assumes the action is given, and reaction datase...
 
 </details>
 
@@ -626,12 +662,11 @@ Egocentric video question answering enables blind and low-vision (BLV) users to 
 <summary>Share</summary>
 
 ```
-PAVE: Preference-Aligned Visual Egocentric Learning for the Blind and Low-Vision Users
+RIVEN: Reaction Intent Vector and Evidence Network for Egocentric Reaction Motion Generation
 
-Egocentric video question answering enables blind and low-vision (BLV) users to query their immediate surroundings through natural language.
+Egocentric reaction motion generation requires predicting how a camera wearer may physically respond to an observed event, rather than recognizing the event or synthesizing motion from an explicit action description.
 
-arXiv: https://arxiv.org/abs/2611.32996
-Code: https://github.com/shawnliang420/PAVE
+arXiv: https://arxiv.org/abs/2612.02003
 
 #egocentric #robotlearning
 ```
@@ -778,20 +813,20 @@ arXiv: https://arxiv.org/abs/2611.37282
 
 ---
 
-### [Ego2Real: Learning Bimanual Dexterous Manipulation from Egocentric Visuo-Tactile Demonstrations](https://arxiv.org/abs/2611.32101)
+### [EgoSOS: Benchmarking Streaming Off-Screen Sound Understanding for Proactive Egocentric Assistants](https://arxiv.org/abs/2612.01461)
 
-**Authors:** Ange Bao, Haishan Zhang, Lingzi Xie, Shuang Li, Pei Zhao et al. (7 authors)
+**Authors:** Chaeyoung Jung, Juil Koo, Kim Jun-Seong, Teja Gollapudi, Siddhant Arora et al. (15 authors)
 
-**Published:** 2026-11-24 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-01 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "egocentric human" in abstract; 2 distinct keyword hits
+**Why surfaced:** "Ego4D" in abstract; posted in last 2 days
 
-**Links:** [arXiv](https://arxiv.org/abs/2611.32101) | [PDF](https://arxiv.org/pdf/2611.32101)
+**Links:** [arXiv](https://arxiv.org/abs/2612.01461) | [PDF](https://arxiv.org/pdf/2612.01461)
 
 <details>
 <summary>Abstract</summary>
 
-Learning dexterous manipulation from egocentric human demonstrations offers a scalable path toward robot skill acquisition. Vision alone, however, provides limited information about physical contacts and the demonstrator's force intent, leading to ambiguities in interpreting hand-object interactions. Capturing human touch via tactile sensing is therefore crucial for reliable human-to-robot dexterous skill transfer. We present Ego2Real, a framework that leverages egocentric demonstrations and tactile gloves to transfer bimanual dexterous manipulation skills to robotic hands. Ego2Real incorporat...
+Omni-modal LLMs perceive streaming video and audio, making them natural candidates for proactive egocentric assistants that speak up without being asked. In egocentric streams, the sounds of objects outside the wearer's view often change, such as a microwave beeping once heating is done, and a wearer busy with another task may miss these changes. To alert the wearer to such changes, an assistant must perceive off-screen sounds and use this perception to decide when to speak up, staying silent for changes the wearer likely already knows about, such as those in view or made by the wearer. Howeve...
 
 </details>
 
@@ -799,11 +834,45 @@ Learning dexterous manipulation from egocentric human demonstrations offers a sc
 <summary>Share</summary>
 
 ```
-Ego2Real: Learning Bimanual Dexterous Manipulation from Egocentric Visuo-Tactile Demonstrations
+EgoSOS: Benchmarking Streaming Off-Screen Sound Understanding for Proactive Egocentric Assistants
 
-Learning dexterous manipulation from egocentric human demonstrations offers a scalable path toward robot skill acquisition.
+Omni-modal LLMs perceive streaming video and audio, making them natural candidates for proactive egocentric assistants that speak up without being asked.
 
-arXiv: https://arxiv.org/abs/2611.32101
+arXiv: https://arxiv.org/abs/2612.01461
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [Fit-o3: Spatio-Temporally Grounded Action Quality Assessment in Fitness Videos](https://arxiv.org/abs/2612.01826)
+
+**Authors:** Ruxiang Duan, Yi Sun, Xiaoye Liang, Yiming Huang, Yiheng Zhu et al. (6 authors)
+
+**Published:** 2026-12-01 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "EgoExo" in abstract; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.01826) | [PDF](https://arxiv.org/pdf/2612.01826)
+
+<details>
+<summary>Abstract</summary>
+
+Execution errors in fitness videos often involve subtle deviations in posture or joint coordination at specific phases of a movement. Existing action quality assessment (AQA) methods mainly provide holistic scores or textual feedback, with limited visual evidence of when and where errors occur. Linking corrections to this evidence helps learners review the affected movement and make targeted adjustments on their next attempt. Conventional video grounding uses a language query to specify the event to localize. We therefore introduce Spatio-Temporal Grounded Action Quality Assessment (STG-AQA),...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Fit-o3: Spatio-Temporally Grounded Action Quality Assessment in Fitness Videos
+
+Execution errors in fitness videos often involve subtle deviations in posture or joint coordination at specific phases of a movement.
+
+arXiv: https://arxiv.org/abs/2612.01826
 
 #egocentric #robotlearning
 ```
@@ -906,40 +975,6 @@ DexHLM: An Egocentric Dexterous Human Loco-Manipulation Dataset for Humanoids wi
 Humanoid whole-body loco-manipulation requires scalable and physically reliable demonstrations, yet existing human-object interaction (HOI) datasets lack direct contact supervision and egocentric observability, often...
 
 arXiv: https://arxiv.org/abs/2611.35954
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [LiteSTAR: Low-Rank Channel Modulation for Temporally Consistent CVD Video Compensation](https://arxiv.org/abs/2611.32140)
-
-**Authors:** Peiyang Lin, Sichen Lin, Yipeng Liao, Liqun Lin, Xu Wang et al. (6 authors)
-
-**Published:** 2026-11-24 | **Categories:** cs.CV | **Relevance:** ★☆☆☆☆
-
-**Why surfaced:** "egocentric video" in abstract
-
-**Links:** [arXiv](https://arxiv.org/abs/2611.32140) | [PDF](https://arxiv.org/pdf/2611.32140)
-
-<details>
-<summary>Abstract</summary>
-
-Color Vision Deficiency (CVD) affects a large population worldwide, yet practical recoloring must run continuously on-device. Frame-wise video recoloring produces color flickering, while existing methods rely on costly cross-frame alignment in pixel or feature space. We observe that color flickering correlates with variations in channel-wise responses, with color-sensitive variations concentrated in a low-rank subspace. Based on this observation, we propose Lightweight Spatio-Temporal Adaptive Recoloring (LiteSTAR), built around LiCaD, a plug-and-play Lightweight Channel-Adaptive Decoder. LiCa...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-LiteSTAR: Low-Rank Channel Modulation for Temporally Consistent CVD Video Compensation
-
-Color Vision Deficiency (CVD) affects a large population worldwide, yet practical recoloring must run continuously on-device.
-
-arXiv: https://arxiv.org/abs/2611.32140
 
 #egocentric #robotlearning
 ```

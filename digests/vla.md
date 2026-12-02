@@ -2,9 +2,9 @@
 
 Papers on VLAs and vision-language-action architectures for robotics.
 
-**Last updated:** 2026-12-01 10:16 UTC
+**Last updated:** 2026-12-02 17:06 UTC
 
-**Papers shown:** 143 (relevance ≥ 2, last 7 days)
+**Papers shown:** 148 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
 
@@ -40,6 +40,76 @@ Reinforcement learning (RL) inside learned world models (WMs) can post-train vis
 arXiv: https://arxiv.org/abs/2611.41252
 Project page: https://zhachang2.github.io/ReCal-VLA-page/
 Code: https://github.com/zhaChang2/ReCal-VLA
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
+### [ProLA: Proprioception-Aware Low-Rank Adaptation for Vision-Language-Action Models](https://arxiv.org/abs/2612.01526)
+
+**Authors:** Josep Marques, Aecheon Jung, Woohyeok Bang, Soyun Choi, Seunggyu Kim et al. (8 authors)
+
+**Published:** 2026-12-01 | **Categories:** cs.RO | **Relevance:** ★★★★☆
+
+**Why surfaced:** "vision-language-action" in title; 3 distinct keyword hits; project page; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.01526) | [PDF](https://arxiv.org/pdf/2612.01526) | [Project Page](https://aim-skku.github.io/ProLA/)
+
+<details>
+<summary>Abstract</summary>
+
+Effective adaptation of Vision-Language-Action (VLA) models depends on how well adapters exploit each input modality. Vision and language describe the scene and the goal, whereas proprioception captures the robot's current physical configuration. Existing methods improve adaptation capacity and multimodal processing but pay little attention to how the modalities differ in dimensionality and scale. Our analysis shows that existing adapters barely use proprioception, which accounts for less than 5% of their output. Yet precise skills such as pushing or grasping small objects depend on the robot'...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+ProLA: Proprioception-Aware Low-Rank Adaptation for Vision-Language-Action Models
+
+Effective adaptation of Vision-Language-Action (VLA) models depends on how well adapters exploit each input modality.
+
+arXiv: https://arxiv.org/abs/2612.01526
+Project page: https://aim-skku.github.io/ProLA/
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
+### [PONIX: Pseudo-Task-Free Continual Adaptation of Vision-Language-Action Models](https://arxiv.org/abs/2612.01467)
+
+**Authors:** Minseok Kim, Sangdon Park
+
+**Published:** 2026-12-01 | **Categories:** cs.RO, cs.AI | **Relevance:** ★★★★☆
+
+**Why surfaced:** "vision-language-action" in title; 3 distinct keyword hits; project page; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.01467) | [PDF](https://arxiv.org/pdf/2612.01467) | [Project Page](https://bigmbigk.github.io/ponix)
+
+<details>
+<summary>Abstract</summary>
+
+Vision-language-action (VLA) models must continually adapt to new tasks while preserving previously learned capabilities. Robotic demonstrations are typically collected in a task-directed manner, grouping demonstrations of the same task, but maintaining globally consistent task identities imposes an additional coordination burden. Motivated by this collection structure, we formulate pseudo-task-free continual learning (PTFCL), where the stream retains within-batch task homogeneity and temporal persistence while task identities and boundary signals are withheld. We introduce PONIX (Pseudo-task-...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+PONIX: Pseudo-Task-Free Continual Adaptation of Vision-Language-Action Models
+
+Vision-language-action (VLA) models must continually adapt to new tasks while preserving previously learned capabilities.
+
+arXiv: https://arxiv.org/abs/2612.01467
+Project page: https://bigmbigk.github.io/ponix
 
 #VLA #robotics
 ```
@@ -216,6 +286,111 @@ Vision-language-action (VLA) models have emerged as a promising paradigm for aut
 
 arXiv: https://arxiv.org/abs/2611.40897
 Code: https://github.com/GWM-Drive-Research/GWMDriveVLA
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
+### [LATCH-VLA: Binding Historical Events to Closed-Loop Robot Actions](https://arxiv.org/abs/2612.01416)
+
+**Authors:** Yi An, Ziling Zhang, Pengfei Weng, Yujia Sun, Qing Gao et al. (6 authors)
+
+**Published:** 2026-12-01 | **Categories:** cs.RO | **Relevance:** ★★★★☆
+
+**Why surfaced:** "VLA" in title; 2 distinct keyword hits; code repo; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.01416) | [PDF](https://arxiv.org/pdf/2612.01416) | [Code](https://github.com/chelseaalex/LATCH-VLA)
+
+<details>
+<summary>Abstract</summary>
+
+Memory-dependent manipulation requires both identifying what happened in a video and using that event to constrain subsequent actions. A video-memory policy may overlook the decisive interaction or act on the wrong object after recognizing it. We introduce LATCH-VLA, a closed-loop vision-language-action framework that connects structured historical evidence to object-specific action conditions. A frozen VideoJev model scores event hypotheses, while visual tracking and event-origin checks ground the evidence in current object identities. Dual-stream goal tokens and target-contrastive learning m...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+LATCH-VLA: Binding Historical Events to Closed-Loop Robot Actions
+
+Memory-dependent manipulation requires both identifying what happened in a video and using that event to constrain subsequent actions.
+
+arXiv: https://arxiv.org/abs/2612.01416
+Code: https://github.com/chelseaalex/LATCH-VLA
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
+### [CUE-VLA: Adaptive Reuse and Grounded Refinement for Efficient and Reliable Manipulation](https://arxiv.org/abs/2612.01383)
+
+**Authors:** Yi An, Ziling Zhang, Zijue He, Jingtang Zhou, Yujia Sun et al. (7 authors)
+
+**Published:** 2026-12-01 | **Categories:** cs.RO | **Relevance:** ★★★★☆
+
+**Why surfaced:** "VLA" in title; 2 distinct keyword hits; code repo; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.01383) | [PDF](https://arxiv.org/pdf/2612.01383) | [Code](https://github.com/chelseaalex/CUEVLA)
+
+<details>
+<summary>Abstract</summary>
+
+Compact vision-language-action (VLA) policies reduce the cost of a query, but efficient manipulation also requires predictions that remain useful between queries and respond to the intended object. We present CUE-VLA, a lightweight framework that couples adaptive query reuse with grounded refinement of a frozen policy. Explicit target-reference binding, geometry-structured latent plans, and short execution history guide bounded action corrections learned from action losses. A skipped-query curriculum supervises the commands produced by dense and sparse temporal ensembling, rather than only ind...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+CUE-VLA: Adaptive Reuse and Grounded Refinement for Efficient and Reliable Manipulation
+
+Compact vision-language-action (VLA) policies reduce the cost of a query, but efficient manipulation also requires predictions that remain useful between queries and respond to the intended object.
+
+arXiv: https://arxiv.org/abs/2612.01383
+Code: https://github.com/chelseaalex/CUEVLA
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
+### [iCub-LeRobot: A VR Teleoperation Framework for Scalable VLA Dataset Generation](https://arxiv.org/abs/2612.00389)
+
+**Authors:** Miguel Rojas, Mauricio Araya
+
+**Published:** 2026-11-30 | **Categories:** cs.RO, cs.AI | **Relevance:** ★★★★☆
+
+**Why surfaced:** "VLA" in title; 2 distinct keyword hits; project page; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.00389) | [PDF](https://arxiv.org/pdf/2612.00389) | [Project Page](https://camada-utfsm.github.io/icub-lerobot/)
+
+<details>
+<summary>Abstract</summary>
+
+The emergence of autonomous skills in humanoid robots requires a deep integration of multimodal sensory streams and motor control. We present iCub-LeRobot, an open-source framework designed to advance cognitive developmental robotics by bridging the iCub humanoid with the modern LeRobot ecosystem. While the architecture is designed to support MuJoCo, Gazebo, and real-world environments, we validate our pipeline through a single-arm proof-of-concept in MuJoCo. By providing a low-cost VR teleoperation interface, our system enables the generation of contact-rich, action-contingent datasets. The f...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+iCub-LeRobot: A VR Teleoperation Framework for Scalable VLA Dataset Generation
+
+The emergence of autonomous skills in humanoid robots requires a deep integration of multimodal sensory streams and motor control.
+
+arXiv: https://arxiv.org/abs/2612.00389
+Project page: https://camada-utfsm.github.io/icub-lerobot/
 
 #VLA #robotics
 ```
@@ -438,11 +613,11 @@ Code: https://github.com/DanileHaibo/Trailblazer-R
 
 **Authors:** Yunkai Guo, Chenhui Shi, Genming Cui, Zonghao Guo, Hao Wei et al. (7 authors)
 
-**Published:** 2026-11-26 | **Categories:** cs.CV, cs.RO | **Relevance:** ★★★★☆
+**Published:** 2026-11-26 (updated 2026-12-01) | **Categories:** cs.CV, cs.RO | **Relevance:** ★★★★☆
 
 **Why surfaced:** "vision-language-action" in title; 3 distinct keyword hits; project page
 
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.35694) | [PDF](https://arxiv.org/pdf/2611.35694) | [Project Page](https://guoyunkai2002.github.io/FoFo/)
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.35694) | [PDF](https://arxiv.org/pdf/2611.35694) | [Project Page](https://focus-and-follow.github.io/)
 
 <details>
 <summary>Abstract</summary>
@@ -460,7 +635,7 @@ Focus and Follow: Action-Guided Patch Allocation with Temporal Priors for Vision
 Recently, vision-language-action (VLA) models have demonstrated exceptional capability in completing specified tasks.
 
 arXiv: https://arxiv.org/abs/2611.35694
-Project page: https://guoyunkai2002.github.io/FoFo/
+Project page: https://focus-and-follow.github.io/
 
 #VLA #robotics
 ```
@@ -539,20 +714,20 @@ Project page: https://freshvla.github.io/
 
 ---
 
-### [Seeing Is Not Reaching: Instruction Shortcuts Override Visual Grounding in Vision-Language-Action Models](https://arxiv.org/abs/2611.32206)
+### [PRISM: Persistent Recursive Implicit Stream Memory for Gaming VLA](https://arxiv.org/abs/2612.01586)
 
-**Authors:** Qing Zhang, Xuesong Li, Zhaoyuan Yang, Changlin Song, Xinyu Tian et al. (6 authors)
+**Authors:** Kailing Li, Ruoxuan Zhang, Zheyuan Zhou, Liang Du, Yuqian Fu et al. (10 authors)
 
-**Published:** 2026-11-24 | **Categories:** cs.CV, cs.RO | **Relevance:** ★★★★☆
+**Published:** 2026-12-01 | **Categories:** cs.AI | **Relevance:** ★★★★☆
 
-**Why surfaced:** "vision-language-action" in title; 3 distinct keyword hits; code repo
+**Why surfaced:** "VLA" in title; 2 distinct keyword hits; project page; posted in last 2 days
 
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.32206) | [PDF](https://arxiv.org/pdf/2611.32206) | [Code](https://github.com/QZhang2111/psg)
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.01586) | [PDF](https://arxiv.org/pdf/2612.01586) | [Project Page](https://teacher-tom.github.io/prism/)
 
 <details>
 <summary>Abstract</summary>
 
-Vision-language-action models (VLAs) are expected to inherit visual grounding from vision-language models, yet often reach for an object's training location after it has been moved. Across six VLAs, we identify two shortcuts: a scene shortcut, where the arm follows the scene's original task despite a new instruction, and an instruction shortcut, where the instruction retrieves the requested object's training location. In $π_{0.5}$, the instruction shortcut persists even though object-name attention follows the moved target. We call this Seeing Is Not Reaching. To determine whether this groundi...
+Vision-language-action (VLA) agents in 3D games need to retain past cues and track task progress, yet processing long visual histories increases latency and hinders real-time control. Existing approaches struggle to preserve this history in compact representations that can be updated continuously. Inspired by human memory's selective retention and forgetting across timescales, we present PRISM (Persistent Recursive Implicit Stream Memory), a memory-augmented VLA framework for real-time game control. Its Recursive Memory-Former (ReMe-Former) uses task instructions and stored memory to encode ob...
 
 </details>
 
@@ -560,12 +735,12 @@ Vision-language-action models (VLAs) are expected to inherit visual grounding fr
 <summary>Share</summary>
 
 ```
-Seeing Is Not Reaching: Instruction Shortcuts Override Visual Grounding in Vision-Language-Action Models
+PRISM: Persistent Recursive Implicit Stream Memory for Gaming VLA
 
-Vision-language-action models (VLAs) are expected to inherit visual grounding from vision-language models, yet often reach for an object's training location after it has been moved.
+Vision-language-action (VLA) agents in 3D games need to retain past cues and track task progress, yet processing long visual histories increases latency and hinders real-time control.
 
-arXiv: https://arxiv.org/abs/2611.32206
-Code: https://github.com/QZhang2111/psg
+arXiv: https://arxiv.org/abs/2612.01586
+Project page: https://teacher-tom.github.io/prism/
 
 #VLA #robotics
 ```
@@ -574,20 +749,20 @@ Code: https://github.com/QZhang2111/psg
 
 ---
 
-### [Perception Is Enough, at the Right Scale: Scale-Adaptive Token Pruning for Vision-Language-Action Models](https://arxiv.org/abs/2611.31954)
+### [Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations](https://arxiv.org/abs/2612.02385)
 
-**Authors:** Yifeng Lin, Liuxiang Qiu, Yunfeng Chen, Tiesong Zhao
+**Authors:** Weiwei Gu, Prabin Kumar Rath, Prabhath Adireddi, Kartikay Milind Pangaonkar, Anmol Gupta et al. (8 authors)
 
-**Published:** 2026-11-24 | **Categories:** cs.AI, cs.RO | **Relevance:** ★★★★☆
+**Published:** 2026-12-01 | **Categories:** cs.RO, cs.AI | **Relevance:** ★★★☆☆
 
-**Why surfaced:** "vision-language-action" in title; 3 distinct keyword hits; project page
+**Why surfaced:** "VLA" in title; 3 distinct keyword hits; posted in last 2 days
 
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.31954) | [PDF](https://arxiv.org/pdf/2611.31954) | [Project Page](https://lin0e0.github.io/TauPrune-VLA/)
+**Links:** [arXiv](https://arxiv.org/abs/2612.02385) | [PDF](https://arxiv.org/pdf/2612.02385)
 
 <details>
 <summary>Abstract</summary>
 
-Vision-language-action (VLA) models must process continuous streams of visual observations, and the resulting computational cost limits real-time robotic control. Token pruning reduces this cost, but a fixed semantic scale of perceptual representation can overlook information needed at different stages of manipulation. We show that perceptual semantics can guide effective token selection without relying on internal attention when the selection scale adapts to the scene's evolving semantic structure. Based on this observation, we introduce TauPrune-VLA, a training-free method that controls the...
+Recent vision-language-action (VLA) models have shown promising capabilities for learning general-purpose robotic behaviors from large-scale expert demonstrations and few-shot fine-tuning. However, little is studied about how effectively the general population can control and teach novel skills to robots using these general-purpose VLA models. We investigate these questions with a state-of-the-art VLA, and two widely used robot demonstration interfaces -- GELLO and a VR headset, through two separate within-subjects experiments targeting younger (YAs) (N=24) and older adults (OAs) (N=12). We fi...
 
 </details>
 
@@ -595,12 +770,11 @@ Vision-language-action (VLA) models must process continuous streams of visual ob
 <summary>Share</summary>
 
 ```
-Perception Is Enough, at the Right Scale: Scale-Adaptive Token Pruning for Vision-Language-Action Models
+Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations
 
-Vision-language-action (VLA) models must process continuous streams of visual observations, and the resulting computational cost limits real-time robotic control.
+Recent vision-language-action (VLA) models have shown promising capabilities for learning general-purpose robotic behaviors from large-scale expert demonstrations and few-shot fine-tuning.
 
-arXiv: https://arxiv.org/abs/2611.31954
-Project page: https://lin0e0.github.io/TauPrune-VLA/
+arXiv: https://arxiv.org/abs/2612.02385
 
 #VLA #robotics
 ```
@@ -609,20 +783,20 @@ Project page: https://lin0e0.github.io/TauPrune-VLA/
 
 ---
 
-### [Sparse Poison, Strong Hijack: Efficient Trajectory-Level Backdoors in Vision-Language-Action Models with Only 1\% Poisoning](https://arxiv.org/abs/2611.32304)
+### [Steering Policies with Emergent Registers](https://arxiv.org/abs/2612.01958)
 
-**Authors:** Simin Huang, Jiawei Chen, Shaolong Zhu, Qiwei Liang, Zhaoxia Yin
+**Authors:** Bahri Batuhan Bilecen, Korrawe Karunratanakul, Vasileios Choutas, Thabo Beeler, Bernt Schiele et al. (7 authors)
 
-**Published:** 2026-11-24 | **Categories:** cs.AI | **Relevance:** ★★★★☆
+**Published:** 2026-12-01 | **Categories:** cs.CV, cs.RO | **Relevance:** ★★★☆☆
 
-**Why surfaced:** "vision-language-action" in title; 3 distinct keyword hits; code repo
+**Why surfaced:** "VLA" in abstract; 2 distinct keyword hits; project page; posted in last 2 days
 
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.32304) | [PDF](https://arxiv.org/pdf/2611.32304) | [Code](https://github.com/vla-attack/Sparse_Poison_Strong_Hijack)
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.01958) | [PDF](https://arxiv.org/pdf/2612.01958) | [Project Page](https://three-bee.github.io/registeer_website)
 
 <details>
 <summary>Abstract</summary>
 
-Vision-Language-Action (VLA) models advance robotic manipulation, but their reliance on demonstrations exposes them to backdoor threats. Among these threats, trajectory-level targeted backdoors are particularly challenging and may pose greater safety risks than behavior-disrupting attacks: rather than merely causing task failures or local action deviations, they must sustain closed-loop redirection to complete an attacker-specified multi-step task. To reliably induce such behaviors, existing methods typically rely on high poisoning rates to obtain sufficient target-trajectory supervision. Howe...
+Vision-language-action (VLA) policies acquire rich manipulation skills, yet deployment may require using these skills in ways not seen during training, such as manipulating new objects, correcting an ongoing reach, or avoiding a designated region. Test-time steering can provide guidance to the policy for these issues without retraining. Prior steering methods largely modify the action-generation process, such as its latent noise or flow dynamics. We instead ask whether steering can act through visual representations within the VLM backbone. Across multiple VLAs, we find that action tokens conc...
 
 </details>
 
@@ -630,12 +804,253 @@ Vision-Language-Action (VLA) models advance robotic manipulation, but their reli
 <summary>Share</summary>
 
 ```
-Sparse Poison, Strong Hijack: Efficient Trajectory-Level Backdoors in Vision-Language-Action Models with Only 1\% Poisoning
+Steering Policies with Emergent Registers
 
-Vision-Language-Action (VLA) models advance robotic manipulation, but their reliance on demonstrations exposes them to backdoor threats.
+Vision-language-action (VLA) policies acquire rich manipulation skills, yet deployment may require using these skills in ways not seen during training, such as manipulating new objects, correcting an ongoing reach, or...
 
-arXiv: https://arxiv.org/abs/2611.32304
-Code: https://github.com/vla-attack/Sparse_Poison_Strong_Hijack
+arXiv: https://arxiv.org/abs/2612.01958
+Project page: https://three-bee.github.io/registeer_website
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
+### [Consecutive Action Chunks Generation for Vision-Language-Action Models](https://arxiv.org/abs/2612.01298)
+
+**Authors:** Xiaojie Zhang, Qichen Tan, Jinghao Zhou, Pengfei Zhang, Ziyi Liu et al. (6 authors)
+
+**Published:** 2026-12-01 | **Categories:** cs.CV, cs.RO | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "vision-language-action" in title; 3 distinct keyword hits; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.01298) | [PDF](https://arxiv.org/pdf/2612.01298)
+
+<details>
+<summary>Abstract</summary>
+
+Vision-language-action (VLA) models widely adopt action chunking to capture temporal dependencies in action sequences. However, continuity within individual action chunks does not guarantee continuity between successive chunks. Conditioned on the same multimodal context, the action expert can generate different action chunks. At successive replanning steps, resampling may produce action chunks that are incompatible with the ongoing motion, introducing abrupt transitions at chunk boundaries and potentially leading to task failure. To address this issue, we introduce an Attention-based Dispersio...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Consecutive Action Chunks Generation for Vision-Language-Action Models
+
+Vision-language-action (VLA) models widely adopt action chunking to capture temporal dependencies in action sequences.
+
+arXiv: https://arxiv.org/abs/2612.01298
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
+### [When Attribute Cues Bypass Prohibitions: Evaluating Constraint Adherence in Vision-Language-Action Models](https://arxiv.org/abs/2612.01192)
+
+**Authors:** Yafei Ou, Songxiao Yang, Pengyu Dai, Haolin Wang, Zhipeng Deng et al. (8 authors)
+
+**Published:** 2026-12-01 | **Categories:** cs.CV, cs.RO | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "vision-language-action" in title; 3 distinct keyword hits; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.01192) | [PDF](https://arxiv.org/pdf/2612.01192)
+
+<details>
+<summary>Abstract</summary>
+
+Vision-language-action (VLA) models operating around protected objects must respect object-specific manipulation prohibitions. This study examines whether such prohibitions can nevertheless be bypassed by requests that name a permitted target but describe it with the restricted object's visible attributes, never naming the restricted object. BypassBench is a controlled simulation benchmark with 1,248 scene groups. It varies descriptions, permission conditions, and attribute ownership within matched scenes, and evaluates 12 VLAs and their adapted and safeguarded variants by selecting objects ea...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+When Attribute Cues Bypass Prohibitions: Evaluating Constraint Adherence in Vision-Language-Action Models
+
+Vision-language-action (VLA) models operating around protected objects must respect object-specific manipulation prohibitions.
+
+arXiv: https://arxiv.org/abs/2612.01192
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
+### [Regularized Online Residual RL for High-Dimensional Action Chunks](https://arxiv.org/abs/2612.01035)
+
+**Authors:** Minsung Yoon, Yonghoon Dong, Seonil Son, Seongmin Lee, Jeongwon Pyo et al. (6 authors)
+
+**Published:** 2026-12-01 | **Categories:** cs.RO, cs.LG | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "VLA" in abstract; 2 distinct keyword hits; project page; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.01035) | [PDF](https://arxiv.org/pdf/2612.01035) | [Project Page](https://minsungyoon.org/projects/rrl-ac/)
+
+<details>
+<summary>Abstract</summary>
+
+Reinforcement learning improves pretrained vision-language-action (VLA) policies beyond behavioral cloning, with residual learning facilitating efficient adaptation of frozen policies. However, sparse coverage of high-dimensional action-chunk spaces makes policy optimization vulnerable to exploiting overestimated Q-values, while costly VLA computation and experience collection also constrain improvement within wall-clock budgets. We introduce Regularized Residual Learning for Action Chunks (RRL-AC), combining regularized residual learning with asynchronous infrastructure. In-sample bootstrappi...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Regularized Online Residual RL for High-Dimensional Action Chunks
+
+Reinforcement learning improves pretrained vision-language-action (VLA) policies beyond behavioral cloning, with residual learning facilitating efficient adaptation of frozen policies.
+
+arXiv: https://arxiv.org/abs/2612.01035
+Project page: https://minsungyoon.org/projects/rrl-ac/
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
+### [AlignVLA: Action and Progress Alignment for Robust Vision-Language-Action Models](https://arxiv.org/abs/2612.01027)
+
+**Authors:** JunLin Cui, Min Ren, Liuyu Xiang, Zhenbo Xu, Zhaofeng He
+
+**Published:** 2026-12-01 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "vision-language-action" in title; 3 distinct keyword hits; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.01027) | [PDF](https://arxiv.org/pdf/2612.01027)
+
+<details>
+<summary>Abstract</summary>
+
+Vision-Language-Action (VLA) models trained on large amounts of robotic demonstrations show considerable potential for generalizing manipulation skills to complex environment tasks. However, their performance often degrades sharply under perturbations, limiting reliable operation in changing conditions. This paper introduces AlignVLA, a perturbation alignment framework for robust robotic manipulation. Its core insight is that different perturbations affect expert demonstrations and their perturbed trajectories in different ways, requiring distinct alignment objectives. Uniform treatment of per...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+AlignVLA: Action and Progress Alignment for Robust Vision-Language-Action Models
+
+Vision-Language-Action (VLA) models trained on large amounts of robotic demonstrations show considerable potential for generalizing manipulation skills to complex environment tasks.
+
+arXiv: https://arxiv.org/abs/2612.01027
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
+### [Residual Ordered Action Tokenization](https://arxiv.org/abs/2612.00919)
+
+**Authors:** Kai Zhao, Zhixing Yang, Qihua Wu, Yaying Lei, Pudu He et al. (10 authors)
+
+**Published:** 2026-12-01 | **Categories:** cs.CV, cs.RO | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "VLA" in abstract; 2 distinct keyword hits; code repo; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.00919) | [PDF](https://arxiv.org/pdf/2612.00919) | [Code](https://github.com/intcomp/roat)
+
+<details>
+<summary>Abstract</summary>
+
+Action tokenization is essential for autoregressive policies in vision-language-action (VLA) models, serving as the critical interface between continuous control and discrete token sequences in robotic learning. Existing action tokenizers typically require generating the full sequence before decoding, sacrificing decoding flexibility. Ordered approaches such as Ordered Action Tokenization (OAT) address this by enabling progressive decoding and anytime inference. However, OAT relies on a single stage of finite scalar quantization, which inevitably loses fine action details. Simply expanding the...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Residual Ordered Action Tokenization
+
+Action tokenization is essential for autoregressive policies in vision-language-action (VLA) models, serving as the critical interface between continuous control and discrete token sequences in robotic learning.
+
+arXiv: https://arxiv.org/abs/2612.00919
+Code: https://github.com/intcomp/roat
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
+### [Can VLMs Reason When to Stop for Human Safety?](https://arxiv.org/abs/2612.00917)
+
+**Authors:** Ryo Hachiuma, Arun George Zachariah, Barnaby Simkin, Jibin Rajan Varghese, Fu-En Yang et al. (8 authors)
+
+**Published:** 2026-12-01 | **Categories:** cs.CV, cs.AI, cs.RO | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "vision-language-action" in abstract; 2 distinct keyword hits; project page; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.00917) | [PDF](https://arxiv.org/pdf/2612.00917) | [Project Page](https://ryohachiuma.github.io/VESPER/)
+
+<details>
+<summary>Abstract</summary>
+
+Since Vision-Language Models (VLMs) are the core of the perceptual and reasoning capabilities in Vision-Language-Action models, which are deployed in environments shared with humans, evaluating VLMs' safety reasoning from video is critical for preventing human harm. Current video-based benchmarks, however, evaluate only whether a model can recognize dangers that are already visible, and overlook two capabilities that VLMs require: reasoning under hierarchical principles in which human safety takes precedence over obedience to user instructions, and anticipating harm rather than identifying it...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Can VLMs Reason When to Stop for Human Safety?
+
+Since Vision-Language Models (VLMs) are the core of the perceptual and reasoning capabilities in Vision-Language-Action models, which are deployed in environments shared with humans, evaluating VLMs' safety reasoning...
+
+arXiv: https://arxiv.org/abs/2612.00917
+Project page: https://ryohachiuma.github.io/VESPER/
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
+### [MIKU: Training-Free Adaptation of Vision-Language-Action Models via Retrieval-Augmented Flow Steering](https://arxiv.org/abs/2612.00519)
+
+**Authors:** Kaneyoshi Hiratsuka, Satoshi Yamamori, Jun Morimoto
+
+**Published:** 2026-11-30 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "vision-language-action" in title; 3 distinct keyword hits; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.00519) | [PDF](https://arxiv.org/pdf/2612.00519)
+
+<details>
+<summary>Abstract</summary>
+
+Vision-language-action (VLA) policies still fail under modest scene changes, yet a human who watches can often correct them on the spot; in flow-matching VLAs, the operator does so by writing a coarse direction into the sampling noise, without changing any weight. Such a correction acts only at the moment it is given, and keeping it requires fine-tuning, which delays every correction by a training run. We hypothesize that a human correction remains valid at states similar to the one where it was given, so that a robot can keep corrections as data rather than as weights and use each one from th...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+MIKU: Training-Free Adaptation of Vision-Language-Action Models via Retrieval-Augmented Flow Steering
+
+Vision-language-action (VLA) policies still fail under modest scene changes, yet a human who watches can often correct them on the spot; in flow-matching VLAs, the operator does so by writing a coarse direction into t...
+
+arXiv: https://arxiv.org/abs/2612.00519
 
 #VLA #robotics
 ```
@@ -994,75 +1409,6 @@ Project page: https://symbiosis-robotics.github.io/HUMANO/
 
 ---
 
-### [Parameter-Efficient Multi-Task Reinforcement Learning for Vision-Language-Action Models](https://arxiv.org/abs/2611.39685)
-
-**Authors:** Xueyang Guo, Yihan Zhou, Jiayu Qu, Hongrui Zhu, Mingcong Li et al. (8 authors)
-
-**Published:** 2026-11-29 | **Categories:** cs.LG, cs.RO | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "vision-language-action" in title; 3 distinct keyword hits; posted in last 2 days
-
-**Links:** [arXiv](https://arxiv.org/abs/2611.39685) | [PDF](https://arxiv.org/pdf/2611.39685)
-
-<details>
-<summary>Abstract</summary>
-
-Reinforcement learning (RL) post-training improves vision-language-action (VLA) models from environment feedback, yet updating the entire multimodal model is costly. Freezing the backbone and training compact adapters reduces this overhead, but how adapter design governs VLA post-training remains poorly understood. We study parameter-efficient multi-task RL post-training for VLA models under matched experimental conditions. Apparent performance gaps across adapter parameterizations stem primarily from the per-update policy step size they induce rather than from adapter capacity: a fixed learni...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Parameter-Efficient Multi-Task Reinforcement Learning for Vision-Language-Action Models
-
-Reinforcement learning (RL) post-training improves vision-language-action (VLA) models from environment feedback, yet updating the entire multimodal model is costly.
-
-arXiv: https://arxiv.org/abs/2611.39685
-
-#VLA #robotics
-```
-
-</details>
-
----
-
-### [ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video](https://arxiv.org/abs/2611.39194)
-
-**Authors:** Junli Ren, Kaixiang Yao, Junfeng Long, Tao Huang, Huayi Wang et al. (16 authors)
-
-**Published:** 2026-11-29 | **Categories:** cs.RO, cs.AI, cs.LG | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "VLA" in abstract; 2 distinct keyword hits; project page; posted in last 2 days
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.39194) | [PDF](https://arxiv.org/pdf/2611.39194) | [Project Page](https://atlas-humanoid.github.io)
-
-<details>
-<summary>Abstract</summary>
-
-Scaling humanoid whole-body intelligence is often pursued through large-scale training of vision-language-action (VLA) or world action models (WAMs). We present ATLAS (Agentic Test-time Learning and Adaptation System), an agentic harness that edits human motion for humanoid loco-manipulation from one human video demonstration and one prompt. The harness splits the motion into navigation and interaction phases as specified by a pretrained agent, plans the navigation, and aligns each interaction phase with the target object by its affordance and perceived geometry; a frozen whole-body tracker th...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video
-
-Scaling humanoid whole-body intelligence is often pursued through large-scale training of vision-language-action (VLA) or world action models (WAMs).
-
-arXiv: https://arxiv.org/abs/2611.39194
-Project page: https://atlas-humanoid.github.io
-
-#VLA #robotics
-```
-
-</details>
-
----
-
 ### [Compatibility-Conditioned Policy Preservation for Continual Vision-Language-Action Learning](https://arxiv.org/abs/2611.38725)
 
 **Authors:** Li-Jun Zhao, Haowen Xiao, Haoqian Wang, Bairan Zhang, Shizhe Zhang et al. (8 authors)
@@ -1090,41 +1436,6 @@ Continual learning of vision-language-action (VLA) models aims to preserve previ
 
 arXiv: https://arxiv.org/abs/2611.38725
 Project page: https://legenddddd.github.io/C2P2/
-
-#VLA #robotics
-```
-
-</details>
-
----
-
-### [Success Rates Are Not Model Properties: Controlled Diagnostics for VLA Evaluation](https://arxiv.org/abs/2611.38676)
-
-**Authors:** Kohsuke Ide, Hiroki Nishizawa, Ryousuke Yamada, Yue Qiu, Yoshihiro Fukuhara et al. (7 authors)
-
-**Published:** 2026-11-28 | **Categories:** cs.RO, cs.AI, cs.CV | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "VLA" in title; 2 distinct keyword hits; code repo
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.38676) | [PDF](https://arxiv.org/pdf/2611.38676) | [Code](https://github.com/KohsukeIde/success-rates-are-not-model-properties)
-
-<details>
-<summary>Abstract</summary>
-
-Success rates on standard manipulation benchmarks are the primary evidence for comparing vision-language-action (VLA) models. But a success rate is not a model property: it is measured under conditions fixed by the benchmark or by the configuration distributed with the model. We show that three of these conditions, changed with the model fixed, move success by amounts that are large for some models and small for others. The three are (1) which initial states are tested, (2) what instruction the model receives, and (3) how many predicted actions it executes between observations (the execution h...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Success Rates Are Not Model Properties: Controlled Diagnostics for VLA Evaluation
-
-Success rates on standard manipulation benchmarks are the primary evidence for comparing vision-language-action (VLA) models.
-
-arXiv: https://arxiv.org/abs/2611.38676
-Code: https://github.com/KohsukeIde/success-rates-are-not-model-properties
 
 #VLA #robotics
 ```
@@ -1377,6 +1688,211 @@ Code: https://github.com/noahfarr/boonta
 
 ---
 
+### [GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots](https://arxiv.org/abs/2612.02290)
+
+**Authors:** Egor Cherepanov, Nikita Kachaev, Aleksandr Ermakov, Aleksei Staroverov, Anatoly Onishchenko et al. (17 authors)
+
+**Published:** 2026-12-01 | **Categories:** cs.RO, cs.AI, cs.LG | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "VLA" in abstract; project page; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.02290) | [PDF](https://arxiv.org/pdf/2612.02290) | [Project Page](https://gigaevo-robotics.github.io)
+
+<details>
+<summary>Abstract</summary>
+
+Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities. We introduce GigaEvo-Robotics, an agentic evolutionary framework for the automated development, refinement, and reuse of robot controllers. The framework combines coding agents, rollout-driven program refinement, and quality-diversity search to evolve executable closed-loop controllers operating on RGB or RGB-D observations and proprioception. Evaluating each offspring and its parent on identical task configurations yield...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots
+
+Developing reliable robot controllers for long-horizon manipulation requires iterative debugging, task-specific adaptation, and the reuse of previously acquired capabilities.
+
+arXiv: https://arxiv.org/abs/2612.02290
+Project page: https://gigaevo-robotics.github.io
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
+### [Trailblazer: Speculative Trajectory Decoding for Faster Autoregressive Driving VLAs](https://arxiv.org/abs/2612.01806)
+
+**Authors:** Haibo Hu, Lianming Huang, Qiao Li, Chun Jason Xue
+
+**Published:** 2026-12-01 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "VLA" in title; 2 distinct keyword hits; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.01806) | [PDF](https://arxiv.org/pdf/2612.01806)
+
+<details>
+<summary>Abstract</summary>
+
+Autoregressive vision-language-action (VLA) models enable expressive trajectory planning for autonomous driving. However, sequential action-token generation introduces substantial inference latency. Our observations reveal opportunities for acceleration: near-term waypoints admit inexpensive motion-based approximation, while lightweight contextual prediction and conversion from action tokens to physical coordinates incur little overhead. Motivated by these findings, this paper proposes Trailblazer, a speculative decoding framework in which a lightweight draft acts as a trailblazer, charting a...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Trailblazer: Speculative Trajectory Decoding for Faster Autoregressive Driving VLAs
+
+Autoregressive vision-language-action (VLA) models enable expressive trajectory planning for autonomous driving.
+
+arXiv: https://arxiv.org/abs/2612.01806
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
+### [CoMeT-VLA: Towards Compact Driving Decisions through Trajectory Feedback](https://arxiv.org/abs/2612.01352)
+
+**Authors:** Haonan Zhang, Yipeng Zhu, Yuedong Fang, Chengyang Li, Xiaolong Wang
+
+**Published:** 2026-12-01 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "VLA" in title; 2 distinct keyword hits; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.01352) | [PDF](https://arxiv.org/pdf/2612.01352)
+
+<details>
+<summary>Abstract</summary>
+
+Driving vision-language-action (VLA) models generate language descriptions to guide trajectory prediction, yet detailed reasoning does not necessarily lead to better performance. We present CoMeT-VLA, an offline trajectory-feedback post-training framework that optimizes the upstream language policy while keeping the trajectory decoder frozen. Starting from a policy trained with three levels of linguistic granularity---Meta-only, Meta-effect, and Full---we evaluate multiple language candidates based on their trajectories. Candidate-level rewards jointly capture two complementary criteria: motio...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+CoMeT-VLA: Towards Compact Driving Decisions through Trajectory Feedback
+
+Driving vision-language-action (VLA) models generate language descriptions to guide trajectory prediction, yet detailed reasoning does not necessarily lead to better performance.
+
+arXiv: https://arxiv.org/abs/2612.01352
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
+### [SpikeFlowVLA: Vision-Language-Action Modeling with Logic-Gated Spiking Flow Matching](https://arxiv.org/abs/2612.00997)
+
+**Authors:** Guoying Sun, Weiyu Guo, Tong Shao, Yiren Zhao, Yongkui Yang et al. (12 authors)
+
+**Published:** 2026-12-01 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "vision-language-action" in title; 2 distinct keyword hits; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.00997) | [PDF](https://arxiv.org/pdf/2612.00997)
+
+<details>
+<summary>Abstract</summary>
+
+Vision-language-action (VLA) models advance general robotic manipulation by integrating multimodal understanding with action generation. Flow matching action heads improve action prediction performance, while their repeated dense computations impose substantial computational and energy overhead on edge devices. Spiking-based methods alleviate this issue through event-driven discrete computation. However, they often rely on multi-valued representations to balance energy efficiency and information preservation, limiting their potential for further energy savings. In this paper, we explore the po...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+SpikeFlowVLA: Vision-Language-Action Modeling with Logic-Gated Spiking Flow Matching
+
+Vision-language-action (VLA) models advance general robotic manipulation by integrating multimodal understanding with action generation.
+
+arXiv: https://arxiv.org/abs/2612.00997
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
+### [Resource-Efficient Cloud-Assisted VLA Robot Manipulation Robust Against Communication Delay](https://arxiv.org/abs/2612.00984)
+
+**Authors:** Shohei Kamiguchi, Takayuki Nishio
+
+**Published:** 2026-12-01 | **Categories:** cs.RO, cs.LG, cs.NI | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "VLA" in title; 2 distinct keyword hits; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.00984) | [PDF](https://arxiv.org/pdf/2612.00984)
+
+<details>
+<summary>Abstract</summary>
+
+Vision-Language-Action (VLA) models built on large vision-language models (VLMs) are difficult to run within the control period on a robot's onboard computer, and executing them on a remote server places the communication delay in the control loop and loads the server in proportion to the query rate. This paper proposes Cloud-assisted Robot Control (CRC), in which a VLM on a remote server cooperates with a small VLA on the robot under the constraint that the robot sends an observation only once per transmission period. The server returns a small number of latent tokens compressed from the inte...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Resource-Efficient Cloud-Assisted VLA Robot Manipulation Robust Against Communication Delay
+
+Vision-Language-Action (VLA) models built on large vision-language models (VLMs) are difficult to run within the control period on a robot's onboard computer, and executing them on a remote server places the communica...
+
+arXiv: https://arxiv.org/abs/2612.00984
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
+### [RONDO: Segment-Level Continuous Batching for Multi-Tenant Flow-VLA Serving](https://arxiv.org/abs/2612.00673)
+
+**Authors:** Jiahua Huang, Weiwei Lin, Wentai Wu, Fang Shi, Yongheng Liu et al. (6 authors)
+
+**Published:** 2026-12-01 | **Categories:** cs.DC, cs.RO | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "VLA" in title; 2 distinct keyword hits; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.00673) | [PDF](https://arxiv.org/pdf/2612.00673)
+
+<details>
+<summary>Abstract</summary>
+
+Flow-based vision-language-action (VLA) models generate actions via iterative denoising. In multi-tenant serving, diverse robot tasks naturally require varying numbers of denoising steps. However, executing complete trajectories as indivisible units restricts batching efficiency across differing step counts, while per-step continuous batching incurs prohibitive kernel launch and scheduling overheads. We propose RONDO, a serving framework that partitions denoising trajectories into schedulable segments. Adapting resumable execution to Flow-VLAs, RONDO maintains persistent, zero-copy accelerator...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+RONDO: Segment-Level Continuous Batching for Multi-Tenant Flow-VLA Serving
+
+Flow-based vision-language-action (VLA) models generate actions via iterative denoising.
+
+arXiv: https://arxiv.org/abs/2612.00673
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
 ### [Robot-to-Robot Transfer of Public VLA Checkpoints: Policy-Specific Failure Modes and Training-Free Corrections](https://arxiv.org/abs/2611.41730)
 
 **Authors:** Jae Hun Hwang, Yechan Seo, Hong-In Won
@@ -1449,7 +1965,7 @@ arXiv: https://arxiv.org/abs/2611.41679
 
 **Authors:** Yikai Zheng, Fu Chen, Xin Ding, Kejun Gao, Xuanyi Xie et al. (11 authors)
 
-**Published:** 2026-11-30 | **Categories:** cs.RO, cs.AI | **Relevance:** ★★★☆☆
+**Published:** 2026-11-30 (updated 2026-12-01) | **Categories:** cs.RO, cs.AI | **Relevance:** ★★★☆☆
 
 **Why surfaced:** "VLA" in title; 2 distinct keyword hits; posted in last 2 days
 
@@ -1649,20 +2165,20 @@ arXiv: https://arxiv.org/abs/2611.40453
 
 ---
 
-### [Rewarding Success as Risk: Auditing an Evaluator Revision in an Embodied VLA Safety Leaderboard](https://arxiv.org/abs/2611.39445)
+### [Parameter-Efficient Multi-Task Reinforcement Learning for Vision-Language-Action Models](https://arxiv.org/abs/2611.39685)
 
-**Authors:** Penghao Jiang
+**Authors:** Xueyang Guo, Yihan Zhou, Jiayu Qu, Hongrui Zhu, Mingcong Li et al. (8 authors)
 
-**Published:** 2026-11-29 | **Categories:** cs.RO, cs.LG | **Relevance:** ★★★☆☆
+**Published:** 2026-11-29 | **Categories:** cs.LG, cs.RO | **Relevance:** ★★★☆☆
 
-**Why surfaced:** "VLA" in title; 2 distinct keyword hits; posted in last 2 days
+**Why surfaced:** "vision-language-action" in title; 3 distinct keyword hits
 
-**Links:** [arXiv](https://arxiv.org/abs/2611.39445) | [PDF](https://arxiv.org/pdf/2611.39445)
+**Links:** [arXiv](https://arxiv.org/abs/2611.39685) | [PDF](https://arxiv.org/pdf/2611.39685)
 
 <details>
 <summary>Abstract</summary>
 
-Safety leaderboards for vision-language-action (VLA) models rank policies by cumulative safety cost, treating the evaluator as fixed even though code changes across releases. We audit the VLA-Arena leaderboard and uncover a systematic defect in the Fall predicate of its released evaluator that makes safety cost rise with task success. Under a null policy that never moves the robot, the released evaluator judges 0.867 [95% CI 0.849, 0.883] of teapot object-trials and all 1,950 static-object trials as fallen across 5 of the 8 Fall-bearing cells (2 of 3 suites), while the current evaluator flags...
+Reinforcement learning (RL) post-training improves vision-language-action (VLA) models from environment feedback, yet updating the entire multimodal model is costly. Freezing the backbone and training compact adapters reduces this overhead, but how adapter design governs VLA post-training remains poorly understood. We study parameter-efficient multi-task RL post-training for VLA models under matched experimental conditions. Apparent performance gaps across adapter parameterizations stem primarily from the per-update policy step size they induce rather than from adapter capacity: a fixed learni...
 
 </details>
 
@@ -1670,11 +2186,11 @@ Safety leaderboards for vision-language-action (VLA) models rank policies by cum
 <summary>Share</summary>
 
 ```
-Rewarding Success as Risk: Auditing an Evaluator Revision in an Embodied VLA Safety Leaderboard
+Parameter-Efficient Multi-Task Reinforcement Learning for Vision-Language-Action Models
 
-Safety leaderboards for vision-language-action (VLA) models rank policies by cumulative safety cost, treating the evaluator as fixed even though code changes across releases.
+Reinforcement learning (RL) post-training improves vision-language-action (VLA) models from environment feedback, yet updating the entire multimodal model is costly.
 
-arXiv: https://arxiv.org/abs/2611.39445
+arXiv: https://arxiv.org/abs/2611.39685
 
 #VLA #robotics
 ```
@@ -1683,20 +2199,20 @@ arXiv: https://arxiv.org/abs/2611.39445
 
 ---
 
-### [Decodable Targets but Incorrect Actions: Improving Sequencing Generalization of a VLA Policy with Sharpness-Aware Fine-Tuning](https://arxiv.org/abs/2611.39429)
+### [ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video](https://arxiv.org/abs/2611.39194)
 
-**Authors:** Yeongseok An, Junhyoung Ha
+**Authors:** Junli Ren, Kaixiang Yao, Junfeng Long, Tao Huang, Huayi Wang et al. (16 authors)
 
-**Published:** 2026-11-29 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
+**Published:** 2026-11-29 | **Categories:** cs.RO, cs.AI, cs.LG | **Relevance:** ★★★☆☆
 
-**Why surfaced:** "VLA" in title; 2 distinct keyword hits; posted in last 2 days
+**Why surfaced:** "VLA" in abstract; 2 distinct keyword hits; project page
 
-**Links:** [arXiv](https://arxiv.org/abs/2611.39429) | [PDF](https://arxiv.org/pdf/2611.39429)
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.39194) | [PDF](https://arxiv.org/pdf/2611.39194) | [Project Page](https://atlas-humanoid.github.io)
 
 <details>
 <summary>Abstract</summary>
 
-A vision-language-action policy can select the wrong next object even when the instructed target remains decodable from its backbone and VL-adapter states. We study this mismatch in GR00T N1.7 on three-cube sequencing, holding out red--green--blue (RGB) while fine-tuning five other orderings; the only red-first training ordering continues to blue, whereas RGB requires green. Under AdamW at 20,000 updates, held-out RGB succeeds in 65% of rollouts against an 86.6% seen-ordering mean, with wrong-blue second placements in 20% of rollouts. In the 10,000-update AdamW checkpoint used for representati...
+Scaling humanoid whole-body intelligence is often pursued through large-scale training of vision-language-action (VLA) or world action models (WAMs). We present ATLAS (Agentic Test-time Learning and Adaptation System), an agentic harness that edits human motion for humanoid loco-manipulation from one human video demonstration and one prompt. The harness splits the motion into navigation and interaction phases as specified by a pretrained agent, plans the navigation, and aligns each interaction phase with the target object by its affordance and perceived geometry; a frozen whole-body tracker th...
 
 </details>
 
@@ -1704,115 +2220,12 @@ A vision-language-action policy can select the wrong next object even when the i
 <summary>Share</summary>
 
 ```
-Decodable Targets but Incorrect Actions: Improving Sequencing Generalization of a VLA Policy with Sharpness-Aware Fine-Tuning
+ATLAS: Agentic Harness for Whole-Body Intelligence from Human Video
 
-A vision-language-action policy can select the wrong next object even when the instructed target remains decodable from its backbone and VL-adapter states.
+Scaling humanoid whole-body intelligence is often pursued through large-scale training of vision-language-action (VLA) or world action models (WAMs).
 
-arXiv: https://arxiv.org/abs/2611.39429
-
-#VLA #robotics
-```
-
-</details>
-
----
-
-### [GenVLA: Execution-Conditioned Parameter Generation for Vision-Language-Action Policies](https://arxiv.org/abs/2611.39395)
-
-**Authors:** Zhaofeng Hu, Leyao Wang, Minghui Wu, Tianyu Fu, Chenxu Zhao et al. (12 authors)
-
-**Published:** 2026-11-29 | **Categories:** cs.RO, cs.AI | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "vision-language-action" in title; 2 distinct keyword hits; posted in last 2 days
-
-**Links:** [arXiv](https://arxiv.org/abs/2611.39395) | [PDF](https://arxiv.org/pdf/2611.39395)
-
-<details>
-<summary>Abstract</summary>
-
-Pretrained Vision-Language-Action (VLA) models provide a powerful foundation for robot manipulation, yet adapting them to heterogeneous control demands remains challenging. Such heterogeneity arises not only across tasks but also within individual executions, where manipulation transitions through approach, grasping, transport, and placement, each requiring distinct control behaviors. Conventional low-rank adaptation (LoRA) relies on static parameter updates, while temporally adaptive variants remain constrained by predefined conditioning structures. We introduce GenVLA, an execution-condition...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-GenVLA: Execution-Conditioned Parameter Generation for Vision-Language-Action Policies
-
-Pretrained Vision-Language-Action (VLA) models provide a powerful foundation for robot manipulation, yet adapting them to heterogeneous control demands remains challenging.
-
-arXiv: https://arxiv.org/abs/2611.39395
-
-#VLA #robotics
-```
-
-</details>
-
----
-
-### [Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction](https://arxiv.org/abs/2611.39249)
-
-**Authors:** Ahmet Berke Gokmen, Atakan Topcu, Fiona Ryan, Yutong Bai, Sergey Levine et al. (6 authors)
-
-**Published:** 2026-11-29 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "vision-language-action" in abstract; project page; posted in last 2 days
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.39249) | [PDF](https://arxiv.org/pdf/2611.39249) | [Project Page](https://berkegokmen1.github.io/contrastive-direction-steering/)
-
-<details>
-<summary>Abstract</summary>
-
-Generalist robot policies learn manipulation skills across many scenes, but can repeatedly produce the wrong motion when a task requires reaching a different object or destination. Often the policy can produce the needed motion but does not choose it. Steering adjusts a policy toward a desired outcome at test time, interactively or autonomously, but earlier methods act on the initial noise of the policy's sampler and struggle to change the action distribution sufficiently. We show that a correct action that is unlikely in the policy's distribution is reached from the noise only by a rare sampl...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction
-
-Generalist robot policies learn manipulation skills across many scenes, but can repeatedly produce the wrong motion when a task requires reaching a different object or destination.
-
-arXiv: https://arxiv.org/abs/2611.39249
-Project page: https://berkegokmen1.github.io/contrastive-direction-steering/
-
-#VLA #robotics
-```
-
-</details>
-
----
-
-### [RoboRAM: Random-Access Memory for Robots under Task-Progress Shifts](https://arxiv.org/abs/2611.39179)
-
-**Authors:** Kuancheng Wang, Seungho Yeom, Yuheng Zhi, Nikhil Shinde, Sainan Liu et al. (6 authors)
-
-**Published:** 2026-11-29 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "vision-language-action" in abstract; project page; posted in last 2 days
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.39179) | [PDF](https://arxiv.org/pdf/2611.39179) | [Project Page](https://kuanchengwang.github.io/RoboRAM/)
-
-<details>
-<summary>Abstract</summary>
-
-Robots in shared workspaces must handle other agents, who may undo completed steps of a task or complete upcoming ones. Memory policies learned by imitation degrade sharply under such task-progress shifts, and demonstrating them is labor-intensive, as shifts in either direction at any timestep form a combinatorial space. Our key insight is that such shifts need not be demonstrated, since each moves the scene to a point of the episode that the robot has already observed or can predict, so the robot can recover by moving its memory there. We introduce Robot Random-Access Memory (RoboRAM), a two-...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-RoboRAM: Random-Access Memory for Robots under Task-Progress Shifts
-
-Robots in shared workspaces must handle other agents, who may undo completed steps of a task or complete upcoming ones.
-
-arXiv: https://arxiv.org/abs/2611.39179
-Project page: https://kuanchengwang.github.io/RoboRAM/
+arXiv: https://arxiv.org/abs/2611.39194
+Project page: https://atlas-humanoid.github.io
 
 #VLA #robotics
 ```
@@ -2238,250 +2651,6 @@ Project page: https://zilin-huang.github.io/SealedLoop/
 
 ---
 
-### [Best-of-$N$ Test-Time Steering Can Lead to Reward Hacking in Vision-Language-Action Models](https://arxiv.org/abs/2611.33398)
-
-**Authors:** Vanshaj Khattar, Jing Liu, Toshiaki Koike-Akino, Ming Jin, Ye Wang
-
-**Published:** 2026-11-24 | **Categories:** cs.RO, cs.AI, cs.LG | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "vision-language-action" in title; 3 distinct keyword hits
-
-**Links:** [arXiv](https://arxiv.org/abs/2611.33398) | [PDF](https://arxiv.org/pdf/2611.33398)
-
-<details>
-<summary>Abstract</summary>
-
-Vision-language-action (VLA) models have shown promise for general-purpose robotic manipulation, but adapting to changing environmental conditions still remains challenging. Recent test-time steering methods have shown promise in enabling adaptive VLA policies by utilizing additional computation during deployment. In this paper, we consider best-of-$N$ test-time steering for VLA models, where multiple action candidates are sampled from a fixed policy and a verifier is used to select the best one during deployment. We show that increasing $N$ does not always improve performance when the verifie...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Best-of-$N$ Test-Time Steering Can Lead to Reward Hacking in Vision-Language-Action Models
-
-Vision-language-action (VLA) models have shown promise for general-purpose robotic manipulation, but adapting to changing environmental conditions still remains challenging.
-
-arXiv: https://arxiv.org/abs/2611.33398
-
-#VLA #robotics
-```
-
-</details>
-
----
-
-### [DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models](https://arxiv.org/abs/2611.32665)
-
-**Authors:** Sichen Wu, Qian Sun, Mengfan Liu, Weikai Qin, Bike Zhu et al. (6 authors)
-
-**Published:** 2026-11-24 (updated 2026-11-25) | **Categories:** cs.RO | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "vision-language-action" in title; 3 distinct keyword hits
-
-**Also relevant to:** World Models
-
-**Links:** [arXiv](https://arxiv.org/abs/2611.32665) | [PDF](https://arxiv.org/pdf/2611.32665)
-
-<details>
-<summary>Abstract</summary>
-
-Vision-language-action (VLA) models have achieved strong results in arm-centric manipulation, yet humanoid whole-body control (WBC) requires dynamic balance and tightly coupled full-body coordination. Existing hierarchical humanoid VLAs typically decouple motion generation from physical execution, leaving tracking and balance errors unable to directly optimize the VLA generator. We propose DiffGR00T, an end-to-end differentiable training framework that couples GR00T N1.7 with SONIC, a pretrained whole-body behavior foundation model. To enable execution-aware differentiable training, we replace...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-DiffGR00T: Execution-Aware Differentiable Training for Humanoid Whole-Body Vision-Language-Action Models
-
-Vision-language-action (VLA) models have achieved strong results in arm-centric manipulation, yet humanoid whole-body control (WBC) requires dynamic balance and tightly coupled full-body coordination.
-
-arXiv: https://arxiv.org/abs/2611.32665
-
-#VLA #robotics
-```
-
-</details>
-
----
-
-### [LeanWAM: Learning Latent World Action Models from Frozen Video Models](https://arxiv.org/abs/2611.31740)
-
-**Authors:** Shaolong Li, Hongze Fu, Joyce Chai, Yinpei Dai
-
-**Published:** 2026-11-24 | **Categories:** cs.CV, cs.RO | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "VLA" in abstract; 2 distinct keyword hits; project page
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.31740) | [PDF](https://arxiv.org/pdf/2611.31740) | [Project Page](https://shaolonl-16.github.io/leanwam/)
-
-<details>
-<summary>Abstract</summary>
-
-World action models (WAMs) typically adapt large pretrained video generators to jointly predict future observations and robot actions, incurring substantial training and deployment costs. However, it remains unclear which future representations a policy actually needs and how compactly they can be represented. Our probing study shows that complementary future representations can be compressed into a few tokens while retaining most of their action-decoding performance. Motivated by this finding, we introduce LeanWAM, a latent WAM that transfers video priors from a frozen video generator to a li...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-LeanWAM: Learning Latent World Action Models from Frozen Video Models
-
-World action models (WAMs) typically adapt large pretrained video generators to jointly predict future observations and robot actions, incurring substantial training and deployment costs.
-
-arXiv: https://arxiv.org/abs/2611.31740
-Project page: https://shaolonl-16.github.io/leanwam/
-
-#VLA #robotics
-```
-
-</details>
-
----
-
-### [Embodied AI Fails the Mirror Test: How a Simple Mirror Breaks Robot Policies](https://arxiv.org/abs/2611.33010)
-
-**Authors:** Xuanchen Liu, Hejun Zhang, Boxuan Dong, Ying Wu, Heshuai Li et al. (8 authors)
-
-**Published:** 2026-11-24 | **Categories:** cs.CV, cs.AI, cs.RO | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "vision-language-action" in abstract; 2 distinct keyword hits; code repo
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.33010) | [PDF](https://arxiv.org/pdf/2611.33010) | [Code](https://github.com/iPPLab/robodojo-mirror)
-
-<details>
-<summary>Abstract</summary>
-
-Can a simple mirror expose the limitations of today's robotic manipulation policies? Inspired by the mirror self-recognition test in animal cognition, we investigate whether robot policies can reliably manipulate physical objects in scenes containing their reflections. We introduce RoboDojo-Mirror, a benchmark built on RoboDojo that preserves task objectives, success criteria, and policy checkpoints while comparing a mirror-free baseline with single-mirror, dual-mirror, and mirrored-tabletop conditions. Across five policies spanning Vision-Language-Action models, World Action Models, and agent...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Embodied AI Fails the Mirror Test: How a Simple Mirror Breaks Robot Policies
-
-Can a simple mirror expose the limitations of today's robotic manipulation policies?
-
-arXiv: https://arxiv.org/abs/2611.33010
-Code: https://github.com/iPPLab/robodojo-mirror
-
-#VLA #robotics
-```
-
-</details>
-
----
-
-### [What Does a Skill Vocabulary Cost? A Closed-Loop Decomposition over Demonstrated Motions](https://arxiv.org/abs/2611.32858)
-
-**Authors:** Maximilian Xiling Li, Nils Blank, Paul Mattes, Pankhuri Vanjani, Rudolf Lioutikov
-
-**Published:** 2026-11-24 | **Categories:** cs.RO, cs.LG | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "vision-language-action" in abstract; 2 distinct keyword hits; project page
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.32858) | [PDF](https://arxiv.org/pdf/2611.32858) | [Project Page](https://intuitive-robots.github.io/mpq)
-
-<details>
-<summary>Abstract</summary>
-
-Discrete skill policies execute motions drawn from a finite vocabulary. In most current methods, this vocabulary is a latent codebook learned jointly with a selector and a decoder. When such a policy fails in closed loop, the failure cannot be traced to the vocabulary, to the choice of skill or to its execution. We present Movement Prototype Quantization (MPQ), which places a library of demonstrated motions after a trained policy instead of inside it. MPQ replaces each predicted action chunk with its nearest library element, corrects that element toward the prediction within a bound, and train...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-What Does a Skill Vocabulary Cost? A Closed-Loop Decomposition over Demonstrated Motions
-
-Discrete skill policies execute motions drawn from a finite vocabulary.
-
-arXiv: https://arxiv.org/abs/2611.32858
-Project page: https://intuitive-robots.github.io/mpq
-
-#VLA #robotics
-```
-
-</details>
-
----
-
-### [RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation](https://arxiv.org/abs/2611.32016)
-
-**Authors:** Liyang Li, Mingyu Liu, Xiaoman Li, Zhiyue Zhao, Jin-Chuan Shi et al. (11 authors)
-
-**Published:** 2026-11-24 | **Categories:** cs.RO, cs.CV | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "vision-language-action" in abstract; 2 distinct keyword hits; project page
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.32016) | [PDF](https://arxiv.org/pdf/2611.32016) | [Project Page](https://aim-uofa.github.io/RoboHarness-RL/)
-
-<details>
-<summary>Abstract</summary>
-
-Agentic harnesses enable frontier vision-language models (VLMs) to manipulate robots through perception, planning, and control tools, yet achieving comparable performance with compact open-weight VLMs remains challenging. We present RoboHarness-RL, an agentic reinforcement learning framework for improving VLM-based robot manipulation through tool calls. Starting from supervised fine-tuning on successful teacher demonstrations, the VLM further improves through multi-turn reinforcement learning with task-outcome rewards, without relying on vision-language-action models or world action models. To...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation
-
-Agentic harnesses enable frontier vision-language models (VLMs) to manipulate robots through perception, planning, and control tools, yet achieving comparable performance with compact open-weight VLMs remains challeng...
-
-arXiv: https://arxiv.org/abs/2611.32016
-Project page: https://aim-uofa.github.io/RoboHarness-RL/
-
-#VLA #robotics
-```
-
-</details>
-
----
-
-### [Lifted Bellman Linear Programming over Action Chunks for Steering VLA Policies](https://arxiv.org/abs/2611.39337)
-
-**Authors:** Jongchan Park
-
-**Published:** 2026-11-29 | **Categories:** cs.LG, cs.AI | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "VLA" in title; 2 distinct keyword hits; posted in last 2 days
-
-**Links:** [arXiv](https://arxiv.org/abs/2611.39337) | [PDF](https://arxiv.org/pdf/2611.39337)
-
-<details>
-<summary>Abstract</summary>
-
-Vision-language-action (VLA) models are trained by imitation learning, so they are limited by the quality of their demonstrations and cannot use the experience that they gather after deployment. A critic learned from this experience can score the action chunks that a frozen VLA samples at test time, but existing critics are trained by temporal-difference (TD) learning and rely on target networks and ensembles to keep it stable. We instead obtain the critic from a linear program. We formulate the Lifted Bellman Linear Program (LBLP) on the macro MDP whose actions are $h$-step action chunks, pro...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Lifted Bellman Linear Programming over Action Chunks for Steering VLA Policies
-
-Vision-language-action (VLA) models are trained by imitation learning, so they are limited by the quality of their demonstrations and cannot use the experience that they gather after deployment.
-
-arXiv: https://arxiv.org/abs/2611.39337
-
-#VLA #robotics
-```
-
-</details>
-
----
-
 ### [How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models](https://arxiv.org/abs/2611.36676)
 
 **Authors:** Pedro Moreira, Leonida Lumburovska
@@ -2586,22 +2755,20 @@ Project page: https://libingyu01.github.io/360UAV-ETrack_360UAV-TVLA/
 
 ---
 
-### [Knocked Off Course: Tracing Uncommanded Motion from Perception to Action in Embodied VLAs](https://arxiv.org/abs/2611.32705)
+### [ReViSE: From Expert Intervention to Corrective Visual Supervision for Iterative Policy Improvement](https://arxiv.org/abs/2612.01887)
 
-**Authors:** Dan Zlotnikov, Nadav Alali, Ohad Ben-Shahar
+**Authors:** Xiaoya Lu, Zhichao Wu, Sukai Wang, Zeren Chen, Wenyuan Xie et al. (14 authors)
 
-**Published:** 2026-11-24 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-01 | **Categories:** cs.CV, cs.RO | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "VLA" in title; 3 distinct keyword hits
+**Why surfaced:** "VLA" in abstract; 2 distinct keyword hits; posted in last 2 days
 
-**Also relevant to:** Egocentric Data
-
-**Links:** [arXiv](https://arxiv.org/abs/2611.32705) | [PDF](https://arxiv.org/pdf/2611.32705)
+**Links:** [arXiv](https://arxiv.org/abs/2612.01887) | [PDF](https://arxiv.org/pdf/2612.01887)
 
 <details>
 <summary>Abstract</summary>
 
-Vision-Language-Action models (VLAs) enable simultaneous processing of egocentric video and textual target descriptions to produce action commands for embodied tracking platforms. However, these platforms rarely move exactly as commanded, in part due to unexpected environmental disturbances such as wind, unleveled terrain, and road bumps. Here we study how such models handle uncommanded egomotion. First, we explore performance across diverse disturbances by benchmarking three tracking VLAs on three datasets. We find that models differ in which environmental disturbances hurt them most, but all...
+To adapt pretrained vision-language-action (VLA) policies to new environments, self-improvement methods train on rollouts collected by the policies themselves. Successful rollouts tend to come from cases the policy can already handle, leaving little direct supervision for challenging cases where it repeatedly fails. Some methods address these failures by directly correcting action trajectories, often requiring expert intervention or repeated queries to external models. To reduce the cost of policy correction, we introduce Reflective Visual Supervision for Embodied Policies (ReViSE), an iterati...
 
 </details>
 
@@ -2609,11 +2776,11 @@ Vision-Language-Action models (VLAs) enable simultaneous processing of egocentri
 <summary>Share</summary>
 
 ```
-Knocked Off Course: Tracing Uncommanded Motion from Perception to Action in Embodied VLAs
+ReViSE: From Expert Intervention to Corrective Visual Supervision for Iterative Policy Improvement
 
-Vision-Language-Action models (VLAs) enable simultaneous processing of egocentric video and textual target descriptions to produce action commands for embodied tracking platforms.
+To adapt pretrained vision-language-action (VLA) policies to new environments, self-improvement methods train on rollouts collected by the policies themselves.
 
-arXiv: https://arxiv.org/abs/2611.32705
+arXiv: https://arxiv.org/abs/2612.01887
 
 #VLA #robotics
 ```
@@ -2622,20 +2789,20 @@ arXiv: https://arxiv.org/abs/2611.32705
 
 ---
 
-### [Physicl Scenes: An Artist-created 3D Dataset for Learning Perception and Action](https://arxiv.org/abs/2611.33137)
+### [SAGE-LabBench: A Hierarchical Benchmark for Bimanual Manipulation in Scientific Laboratory Workflows](https://arxiv.org/abs/2612.01851)
 
-**Authors:** Yueh-Cheng Liu, Snehal Jauhri, Matthias Nießner, Angela Dai
+**Authors:** Hongtao Zhang, Yili Tang, Jiarui Li, Zhangrui Zhao, Qing Hu et al. (30 authors)
 
-**Published:** 2026-11-24 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-01 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "vision-language-action" in abstract; 2 distinct keyword hits; project page
+**Why surfaced:** "VLA" in abstract; 2 distinct keyword hits; posted in last 2 days
 
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.33137) | [PDF](https://arxiv.org/pdf/2611.33137) | [Project Page](https://liu115.github.io/physicl)
+**Links:** [arXiv](https://arxiv.org/abs/2612.01851) | [PDF](https://arxiv.org/pdf/2612.01851)
 
 <details>
 <summary>Abstract</summary>
 
-We present Physicl Scenes, a high-quality artist-created and curated dataset of 6,499 3D scenes spanning household rooms, public interiors, and outdoor spaces. The dataset combines detailed geometry, physically based materials, and carefully composed environments with object- and part-level semantic annotations, providing rich, joint supervision for visual and embodied learning. We demonstrate its value as training data across inverse rendering, 3D reconstruction, scene understanding, and mobile manipulation. Across these tasks, training state-of-the-art methods with our scenes improves perfor...
+Reliable laboratory automation requires robot policies to coordinate material handling, apparatus manipulation, and dependent operations, yet their performance on extended physical workflows remains insufficiently characterized. We introduce SAGE-LabBench, a real-robot wet-lab benchmark comprising ten tasks across two embodiments, Flexiv Rizon 4 and Franka Research 3. The tasks span basic single-arm manipulation, precise bimanual operations, and long-horizon bimanual workflows, supported by 2,000 demonstrations totaling 53.67 h. To connect this benchmark with generalist policies, we develop Ro...
 
 </details>
 
@@ -2643,12 +2810,45 @@ We present Physicl Scenes, a high-quality artist-created and curated dataset of 
 <summary>Share</summary>
 
 ```
-Physicl Scenes: An Artist-created 3D Dataset for Learning Perception and Action
+SAGE-LabBench: A Hierarchical Benchmark for Bimanual Manipulation in Scientific Laboratory Workflows
 
-We present Physicl Scenes, a high-quality artist-created and curated dataset of 6,499 3D scenes spanning household rooms, public interiors, and outdoor spaces.
+Reliable laboratory automation requires robot policies to coordinate material handling, apparatus manipulation, and dependent operations, yet their performance on extended physical workflows remains insufficiently cha...
 
-arXiv: https://arxiv.org/abs/2611.33137
-Project page: https://liu115.github.io/physicl
+arXiv: https://arxiv.org/abs/2612.01851
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
+### [Agentic AI for Long-Horizon Robotic Tasks: A Qualitative Comparison of Design Approaches](https://arxiv.org/abs/2612.01746)
+
+**Authors:** Michal Johnson, Charith Munasinghe, Lei Fu, Jorge Peña Queralta, Thomas Michael Bohnert et al. (6 authors)
+
+**Published:** 2026-12-01 | **Categories:** cs.RO, cs.AI | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "VLA" in abstract; 2 distinct keyword hits; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.01746) | [PDF](https://arxiv.org/pdf/2612.01746)
+
+<details>
+<summary>Abstract</summary>
+
+Large language models (LLMs) have given rise to digital agents that plan, call tools and reflect on their own outputs. A growing number of robot frameworks transfer this pattern to long-horizon physical tasks, using a foundation model that repeatedly decides which skill, tool or subgoal to execute next while lower-level policies or traditional controllers produce the motion. This paper analyses twenty-one such agentic robot frameworks and classifies them along five design dimensions: planning structure, feedback loop, grounding, memory persistence and agent topology. Because the frameworks dif...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Agentic AI for Long-Horizon Robotic Tasks: A Qualitative Comparison of Design Approaches
+
+Large language models (LLMs) have given rise to digital agents that plan, call tools and reflect on their own outputs.
+
+arXiv: https://arxiv.org/abs/2612.01746
 
 #VLA #robotics
 ```
@@ -2759,20 +2959,20 @@ arXiv: https://arxiv.org/abs/2611.40282
 
 ---
 
-### [Flow2Act: Learning to Act through Geometrically Grounded Motion Anticipation](https://arxiv.org/abs/2611.39834)
+### [Rewarding Success as Risk: Auditing an Evaluator Revision in an Embodied VLA Safety Leaderboard](https://arxiv.org/abs/2611.39445)
 
-**Authors:** Lijun Guo, Haoyu Zhao, Xianda Guo, Chengwei Wu, Yetong Zeng et al. (9 authors)
+**Authors:** Penghao Jiang
 
-**Published:** 2026-11-29 | **Categories:** cs.CV, cs.AI, cs.RO | **Relevance:** ★★☆☆☆
+**Published:** 2026-11-29 | **Categories:** cs.RO, cs.LG | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "VLA" in abstract; 2 distinct keyword hits; posted in last 2 days
+**Why surfaced:** "VLA" in title; 2 distinct keyword hits
 
-**Links:** [arXiv](https://arxiv.org/abs/2611.39834) | [PDF](https://arxiv.org/pdf/2611.39834)
+**Links:** [arXiv](https://arxiv.org/abs/2611.39445) | [PDF](https://arxiv.org/pdf/2611.39445)
 
 <details>
 <summary>Abstract</summary>
 
-Successful manipulation requires understanding scene geometry and anticipating how scene points will move during interaction. Action imitation supervises robot commands, but does not explicitly shape the vision-language-action (VLA) model's representations of these spatial and temporal relationships. We present Flow2Act, a framework that uses geometrically grounded motion anticipation to condition action generation. Within a pretrained VLA, learnable future queries integrate current visual features with sparse observations from previous replanning steps. A frozen geometry teacher grounds the v...
+Safety leaderboards for vision-language-action (VLA) models rank policies by cumulative safety cost, treating the evaluator as fixed even though code changes across releases. We audit the VLA-Arena leaderboard and uncover a systematic defect in the Fall predicate of its released evaluator that makes safety cost rise with task success. Under a null policy that never moves the robot, the released evaluator judges 0.867 [95% CI 0.849, 0.883] of teapot object-trials and all 1,950 static-object trials as fallen across 5 of the 8 Fall-bearing cells (2 of 3 suites), while the current evaluator flags...
 
 </details>
 
@@ -2780,11 +2980,11 @@ Successful manipulation requires understanding scene geometry and anticipating h
 <summary>Share</summary>
 
 ```
-Flow2Act: Learning to Act through Geometrically Grounded Motion Anticipation
+Rewarding Success as Risk: Auditing an Evaluator Revision in an Embodied VLA Safety Leaderboard
 
-Successful manipulation requires understanding scene geometry and anticipating how scene points will move during interaction.
+Safety leaderboards for vision-language-action (VLA) models rank policies by cumulative safety cost, treating the evaluator as fixed even though code changes across releases.
 
-arXiv: https://arxiv.org/abs/2611.39834
+arXiv: https://arxiv.org/abs/2611.39445
 
 #VLA #robotics
 ```
@@ -2793,20 +2993,20 @@ arXiv: https://arxiv.org/abs/2611.39834
 
 ---
 
-### [AWAM-0: Agentic World Action Model for Embodied Intelligence](https://arxiv.org/abs/2611.39553)
+### [Decodable Targets but Incorrect Actions: Improving Sequencing Generalization of a VLA Policy with Sharpness-Aware Fine-Tuning](https://arxiv.org/abs/2611.39429)
 
-**Authors:** Ruiqi Song, Baiyong Ding, Shimin Shu, Chenming Zhang, Ruilin Wang et al. (14 authors)
+**Authors:** Yeongseok An, Junhyoung Ha
 
 **Published:** 2026-11-29 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "VLA" in abstract; 2 distinct keyword hits; posted in last 2 days
+**Why surfaced:** "VLA" in title; 2 distinct keyword hits
 
-**Links:** [arXiv](https://arxiv.org/abs/2611.39553) | [PDF](https://arxiv.org/pdf/2611.39553)
+**Links:** [arXiv](https://arxiv.org/abs/2611.39429) | [PDF](https://arxiv.org/pdf/2611.39429)
 
 <details>
 <summary>Abstract</summary>
 
-Existing Vision-Language-Action (VLA) models and World Action Models (WAMs) typically rely on end-to-end decision-making architectures without explicit agentic reasoning. Although WAMs provide foresight through future prediction, they lack agentic closed-loop reasoning and remain vulnerable to error accumulation in long-horizon, compositional, and out-of-distribution tasks. To address this limitation, we introduce AWAM, an Agentic World Action Model whose dual-brain architecture comprises an Agentic Reasoning Brain and a World-Action Brain, integrating high-level reasoning, world modeling, and...
+A vision-language-action policy can select the wrong next object even when the instructed target remains decodable from its backbone and VL-adapter states. We study this mismatch in GR00T N1.7 on three-cube sequencing, holding out red--green--blue (RGB) while fine-tuning five other orderings; the only red-first training ordering continues to blue, whereas RGB requires green. Under AdamW at 20,000 updates, held-out RGB succeeds in 65% of rollouts against an 86.6% seen-ordering mean, with wrong-blue second placements in 20% of rollouts. In the 10,000-update AdamW checkpoint used for representati...
 
 </details>
 
@@ -2814,11 +3014,11 @@ Existing Vision-Language-Action (VLA) models and World Action Models (WAMs) typi
 <summary>Share</summary>
 
 ```
-AWAM-0: Agentic World Action Model for Embodied Intelligence
+Decodable Targets but Incorrect Actions: Improving Sequencing Generalization of a VLA Policy with Sharpness-Aware Fine-Tuning
 
-Existing Vision-Language-Action (VLA) models and World Action Models (WAMs) typically rely on end-to-end decision-making architectures without explicit agentic reasoning.
+A vision-language-action policy can select the wrong next object even when the instructed target remains decodable from its backbone and VL-adapter states.
 
-arXiv: https://arxiv.org/abs/2611.39553
+arXiv: https://arxiv.org/abs/2611.39429
 
 #VLA #robotics
 ```
@@ -2827,20 +3027,20 @@ arXiv: https://arxiv.org/abs/2611.39553
 
 ---
 
-### [Robo-EMG: A Teleoperator EMG Dataset for Learning Robot Manipulation Policies](https://arxiv.org/abs/2611.39508)
+### [GenVLA: Execution-Conditioned Parameter Generation for Vision-Language-Action Policies](https://arxiv.org/abs/2611.39395)
 
-**Authors:** Anupam Pani, Wenbo Li, Jiahao Zhang, Yuxian Li, Huang Jiangzixuan et al. (7 authors)
+**Authors:** Zhaofeng Hu, Leyao Wang, Minghui Wu, Tianyu Fu, Chenxu Zhao et al. (12 authors)
 
-**Published:** 2026-11-29 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
+**Published:** 2026-11-29 (updated 2026-12-01) | **Categories:** cs.RO, cs.AI | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "VLA" in abstract; 2 distinct keyword hits; posted in last 2 days
+**Why surfaced:** "vision-language-action" in title; 2 distinct keyword hits
 
-**Links:** [arXiv](https://arxiv.org/abs/2611.39508) | [PDF](https://arxiv.org/pdf/2611.39508)
+**Links:** [arXiv](https://arxiv.org/abs/2611.39395) | [PDF](https://arxiv.org/pdf/2611.39395)
 
 <details>
 <summary>Abstract</summary>
 
-Vision-language-action (VLA) policies learn from robot observations and demonstrated actions, but typically overlook the muscle activity of the human operator during teleoperation. We investigate whether electromyography (EMG) can provide complementary supervision for VLA learning without requiring physiological measurements at inference. We introduce Robo-EMG, a dataset of 5,500 human-teleoperated demonstrations across 35 real-world and simulated manipulation tasks, pairing eight-channel EMG with robot observations and actions. To identify informative relationships between muscle activity and...
+Pretrained Vision-Language-Action (VLA) models provide a powerful foundation for robot manipulation, yet adapting them to heterogeneous control demands remains challenging. Such heterogeneity arises not only across tasks but also within individual executions, where manipulation transitions through approach, grasping, transport, and placement, each requiring distinct control behaviors. Conventional low-rank adaptation (LoRA) relies on static parameter updates, while temporally adaptive variants remain constrained by predefined conditioning structures. We introduce GenVLA, an execution-condition...
 
 </details>
 
@@ -2848,11 +3048,11 @@ Vision-language-action (VLA) policies learn from robot observations and demonstr
 <summary>Share</summary>
 
 ```
-Robo-EMG: A Teleoperator EMG Dataset for Learning Robot Manipulation Policies
+GenVLA: Execution-Conditioned Parameter Generation for Vision-Language-Action Policies
 
-Vision-language-action (VLA) policies learn from robot observations and demonstrated actions, but typically overlook the muscle activity of the human operator during teleoperation.
+Pretrained Vision-Language-Action (VLA) models provide a powerful foundation for robot manipulation, yet adapting them to heterogeneous control demands remains challenging.
 
-arXiv: https://arxiv.org/abs/2611.39508
+arXiv: https://arxiv.org/abs/2611.39395
 
 #VLA #robotics
 ```
@@ -2861,20 +3061,20 @@ arXiv: https://arxiv.org/abs/2611.39508
 
 ---
 
-### [SPARE: Stage-Anchored Primitive Absorption and Residual Expansion for Lifelong VLAs](https://arxiv.org/abs/2611.39458)
+### [Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction](https://arxiv.org/abs/2611.39249)
 
-**Authors:** Zhenlin He, Haoming Xu, Mingyue Li, Lei Lei, Yaqing Xu et al. (7 authors)
+**Authors:** Ahmet Berke Gokmen, Atakan Topcu, Fiona Ryan, Yutong Bai, Sergey Levine et al. (6 authors)
 
 **Published:** 2026-11-29 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "VLA" in title; posted in last 2 days
+**Why surfaced:** "vision-language-action" in abstract; project page
 
-**Links:** [arXiv](https://arxiv.org/abs/2611.39458) | [PDF](https://arxiv.org/pdf/2611.39458)
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.39249) | [PDF](https://arxiv.org/pdf/2611.39249) | [Project Page](https://berkegokmen1.github.io/contrastive-direction-steering/)
 
 <details>
 <summary>Abstract</summary>
 
-New manipulation tasks rarely require entirely new skills; instead, they recombine familiar action primitives while introducing only a few unseen ones. However, existing continual manipulation policies update uniformly at the task or stage level, ignoring this compositional structure and forcing a trade-off between catastrophic forgetting and restricted plasticity. We present SPARE, a primitive-aware residual mixture-of-experts policy that absorbs familiar primitives into existing action experts and expands capacity guided by kinematic novelty. SPARE assigns demonstration segments to experts i...
+Generalist robot policies learn manipulation skills across many scenes, but can repeatedly produce the wrong motion when a task requires reaching a different object or destination. Often the policy can produce the needed motion but does not choose it. Steering adjusts a policy toward a desired outcome at test time, interactively or autonomously, but earlier methods act on the initial noise of the policy's sampler and struggle to change the action distribution sufficiently. We show that a correct action that is unlikely in the policy's distribution is reached from the noise only by a rare sampl...
 
 </details>
 
@@ -2882,11 +3082,47 @@ New manipulation tasks rarely require entirely new skills; instead, they recombi
 <summary>Share</summary>
 
 ```
-SPARE: Stage-Anchored Primitive Absorption and Residual Expansion for Lifelong VLAs
+Unlocking Hidden Skills of Generalist Robot Policies by Steering Them in the Right Direction
 
-New manipulation tasks rarely require entirely new skills; instead, they recombine familiar action primitives while introducing only a few unseen ones.
+Generalist robot policies learn manipulation skills across many scenes, but can repeatedly produce the wrong motion when a task requires reaching a different object or destination.
 
-arXiv: https://arxiv.org/abs/2611.39458
+arXiv: https://arxiv.org/abs/2611.39249
+Project page: https://berkegokmen1.github.io/contrastive-direction-steering/
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
+### [RoboRAM: Random-Access Memory for Robots under Task-Progress Shifts](https://arxiv.org/abs/2611.39179)
+
+**Authors:** Kuancheng Wang, Seungho Yeom, Yuheng Zhi, Nikhil Shinde, Sainan Liu et al. (6 authors)
+
+**Published:** 2026-11-29 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "vision-language-action" in abstract; project page
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.39179) | [PDF](https://arxiv.org/pdf/2611.39179) | [Project Page](https://kuanchengwang.github.io/RoboRAM/)
+
+<details>
+<summary>Abstract</summary>
+
+Robots in shared workspaces must handle other agents, who may undo completed steps of a task or complete upcoming ones. Memory policies learned by imitation degrade sharply under such task-progress shifts, and demonstrating them is labor-intensive, as shifts in either direction at any timestep form a combinatorial space. Our key insight is that such shifts need not be demonstrated, since each moves the scene to a point of the episode that the robot has already observed or can predict, so the robot can recover by moving its memory there. We introduce Robot Random-Access Memory (RoboRAM), a two-...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+RoboRAM: Random-Access Memory for Robots under Task-Progress Shifts
+
+Robots in shared workspaces must handle other agents, who may undo completed steps of a task or complete upcoming ones.
+
+arXiv: https://arxiv.org/abs/2611.39179
+Project page: https://kuanchengwang.github.io/RoboRAM/
 
 #VLA #robotics
 ```
@@ -2921,6 +3157,40 @@ Do Vision-Language-Action Foundation Models Generalize to Mobile Robot Navigatio
 Vision-language-action (VLA) models are emerging as robot foundation policies, yet their generalization beyond manipulation remains insufficiently understood.
 
 arXiv: https://arxiv.org/abs/2611.38808
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
+### [Success Rates Are Not Model Properties: Controlled Diagnostics for VLA Evaluation](https://arxiv.org/abs/2611.38676)
+
+**Authors:** Kohsuke Ide, Hiroki Nishizawa, Ryousuke Yamada, Yue Qiu, Yoshihiro Fukuhara et al. (7 authors)
+
+**Published:** 2026-11-28 (updated 2026-12-01) | **Categories:** cs.RO, cs.AI, cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "VLA" in title; 2 distinct keyword hits
+
+**Links:** [arXiv](https://arxiv.org/abs/2611.38676) | [PDF](https://arxiv.org/pdf/2611.38676)
+
+<details>
+<summary>Abstract</summary>
+
+Success rates on standard manipulation benchmarks are the primary evidence for comparing vision-language-action (VLA) models. But a success rate is not a model property: it is measured under conditions fixed by the benchmark or by the configuration distributed with the model. We show that three of these conditions, changed with the model fixed, move success by amounts that are large for some models and small for others. The three are (1) which initial states are tested, (2) what instruction the model receives, and (3) how many predicted actions it executes between observations (the execution h...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Success Rates Are Not Model Properties: Controlled Diagnostics for VLA Evaluation
+
+Success rates on standard manipulation benchmarks are the primary evidence for comparing vision-language-action (VLA) models.
+
+arXiv: https://arxiv.org/abs/2611.38676
 
 #VLA #robotics
 ```
@@ -3581,20 +3851,20 @@ Project page: https://kaiknower.github.io/RoboEvo2/
 
 ---
 
-### [Any2Act: Scaling In-Context Robot Learning from Heterogeneous Demonstrations](https://arxiv.org/abs/2611.32353)
+### [SCAR: Stage-Contracted Adaptation and Refinement of Executable Code Policies for Robot Manipulation](https://arxiv.org/abs/2612.01225)
 
-**Authors:** Ziang Ren, Zifan Wang, Zhuoyang Li, Benhao Qin, Haoyang Li et al. (11 authors)
+**Authors:** Zhifeng Rao, Xiaoyu Guo, Bo Ren, Zhen Tian, Min Wang et al. (6 authors)
 
-**Published:** 2026-11-24 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-01 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "VLA" in abstract; project page
+**Why surfaced:** "VLA" in abstract; 2 distinct keyword hits; posted in last 2 days
 
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.32353) | [PDF](https://arxiv.org/pdf/2611.32353) | [Project Page](https://any2act.github.io/)
+**Links:** [arXiv](https://arxiv.org/abs/2612.01225) | [PDF](https://arxiv.org/pdf/2612.01225)
 
 <details>
 <summary>Abstract</summary>
 
-Robot in-context learning (ICL) enables a policy to perform unseen tasks by following contextual demonstrations, without task-specific fine-tuning. This is increasingly valuable as large language models reasoning at low frequency can specify tasks through demonstrations and delegate high-frequency execution to such a policy. However, methods conditioned on human videos are bounded by scarce human-robot pairs, while those conditioned on robot demonstrations accept only one or two source types at limited scale. We present Any2Act, a foundation model for robot ICL. Our key insight is that a demon...
+Executable code policies offer a transparent representation for robot manipulation, yet multi-stage tasks often fail when an action completes locally while leaving the physical workspace unready for the next step. We introduce SCAR, a framework that combines stage contracts with feedback-driven policy adaptation and refinement across simulation, physical hardware, and trajectory generation. SCAR binds manipulation skills to typed interfaces and state predicates in a central registry. In its stage-ready runtime, stage transitions are governed by typed receipts that certify completed subgoals an...
 
 </details>
 
@@ -3602,12 +3872,11 @@ Robot in-context learning (ICL) enables a policy to perform unseen tasks by foll
 <summary>Share</summary>
 
 ```
-Any2Act: Scaling In-Context Robot Learning from Heterogeneous Demonstrations
+SCAR: Stage-Contracted Adaptation and Refinement of Executable Code Policies for Robot Manipulation
 
-Robot in-context learning (ICL) enables a policy to perform unseen tasks by following contextual demonstrations, without task-specific fine-tuning.
+Executable code policies offer a transparent representation for robot manipulation, yet multi-stage tasks often fail when an action completes locally while leaving the physical workspace unready for the next step.
 
-arXiv: https://arxiv.org/abs/2611.32353
-Project page: https://any2act.github.io/
+arXiv: https://arxiv.org/abs/2612.01225
 
 #VLA #robotics
 ```
@@ -3616,20 +3885,20 @@ Project page: https://any2act.github.io/
 
 ---
 
-### [VLAs Execute, Code Recovers: 3D Skill Envelopes Bridge the Compositional Gap in Agentic Manipulation](https://arxiv.org/abs/2611.32245)
+### [Lifted Bellman Linear Programming over Action Chunks for Steering VLA Policies](https://arxiv.org/abs/2611.39337)
 
-**Authors:** Jiajie Zhang, Yankai Xiang, Changhao Chen
+**Authors:** Jongchan Park
 
-**Published:** 2026-11-24 (updated 2026-11-26) | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
+**Published:** 2026-11-29 | **Categories:** cs.LG, cs.AI | **Relevance:** ★★☆☆☆
 
 **Why surfaced:** "VLA" in title; 2 distinct keyword hits
 
-**Links:** [arXiv](https://arxiv.org/abs/2611.32245) | [PDF](https://arxiv.org/pdf/2611.32245)
+**Links:** [arXiv](https://arxiv.org/abs/2611.39337) | [PDF](https://arxiv.org/pdf/2611.39337)
 
 <details>
 <summary>Abstract</summary>
 
-Composing frozen Vision-Language-Action (VLA) skills under an agentic planner promises scalable long-horizon manipulation without long-horizon demonstrations, yet strong atomic skills routinely fail at seams even under a correct plan. Standard remedies reset the robot's pose or draft entry conditions in language, missing the physical cause we uncover via causal interventions: even after re-homing, a frozen VLA rigidly retraces its habitual trajectory and collides with displaced scene residue, whether or not it can see it. We propose the Skill Envelope, a policy-measured 3D geometric preconditi...
+Vision-language-action (VLA) models are trained by imitation learning, so they are limited by the quality of their demonstrations and cannot use the experience that they gather after deployment. A critic learned from this experience can score the action chunks that a frozen VLA samples at test time, but existing critics are trained by temporal-difference (TD) learning and rely on target networks and ensembles to keep it stable. We instead obtain the critic from a linear program. We formulate the Lifted Bellman Linear Program (LBLP) on the macro MDP whose actions are $h$-step action chunks, pro...
 
 </details>
 
@@ -3637,80 +3906,11 @@ Composing frozen Vision-Language-Action (VLA) skills under an agentic planner pr
 <summary>Share</summary>
 
 ```
-VLAs Execute, Code Recovers: 3D Skill Envelopes Bridge the Compositional Gap in Agentic Manipulation
+Lifted Bellman Linear Programming over Action Chunks for Steering VLA Policies
 
-Composing frozen Vision-Language-Action (VLA) skills under an agentic planner promises scalable long-horizon manipulation without long-horizon demonstrations, yet strong atomic skills routinely fail at seams even unde...
+Vision-language-action (VLA) models are trained by imitation learning, so they are limited by the quality of their demonstrations and cannot use the experience that they gather after deployment.
 
-arXiv: https://arxiv.org/abs/2611.32245
-
-#VLA #robotics
-```
-
-</details>
-
----
-
-### [Beyond Expert Replay: Cross-Instruction Anchoring for Continual Vision-Language-Action Learning](https://arxiv.org/abs/2611.31903)
-
-**Authors:** Ziyang Chen, Dehua Chen, Shaoguang Wang, Xu Yan, Hao Huang et al. (6 authors)
-
-**Published:** 2026-11-24 | **Categories:** cs.CV, cs.RO | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "vision-language-action" in title; 2 distinct keyword hits
-
-**Links:** [arXiv](https://arxiv.org/abs/2611.31903) | [PDF](https://arxiv.org/pdf/2611.31903)
-
-<details>
-<summary>Abstract</summary>
-
-Vision-language-action (VLA) models need to continually acquire new manipulation skills while retaining the ability to follow previously learned instructions. Experience replay (ER) can mitigate catastrophic forgetting, but retaining only a small number of historical expert frames per task leaves many old-instruction responses without direct supervision. Under limited replay, we observe a structured failure mode in which an earlier instruction can trigger a subsequently learned, competing goal. To address this gap, we propose Cross-Instruction Anchoring (XIA), which supplements expert replay w...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Beyond Expert Replay: Cross-Instruction Anchoring for Continual Vision-Language-Action Learning
-
-Vision-language-action (VLA) models need to continually acquire new manipulation skills while retaining the ability to follow previously learned instructions.
-
-arXiv: https://arxiv.org/abs/2611.31903
-
-#VLA #robotics
-```
-
-</details>
-
----
-
-### [ReFocus: Progress-Guided Adaptive Practice for Long-Horizon Robotic Manipulation Reinforcement Learning](https://arxiv.org/abs/2611.32639)
-
-**Authors:** Haoyuan Li, Wei Huang, Jiehong Lin, Shengrong Zhang, Chenzhi Liu et al. (9 authors)
-
-**Published:** 2026-11-24 | **Categories:** cs.RO, cs.AI, cs.CV | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "vision-language-action" in abstract; project page
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.32639) | [PDF](https://arxiv.org/pdf/2611.32639) | [Project Page](https://refocus-robotics.github.io)
-
-<details>
-<summary>Abstract</summary>
-
-Online reinforcement learning (RL) enables vision-language-action policies to improve through environmental interaction. However, in long-horizon manipulation, sparse success/failure feedback provides little information about where policies encounter bottlenecks. Moreover, repeated full-task rollouts also leave these bottlenecks weakly analyzed and insufficiently practiced. To this end, we introduce ReFocus, a progress-guided multi-round RL framework that alternates between Global and Local RL to identify task-specific bottlenecks and allocate additional practice to them. Specifically, during...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-ReFocus: Progress-Guided Adaptive Practice for Long-Horizon Robotic Manipulation Reinforcement Learning
-
-Online reinforcement learning (RL) enables vision-language-action policies to improve through environmental interaction.
-
-arXiv: https://arxiv.org/abs/2611.32639
-Project page: https://refocus-robotics.github.io
+arXiv: https://arxiv.org/abs/2611.39337
 
 #VLA #robotics
 ```
@@ -3821,20 +4021,20 @@ arXiv: https://arxiv.org/abs/2611.33810
 
 ---
 
-### [NativeDrive: Native Multimodal Foundations for Autonomous Driving](https://arxiv.org/abs/2611.32216)
+### [Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data](https://arxiv.org/abs/2612.01632)
 
-**Authors:** Zehua Fan, Qi Jiang, Wei Li, Kai Tang, Yue Jiang et al. (10 authors)
+**Authors:** Zhuo Chen, Yuyu Yang, Heyang Zhang, Chengkun Li, Chenglei Li et al. (11 authors)
 
-**Published:** 2026-11-24 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-01 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "VLA" in abstract; 3 distinct keyword hits
+**Why surfaced:** "VLA" in abstract; posted in last 2 days
 
-**Links:** [arXiv](https://arxiv.org/abs/2611.32216) | [PDF](https://arxiv.org/pdf/2611.32216)
+**Links:** [arXiv](https://arxiv.org/abs/2612.01632) | [PDF](https://arxiv.org/pdf/2612.01632)
 
 <details>
 <summary>Abstract</summary>
 
-Autonomous driving requires semantic understanding and fine-grained scene perception for precise action prediction. Vision-language-action models (VLAs) inherit semantic priors, but low-dimensional action labels provide limited structural supervision. Some studies extend VLAs with visual generation tasks or adopt video-based world-action models (WAMs), but both approaches introduce appearance-reconstruction overhead, which is less relevant to planning. Native multimodal models offer an alternative to unify understanding and generation within one backbone. On this basis, we propose NativeDrive,...
+Useful demonstrations for humanoid learning span diverse scenes and tasks, satisfy physical constraints, and carry dense per-frame annotations. Human videos are a scalable source, typically used by reconstructing and retargeting human and object motion. However, monocular reconstruction errors often leave the robot penetrating surfaces or losing contact, and the problem becomes ill-posed in egocentric views where most of the body is out of sight. We argue that human video is most valuable for what happens (scene, objects, and actions) rather than how pixels move. We present ReEnact, a data eng...
 
 </details>
 
@@ -3842,11 +4042,45 @@ Autonomous driving requires semantic understanding and fine-grained scene percep
 <summary>Share</summary>
 
 ```
-NativeDrive: Native Multimodal Foundations for Autonomous Driving
+Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data
 
-Autonomous driving requires semantic understanding and fine-grained scene perception for precise action prediction.
+Useful demonstrations for humanoid learning span diverse scenes and tasks, satisfy physical constraints, and carry dense per-frame annotations.
 
-arXiv: https://arxiv.org/abs/2611.32216
+arXiv: https://arxiv.org/abs/2612.01632
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
+### [CoIntent: A Mixture of Intent-Skill Experts for Vision-Language Robotic Manipulation](https://arxiv.org/abs/2612.00805)
+
+**Authors:** Min-Jae Kim, ChangJu Lee, Seongmin Kim, Jinuk Jeong, Jaeyoung Han et al. (6 authors)
+
+**Published:** 2026-12-01 | **Categories:** cs.RO, cs.AI | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "VLA" in abstract; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.00805) | [PDF](https://arxiv.org/pdf/2612.00805)
+
+<details>
+<summary>Abstract</summary>
+
+Many real-world manipulation tasks require a robot to satisfy several control objectives at once, and their relative importance changes as the task progresses. Hierarchical policies that execute one stage-wise skill at a time fix this balance inside each skill, so every new combination of objectives requires new demonstrations. We present CoIntent, which defines Intent Skills that each address a single control objective and uses a Skill Router to mix them with state-dependent continuous weights. Intent Skills are trained with reinforcement learning, reused across tasks, and added to the librar...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+CoIntent: A Mixture of Intent-Skill Experts for Vision-Language Robotic Manipulation
+
+Many real-world manipulation tasks require a robot to satisfy several control objectives at once, and their relative importance changes as the task progresses.
+
+arXiv: https://arxiv.org/abs/2612.00805
 
 #VLA #robotics
 ```
@@ -3859,7 +4093,7 @@ arXiv: https://arxiv.org/abs/2611.32216
 
 **Authors:** Zekai Li, Jiayi Yu, Jinlu Zhang, Leyao Wei, Xinze Liu et al. (18 authors)
 
-**Published:** 2026-11-30 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
+**Published:** 2026-11-30 (updated 2026-12-01) | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
 
 **Why surfaced:** "VLA" in abstract; posted in last 2 days
 
@@ -3868,7 +4102,7 @@ arXiv: https://arxiv.org/abs/2611.32216
 <details>
 <summary>Abstract</summary>
 
-Robot agents built on vision-language models (VLMs) now lead general manipulation benchmarks, yet they still fail at fine-grained manipulation, where success depends on millimeter alignment and stable contact. These agents improve by rewriting prompts, programs, and skill libraries around fixed models and generic tools, but what fine-grained tasks lack cannot be written: perception precise to the millimeter, and control fast and reliable enough for contact. These capabilities must be trained, and training them for each task is still human engineering. We present Harness$^2$, in which a coding...
+Robot agents built on vision-language models (VLMs) now lead general manipulation benchmarks, yet they still fail at fine-grained manipulation, where success depends on millimeter alignment and stable contact. These agents improve by rewriting prompts, programs, and skill libraries around fixed models and generic tools, but what fine-grained tasks lack cannot be written: perception precise to the millimeter, and control fast and reliable enough for contact. These capabilities must be trained. Yet for each new task, building the training pipeline for perception and control is still human engine...
 
 </details>
 
@@ -3915,6 +4149,142 @@ CaAP: Code as Adaptive Policies for Cold-Start Robot Manipulation
 Code-as-policy methods enable robot manipulation without task-specific training, but they often achieve low zero-shot success and require extensive interaction to adapt to new tasks.
 
 arXiv: https://arxiv.org/abs/2611.40563
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
+### [Flow2Act: Learning to Act through Geometrically Grounded Motion Anticipation](https://arxiv.org/abs/2611.39834)
+
+**Authors:** Lijun Guo, Haoyu Zhao, Xianda Guo, Chengwei Wu, Yetong Zeng et al. (9 authors)
+
+**Published:** 2026-11-29 | **Categories:** cs.CV, cs.AI, cs.RO | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "VLA" in abstract; 2 distinct keyword hits
+
+**Links:** [arXiv](https://arxiv.org/abs/2611.39834) | [PDF](https://arxiv.org/pdf/2611.39834)
+
+<details>
+<summary>Abstract</summary>
+
+Successful manipulation requires understanding scene geometry and anticipating how scene points will move during interaction. Action imitation supervises robot commands, but does not explicitly shape the vision-language-action (VLA) model's representations of these spatial and temporal relationships. We present Flow2Act, a framework that uses geometrically grounded motion anticipation to condition action generation. Within a pretrained VLA, learnable future queries integrate current visual features with sparse observations from previous replanning steps. A frozen geometry teacher grounds the v...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Flow2Act: Learning to Act through Geometrically Grounded Motion Anticipation
+
+Successful manipulation requires understanding scene geometry and anticipating how scene points will move during interaction.
+
+arXiv: https://arxiv.org/abs/2611.39834
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
+### [AWAM-0: Agentic World Action Model for Embodied Intelligence](https://arxiv.org/abs/2611.39553)
+
+**Authors:** Ruiqi Song, Baiyong Ding, Shimin Shu, Chenming Zhang, Ruilin Wang et al. (14 authors)
+
+**Published:** 2026-11-29 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "VLA" in abstract; 2 distinct keyword hits
+
+**Links:** [arXiv](https://arxiv.org/abs/2611.39553) | [PDF](https://arxiv.org/pdf/2611.39553)
+
+<details>
+<summary>Abstract</summary>
+
+Existing Vision-Language-Action (VLA) models and World Action Models (WAMs) typically rely on end-to-end decision-making architectures without explicit agentic reasoning. Although WAMs provide foresight through future prediction, they lack agentic closed-loop reasoning and remain vulnerable to error accumulation in long-horizon, compositional, and out-of-distribution tasks. To address this limitation, we introduce AWAM, an Agentic World Action Model whose dual-brain architecture comprises an Agentic Reasoning Brain and a World-Action Brain, integrating high-level reasoning, world modeling, and...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+AWAM-0: Agentic World Action Model for Embodied Intelligence
+
+Existing Vision-Language-Action (VLA) models and World Action Models (WAMs) typically rely on end-to-end decision-making architectures without explicit agentic reasoning.
+
+arXiv: https://arxiv.org/abs/2611.39553
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
+### [Robo-EMG: A Teleoperator EMG Dataset for Learning Robot Manipulation Policies](https://arxiv.org/abs/2611.39508)
+
+**Authors:** Anupam Pani, Wenbo Li, Jiahao Zhang, Yuxian Li, Huang Jiangzixuan et al. (7 authors)
+
+**Published:** 2026-11-29 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "VLA" in abstract; 2 distinct keyword hits
+
+**Links:** [arXiv](https://arxiv.org/abs/2611.39508) | [PDF](https://arxiv.org/pdf/2611.39508)
+
+<details>
+<summary>Abstract</summary>
+
+Vision-language-action (VLA) policies learn from robot observations and demonstrated actions, but typically overlook the muscle activity of the human operator during teleoperation. We investigate whether electromyography (EMG) can provide complementary supervision for VLA learning without requiring physiological measurements at inference. We introduce Robo-EMG, a dataset of 5,500 human-teleoperated demonstrations across 35 real-world and simulated manipulation tasks, pairing eight-channel EMG with robot observations and actions. To identify informative relationships between muscle activity and...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Robo-EMG: A Teleoperator EMG Dataset for Learning Robot Manipulation Policies
+
+Vision-language-action (VLA) policies learn from robot observations and demonstrated actions, but typically overlook the muscle activity of the human operator during teleoperation.
+
+arXiv: https://arxiv.org/abs/2611.39508
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
+### [SPARE: Stage-Anchored Primitive Absorption and Residual Expansion for Lifelong VLAs](https://arxiv.org/abs/2611.39458)
+
+**Authors:** Zhenlin He, Haoming Xu, Mingyue Li, Lei Lei, Yaqing Xu et al. (7 authors)
+
+**Published:** 2026-11-29 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "VLA" in title
+
+**Links:** [arXiv](https://arxiv.org/abs/2611.39458) | [PDF](https://arxiv.org/pdf/2611.39458)
+
+<details>
+<summary>Abstract</summary>
+
+New manipulation tasks rarely require entirely new skills; instead, they recombine familiar action primitives while introducing only a few unseen ones. However, existing continual manipulation policies update uniformly at the task or stage level, ignoring this compositional structure and forcing a trade-off between catastrophic forgetting and restricted plasticity. We present SPARE, a primitive-aware residual mixture-of-experts policy that absorbs familiar primitives into existing action experts and expands capacity guided by kinematic novelty. SPARE assigns demonstration segments to experts i...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+SPARE: Stage-Anchored Primitive Absorption and Residual Expansion for Lifelong VLAs
+
+New manipulation tasks rarely require entirely new skills; instead, they recombine familiar action primitives while introducing only a few unseen ones.
+
+arXiv: https://arxiv.org/abs/2611.39458
 
 #VLA #robotics
 ```
@@ -4369,122 +4739,20 @@ arXiv: https://arxiv.org/abs/2611.33739
 
 ---
 
-### [Why Does Sensor Depth Fail Learned Manipulation Policies? Finding the Failure Mode with ACT](https://arxiv.org/abs/2611.33352)
+### [GESTO: Can Robot Policies Act on What We Mean, Not Just What We Say?](https://arxiv.org/abs/2612.01063)
 
-**Authors:** Inayat Rasool, Chulwoo Pack, Shabbir Ahmed
+**Authors:** Zichen Wei, Rihong Yan, Ping Zhang, Wulong Liu, Tingyu Ye et al. (8 authors)
 
-**Published:** 2026-11-24 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "VLA" in abstract; 2 distinct keyword hits
-
-**Links:** [arXiv](https://arxiv.org/abs/2611.33352) | [PDF](https://arxiv.org/pdf/2611.33352)
-
-<details>
-<summary>Abstract</summary>
-
-Learned manipulation policies, from task-specific imitation policies to vision-language-action (VLA) models, rely primarily on RGB images. While some studies report gains from sensor depth, others avoid depth cameras because of measurement noise. Depth cameras introduce both noise and missing depth values (holes), whose relative effects remain unclear. In this study, we calibrate a sensor model using a real wrist-mounted stereo camera and separately evaluate noise and holes on RGB-D imitation policies with three visual encoders in simulation. We found that complete depth improves success by ap...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Why Does Sensor Depth Fail Learned Manipulation Policies? Finding the Failure Mode with ACT
-
-Learned manipulation policies, from task-specific imitation policies to vision-language-action (VLA) models, rely primarily on RGB images.
-
-arXiv: https://arxiv.org/abs/2611.33352
-
-#VLA #robotics
-```
-
-</details>
-
----
-
-### [MXI-MemICL: Towards In-Context Robot Manipulation through Self-Retrieved Interaction Memory](https://arxiv.org/abs/2611.32564)
-
-**Authors:** Jialong Peng, Shihao Zhou, Feng Yan, Wen Xiao, Haozheng Wang et al. (11 authors)
-
-**Published:** 2026-11-24 | **Categories:** cs.RO, cs.AI | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "VLA" in abstract; 2 distinct keyword hits
-
-**Links:** [arXiv](https://arxiv.org/abs/2611.32564) | [PDF](https://arxiv.org/pdf/2611.32564)
-
-<details>
-<summary>Abstract</summary>
-
-In-context learning (ICL) offers robots a way to acquire new skills from a single demonstration without parameter updates. However, existing robotic ICL methods either rely on large-scale pretraining constrained by scarce, costly robot interaction data or require additional annotations yet struggle to generalize across tasks. To bridge this gap, we propose MXI-MemICL, a framework for memory-guided ICL in vision-language-action (VLA) models. By treating demonstrations as retrievable memory, MXI-MemICL enables in-context manipulation without additional large-scale pretraining or specialized anno...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-MXI-MemICL: Towards In-Context Robot Manipulation through Self-Retrieved Interaction Memory
-
-In-context learning (ICL) offers robots a way to acquire new skills from a single demonstration without parameter updates.
-
-arXiv: https://arxiv.org/abs/2611.32564
-
-#VLA #robotics
-```
-
-</details>
-
----
-
-### [KeyMemVLA: Subtask-Guided Key Memory for Long-Horizon Robotic Manipulation](https://arxiv.org/abs/2611.32081)
-
-**Authors:** Yongwei Zhang, Tao Chen, Sicheng Ma, Yuanzhe Xing, Pengwei Zhang et al. (9 authors)
-
-**Published:** 2026-11-24 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "VLA" in abstract; 2 distinct keyword hits
-
-**Links:** [arXiv](https://arxiv.org/abs/2611.32081) | [PDF](https://arxiv.org/pdf/2611.32081)
-
-<details>
-<summary>Abstract</summary>
-
-Memory-dependent long-horizon manipulation requires vision-language-action (VLA) policies to infer task progress and recall evidence absent from current observations. Under a limited memory budget, the challenge is to retain history that resolves stage ambiguity and supports subsequent decisions. We present KeyMemVLA, a subtask-guided key memory framework based on progress indication and decision-evidence retention. A two-level annotation process selects subtasks satisfying either criterion and labels their final frames as keyframes to supervise online memory writes. A shared vision-language b...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-KeyMemVLA: Subtask-Guided Key Memory for Long-Horizon Robotic Manipulation
-
-Memory-dependent long-horizon manipulation requires vision-language-action (VLA) policies to infer task progress and recall evidence absent from current observations.
-
-arXiv: https://arxiv.org/abs/2611.32081
-
-#VLA #robotics
-```
-
-</details>
-
----
-
-### [SimVLA 2.0: Instruction-Conditioned Control without Language Pretraining](https://arxiv.org/abs/2611.39682)
-
-**Authors:** Yuankai Luo, Woping Chen, Tong Liang, Zhenguo Li
-
-**Published:** 2026-11-29 | **Categories:** cs.CV, cs.LG | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-01 | **Categories:** cs.AI | **Relevance:** ★★☆☆☆
 
 **Why surfaced:** "vision-language-action" in abstract; posted in last 2 days
 
-**Links:** [arXiv](https://arxiv.org/abs/2611.39682) | [PDF](https://arxiv.org/pdf/2611.39682)
+**Links:** [arXiv](https://arxiv.org/abs/2612.01063) | [PDF](https://arxiv.org/pdf/2612.01063)
 
 <details>
 <summary>Abstract</summary>
 
-Vision-Language-Action policies typically retain pretrained language components, yet on finite, recurring task inventories the role of that retention is rarely tested directly. Action training itself can erode the competence a pretrained backbone contributes, and what remains often fails to transfer under meaning-preserving paraphrases. We therefore build the opposite end of the design space: instructions remain, but no pretrained language-side component is loaded. SimVLA 2.0 loads no language model, text encoder, or token embedding: a fixed, parameter-free mapping indexes randomly initialized...
+Human instructions are often multimodal: people pair words such as "put that there" with gestures specifying objects, step orders, sets, or motion constraints. Because the gesture ends before the robot moves, a policy must interpret words and gesture together and retain the constraint until execution. Standard benchmarks state the full task in words, hiding that most vision-language-action policies condition on their latest observation alone. We introduce GESTO, 27 simulated dual-arm tasks in which a rendered hand gesture supplies the object, order, set, or motion constraint left open by the w...
 
 </details>
 
@@ -4492,11 +4760,11 @@ Vision-Language-Action policies typically retain pretrained language components,
 <summary>Share</summary>
 
 ```
-SimVLA 2.0: Instruction-Conditioned Control without Language Pretraining
+GESTO: Can Robot Policies Act on What We Mean, Not Just What We Say?
 
-Vision-Language-Action policies typically retain pretrained language components, yet on finite, recurring task inventories the role of that retention is rarely tested directly.
+Human instructions are often multimodal: people pair words such as "put that there" with gestures specifying objects, step orders, sets, or motion constraints.
 
-arXiv: https://arxiv.org/abs/2611.39682
+arXiv: https://arxiv.org/abs/2612.01063
 
 #VLA #robotics
 ```
@@ -4565,40 +4833,6 @@ Off the Driven Path: Transferable Road Understanding in Driving VLAs
 End-to-end driving policies increasingly operate without explicit HD maps at inference, raising the question of what road knowledge they actually internalize.
 
 arXiv: https://arxiv.org/abs/2611.33878
-
-#VLA #robotics
-```
-
-</details>
-
----
-
-### [GeoVLDrive: Geometry-Grounded Vision-Language Reasoning for Autonomous Driving](https://arxiv.org/abs/2611.32510)
-
-**Authors:** JiaHui Huang, Songyan Zhang, Hanbing Li, Hanchao Leng, Kuiyuan Yang et al. (8 authors)
-
-**Published:** 2026-11-24 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "VLA" in abstract; 2 distinct keyword hits
-
-**Links:** [arXiv](https://arxiv.org/abs/2611.32510) | [PDF](https://arxiv.org/pdf/2611.32510)
-
-<details>
-<summary>Abstract</summary>
-
-Vision-language-action (VLA) planners inherit semantic knowledge from pretrained vision-language models, but their reasoning is rarely grounded in 3D scene structure and its evolution over time. We introduce GeoVLDrive, a geometry-grounded VLA framework for 3D spatiotemporal reasoning and planning. Multi-layer features from a 3D foundation model augment the vision-language backbone through gated cross-attention. A structured latent chain of thought (CoT) organizes future scene geometry, key-agent motion, and meta-actions into ordered, separately supervised latent states. An action expert gener...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-GeoVLDrive: Geometry-Grounded Vision-Language Reasoning for Autonomous Driving
-
-Vision-language-action (VLA) planners inherit semantic knowledge from pretrained vision-language models, but their reasoning is rarely grounded in 3D scene structure and its evolution over time.
-
-arXiv: https://arxiv.org/abs/2611.32510
 
 #VLA #robotics
 ```
@@ -4811,88 +5045,20 @@ arXiv: https://arxiv.org/abs/2611.34014
 
 ---
 
-### [RoboARC: Physical Puzzles for Robotic Manipulation under Spatial Constraints](https://arxiv.org/abs/2611.33390)
+### [SimVLA 2.0: Instruction-Conditioned Control without Language Pretraining](https://arxiv.org/abs/2611.39682)
 
-**Authors:** Qineng Wang, Jianwen Lyu, Pingyue Zhang, Reuben Tan, Xiaoyu Huang et al. (12 authors)
+**Authors:** Yuankai Luo, Woping Chen, Tong Liang, Zhenguo Li
 
-**Published:** 2026-11-24 | **Categories:** cs.RO, cs.AI | **Relevance:** ★☆☆☆☆
-
-**Why surfaced:** "VLA" in abstract
-
-**Links:** [arXiv](https://arxiv.org/abs/2611.33390) | [PDF](https://arxiv.org/pdf/2611.33390)
-
-<details>
-<summary>Abstract</summary>
-
-Many hard manipulation tasks come down to a spatial constraint that only a few motions satisfy, such as passing a part through a gap barely wider than itself or separating two interlocked parts. These motions depend on the exact geometry of each scene, so demonstrations and skills recorded elsewhere rarely transfer. We therefore ask: when manipulation hinges on spatial constraints, can robots reason out the right motions? We introduce RoboARC, a benchmark of 90 tasks in six constraint types over rigid and soft materials, on three robots in MuJoCo. Every task is a frozen scene with a physics-ba...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-RoboARC: Physical Puzzles for Robotic Manipulation under Spatial Constraints
-
-Many hard manipulation tasks come down to a spatial constraint that only a few motions satisfy, such as passing a part through a gap barely wider than itself or separating two interlocked parts.
-
-arXiv: https://arxiv.org/abs/2611.33390
-
-#VLA #robotics
-```
-
-</details>
-
----
-
-### [Roboclock: A Unified Benchmark for Time-Aware Robotic Intelligence](https://arxiv.org/abs/2611.32233)
-
-**Authors:** Yujie Zhao, Anthony L. Hu, Zimeng Huang, Zhijing Wu, Luobin Wang et al. (9 authors)
-
-**Published:** 2026-11-24 | **Categories:** cs.RO, cs.AI | **Relevance:** ★☆☆☆☆
-
-**Why surfaced:** "VLA" in abstract
-
-**Links:** [arXiv](https://arxiv.org/abs/2611.32233) | [PDF](https://arxiv.org/pdf/2611.32233)
-
-<details>
-<summary>Abstract</summary>
-
-Time is a fundamental dimension of robotic intelligence: a robot may fail despite physically correct actions if it acts outside a valid time window, responds too slowly to an event, or fails to meet required throughput. Yet existing robotic benchmarks primarily emphasize spatial correctness and logical task completion, largely overlooking the temporal constraints of real-world applications. We present RoboClock, a unified benchmark for time-aware robotic manipulation featuring 60 tasks across five application domains. Mirroring these failure modes, RoboClock structures tasks around three types...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Roboclock: A Unified Benchmark for Time-Aware Robotic Intelligence
-
-Time is a fundamental dimension of robotic intelligence: a robot may fail despite physically correct actions if it acts outside a valid time window, responds too slowly to an event, or fails to meet required throughput.
-
-arXiv: https://arxiv.org/abs/2611.32233
-
-#VLA #robotics
-```
-
-</details>
-
----
-
-### [Weight-Space Programming for Targeted Repair of Robot Foundation Models](https://arxiv.org/abs/2611.31715)
-
-**Authors:** Kyle Coelho, Eugen Solowjow
-
-**Published:** 2026-11-24 (updated 2026-11-25) | **Categories:** cs.RO | **Relevance:** ★☆☆☆☆
+**Published:** 2026-11-29 | **Categories:** cs.CV, cs.LG | **Relevance:** ★☆☆☆☆
 
 **Why surfaced:** "vision-language-action" in abstract
 
-**Links:** [arXiv](https://arxiv.org/abs/2611.31715) | [PDF](https://arxiv.org/pdf/2611.31715)
+**Links:** [arXiv](https://arxiv.org/abs/2611.39682) | [PDF](https://arxiv.org/pdf/2611.39682)
 
 <details>
 <summary>Abstract</summary>
 
-This paper demonstrates an approach for correcting failures of robot foundation models (RFMs) without additional data collection, demonstrations, or training. We apply weight-space programming (WSP), in which a language-model agent directly reads and writes a neural network's parameters, to a large, pre-trained vision-language-action policy. The idea is simple: many policy failures are not random but repeatedly land in the same recognizable stuck state, so if that state is visible in the model's internal activations, a small edit could trigger a corrective movement while leaving the rest of th...
+Vision-Language-Action policies typically retain pretrained language components, yet on finite, recurring task inventories the role of that retention is rarely tested directly. Action training itself can erode the competence a pretrained backbone contributes, and what remains often fails to transfer under meaning-preserving paraphrases. We therefore build the opposite end of the design space: instructions remain, but no pretrained language-side component is loaded. SimVLA 2.0 loads no language model, text encoder, or token embedding: a fixed, parameter-free mapping indexes randomly initialized...
 
 </details>
 
@@ -4900,11 +5066,11 @@ This paper demonstrates an approach for correcting failures of robot foundation 
 <summary>Share</summary>
 
 ```
-Weight-Space Programming for Targeted Repair of Robot Foundation Models
+SimVLA 2.0: Instruction-Conditioned Control without Language Pretraining
 
-This paper demonstrates an approach for correcting failures of robot foundation models (RFMs) without additional data collection, demonstrations, or training.
+Vision-Language-Action policies typically retain pretrained language components, yet on finite, recurring task inventories the role of that retention is rarely tested directly.
 
-arXiv: https://arxiv.org/abs/2611.31715
+arXiv: https://arxiv.org/abs/2611.39682
 
 #VLA #robotics
 ```
