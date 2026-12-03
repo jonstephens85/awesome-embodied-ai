@@ -14379,7 +14379,7 @@
   },
   "2611.37396": {
     "first_seen": "2026-12-01",
-    "title": "CoDex: Coordinated Decentralized Diffusion Policies with Semantic-Kinematic Affordances for Bimanual Manipulation",
+    "title": "CoDDP: Coordinated Decentralized Diffusion Policies with Semantic-Kinematic Affordances for Bimanual Manipulation",
     "topics": [
       "vla"
     ]
@@ -15790,6 +15790,407 @@
     "title": "Can the General Public Teach Robots Using Vision-Language-Action Models? A Study on the Utility of VLAs and Data Collection Interfaces for Diverse User Populations",
     "topics": [
       "vla"
+    ]
+  },
+  "2612.02556": {
+    "first_seen": "2026-12-03",
+    "title": "SageVLA-D0: A Dual-System Framework for High-Frequency Interaction-Aware Dexterous Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.02720": {
+    "first_seen": "2026-12-03",
+    "title": "Learning from Failures via Privileged Self-Distillation in VLAs for Autonomous Driving",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.02737": {
+    "first_seen": "2026-12-03",
+    "title": "MEANDER: Diagnosing and Bridging the Motion-Geometry Gap in Vision-Language Models",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.02878": {
+    "first_seen": "2026-12-03",
+    "title": "Loop2Scenic: A Self-Refining Agentic Framework with Closed-Loop Visual Feedback for Multimodal Safety-Critical Driving Scenario Generation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.02901": {
+    "first_seen": "2026-12-03",
+    "title": "Q-Map Fusion: Recovering Shared World Models from Frozen Value Functions",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.02941": {
+    "first_seen": "2026-12-03",
+    "title": "Scaling Gain Estimator: Learning to Allocate Test-Time Compute Dynamically for Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.02981": {
+    "first_seen": "2026-12-03",
+    "title": "ANCHOR: An Executive Runtime Harness for Zero-Shot Vision-Language Navigation and Mobile Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.02984": {
+    "first_seen": "2026-12-03",
+    "title": "EnterCity: Observation-Grounded Generation of Enterable Cities with Shared BIM Interfaces",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.03001": {
+    "first_seen": "2026-12-03",
+    "title": "AeroVLA+: A Minimalist End-to-End Vision-Language-Action Framework for UAV Navigation with Onboard Deployment",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.03019": {
+    "first_seen": "2026-12-03",
+    "title": "RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos",
+    "topics": [
+      "egocentric_data",
+      "world_models"
+    ]
+  },
+  "2612.03051": {
+    "first_seen": "2026-12-03",
+    "title": "CONMAN: Steering LLM Agent Actions via Contrastive World Model Manipulation",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.03058": {
+    "first_seen": "2026-12-03",
+    "title": "CrashTransfer: Evaluating Autonomous Vehicle Safety with Dashcam Crash-Conditioned World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.03080": {
+    "first_seen": "2026-12-03",
+    "title": "SafeRoute-MoE: Safety-Criticality-Aware Deterministic Routing for Real-Time Driving Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.03092": {
+    "first_seen": "2026-12-03",
+    "title": "When Vision Falters: Vision-Language-Action Control for Indoor UAVs",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.03100": {
+    "first_seen": "2026-12-03",
+    "title": "WAVE-Nav: Weather-Aware Visual Forecasting for UAV Object Navigation",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.03110": {
+    "first_seen": "2026-12-03",
+    "title": "InterTrojan: Interaction-Aware Backdoor Attacks on Multi-Agent Vision-Language-Action Systems",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.03148": {
+    "first_seen": "2026-12-03",
+    "title": "VLA-ED: View-Level Asymmetric Environmental Change Detection via Adaptive Gaussian Splatting and Probabilistic Mask Learning",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.03175": {
+    "first_seen": "2026-12-03",
+    "title": "Vistral: Streaming Egocentric Video Generation Grounded in Exocentric 3D",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.03186": {
+    "first_seen": "2026-12-03",
+    "title": "Language-Guided Vision-Token Selection for Communication-Efficient Split Inference of Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.03209": {
+    "first_seen": "2026-12-03",
+    "title": "AUC-CoT: Action-Uncertainty-Conditioned Chain-of-Thought Reasoning for Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.03212": {
+    "first_seen": "2026-12-03",
+    "title": "Not Where You Think: Which Steps Matter to Robot Policies",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.03213": {
+    "first_seen": "2026-12-03",
+    "title": "Alignment-Gated Cross-View Learning for Reference-Guided Skill Assessment",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.03264": {
+    "first_seen": "2026-12-03",
+    "title": "Situated Learning: Grounding Actions in Task Context",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.03290": {
+    "first_seen": "2026-12-03",
+    "title": "MetricBridge: Metric State Readout from a Frozen Embodied Model for Multi-Embodiment Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.03293": {
+    "first_seen": "2026-12-03",
+    "title": "RCVA: Reality-Consistent Visual Augmentation for Trajectory-Compatible Task Transfer and Instruction Grounding in VLA Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.03325": {
+    "first_seen": "2026-12-03",
+    "title": "Beyond Text Coordinates: A Dorsal Pathway for Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.03337": {
+    "first_seen": "2026-12-03",
+    "title": "AeroChrono: A Geometry-Guided Temporal Vision-Language-Action Model for Fine-Grained UAV Flight",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.03472": {
+    "first_seen": "2026-12-03",
+    "title": "World-as-Prompt: Rewriting Robot Observations for Robust Policy Execution",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.03522": {
+    "first_seen": "2026-12-03",
+    "title": "SnapAct: Efficient Visual-Action Memory for Long-Horizon Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.03534": {
+    "first_seen": "2026-12-03",
+    "title": "LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.03543": {
+    "first_seen": "2026-12-03",
+    "title": "Meta-Learned Test-Time Adaptation of Latent World Models via Counterfactual Supervision",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.03548": {
+    "first_seen": "2026-12-03",
+    "title": "From World Dynamics to Task Progress: Task-State World Models for Embodied Decision-Making",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.03618": {
+    "first_seen": "2026-12-03",
+    "title": "PILOT: Privileged-Information Learning Over Textual Simulation for Video Moment Retrieval",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.03665": {
+    "first_seen": "2026-12-03",
+    "title": "Noise-Space Safety Corrector for Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.03677": {
+    "first_seen": "2026-12-03",
+    "title": "C-PHAST: Compositional Port-Hamiltonian World Models for Structured Dynamics Transfer",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.03708": {
+    "first_seen": "2026-12-03",
+    "title": "DriveForge: An Open Foundation for Multi-Camera Driving Video Synthesis and Real-Time Simulation",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.03777": {
+    "first_seen": "2026-12-03",
+    "title": "Where Should VLA Policies Take Over? Learning Capability Regions for Handoff State Selection",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.03792": {
+    "first_seen": "2026-12-03",
+    "title": "Adaptive Query-Conditional Fusion for Egocentric Natural Language Query Grounding",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.03795": {
+    "first_seen": "2026-12-03",
+    "title": "MotionCast: Motion Forecasting for Dynamic Memory in Real-Time World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.03827": {
+    "first_seen": "2026-12-03",
+    "title": "Action from a Reference Image",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.03855": {
+    "first_seen": "2026-12-03",
+    "title": "DuAG: Dual-Path Hopfield Attention Guidance for Flow-Based Vision-Language-Action Policies",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.03897": {
+    "first_seen": "2026-12-03",
+    "title": "Beyond Static Policies: Deployment-Time Intelligence Across the Execution Timeline of Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.03945": {
+    "first_seen": "2026-12-03",
+    "title": "CALICO: Why Planning Agents Become Overconfident When Composing Heterogeneous World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.03961": {
+    "first_seen": "2026-12-03",
+    "title": "Denoising-Time Heterogeneity in VLA Action Generation: A Controlled Study via Step-Wise Expert Aggregation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.03963": {
+    "first_seen": "2026-12-03",
+    "title": "Feed the Hungriest Robot First, but Not All at Once: De-synchronising Uploads for Robot Fleets Sharing Wi-Fi and an Edge GPU",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.04049": {
+    "first_seen": "2026-12-03",
+    "title": "PhysVerse: Deformable Simulation-Ready 4D World Modeling from Monocular Videos",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.04051": {
+    "first_seen": "2026-12-03",
+    "title": "PACE: Progress Actively-internalized Conditioning Execution for Long-horizon Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.04110": {
+    "first_seen": "2026-12-03",
+    "title": "SpatioSight: From Motion Intent to Spatially Informed Flight Actions for Aerial Vision-Language Navigation",
+    "topics": [
+      "vla",
+      "world_models"
+    ]
+  },
+  "2612.04116": {
+    "first_seen": "2026-12-03",
+    "title": "JudgeJEPA: Outcome-Aware Latent World Modeling via Group-Relative Feedback",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.04135": {
+    "first_seen": "2026-12-03",
+    "title": "Behavioral Hijacking of World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.04141": {
+    "first_seen": "2026-12-03",
+    "title": "Look Back, Look Ahead, Act Now: Bridging World Prediction and Robot Action",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.04146": {
+    "first_seen": "2026-12-03",
+    "title": "GazeAhead: Future Gaze Anticipation in Driving Scenes",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.04158": {
+    "first_seen": "2026-12-03",
+    "title": "Plan Where You Land: Closed-Loop Adaptation for Hierarchical World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.04174": {
+    "first_seen": "2026-12-03",
+    "title": "Fast and Adaptive Visual Memory for Video and World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.04199": {
+    "first_seen": "2026-12-03",
+    "title": "Competing Event World Models: Autoregressive Generation Under Interventions on When and What to Do",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.04225": {
+    "first_seen": "2026-12-03",
+    "title": "DoomShift: How Much Adaptation Do World Models Need Under Domain Shift?",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.04361": {
+    "first_seen": "2026-12-03",
+    "title": "EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying",
+    "topics": [
+      "egocentric_data"
     ]
   }
 }
