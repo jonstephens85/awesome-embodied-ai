@@ -2,11 +2,47 @@
 
 Papers on world models for robotics, video prediction, interactive simulation, and planning.
 
-**Last updated:** 2026-12-03 17:52 UTC
+**Last updated:** 2026-12-04 10:51 UTC
 
-**Papers shown:** 127 (relevance ≥ 2, last 7 days)
+**Papers shown:** 131 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
+
+---
+
+### [WBench-Long: Benchmarking Interactive World Models from Minute to Hour](https://arxiv.org/abs/2612.05396)
+
+**Authors:** Kaining Ying, Hengrui Hu, Siyu Ren, Fengjiao Chen, Xuezhi Cao et al. (6 authors)
+
+**Published:** 2026-12-03 | **Categories:** cs.CV | **Relevance:** ★★★★☆
+
+**Why surfaced:** "world model" in title; 2 distinct keyword hits; project page; code repo; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.05396) | [PDF](https://arxiv.org/pdf/2612.05396) | [Project Page](https://meituan-longcat.github.io/WBench/long/) | [Code](https://github.com/meituan-longcat/WBench)
+
+<details>
+<summary>Abstract</summary>
+
+Interactive world models must follow navigation commands and preserve spatial memory over long interactions. Existing benchmarks rarely evaluate interactions beyond several minutes. We introduce WBench-Long, a benchmark of 840 first-person navigation sessions across 120 environments, with durations from one minute to one hour. Our evaluation uses shared equal-duration inverse-action scripts, local motion estimation to limit accumulated pose estimation drift, and gated revisit verification to exclude stationary or collapsed rollouts. We validate the metrics through controlled failure tests and...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+WBench-Long: Benchmarking Interactive World Models from Minute to Hour
+
+Interactive world models must follow navigation commands and preserve spatial memory over long interactions.
+
+arXiv: https://arxiv.org/abs/2612.05396
+Project page: https://meituan-longcat.github.io/WBench/long/
+Code: https://github.com/meituan-longcat/WBench
+
+#worldmodels #robotics
+```
+
+</details>
 
 ---
 
@@ -118,20 +154,20 @@ Code: https://github.com/Celveen/SE-JEPA
 
 ---
 
-### [CrashDojo: Accident-Grounded World Models as Closed-Loop Safety Examiners for Autonomous Driving Planners](https://arxiv.org/abs/2611.35682)
+### [ABot-World-0.5: Reliable Physical Intelligence via Scaling](https://arxiv.org/abs/2612.05986)
 
-**Authors:** Bowen Jing, Haoyun Tang, Ruiyang Hao, Chenchen Ge, Weitao Zhou et al. (6 authors)
+**Authors:** Fan Jiang, Zhaoxu Sun, Mengchao Wang, Ziyu Zhu, Chiyu Wang et al. (31 authors)
 
-**Published:** 2026-11-26 | **Categories:** cs.RO | **Relevance:** ★★★★☆
+**Published:** 2026-12-03 | **Categories:** cs.CV, cs.AI | **Relevance:** ★★★★☆
 
-**Why surfaced:** "world model" in title; project page; code repo; robotics / embodied focus
+**Why surfaced:** "world model" in abstract; 3 distinct keyword hits; project page; robotics / embodied focus; posted in last 2 days
 
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.35682) | [PDF](https://arxiv.org/pdf/2611.35682) | [Project Page](https://crashdojo.github.io) | [Code](https://github.com/HaoyunT/CrashDojo)
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.05986) | [PDF](https://arxiv.org/pdf/2612.05986) | [Project Page](https://amap-cvlab.github.io/ABot-World)
 
 <details>
 <summary>Abstract</summary>
 
-Evaluating autonomous-driving planners requires safety-critical traffic interactions that are rarely encountered in recorded data. Guided traffic generators can induce collisions and adapt to ego responses, but a collision objective alone does not fully specify the interaction being tested: which actor initiates the conflict, what maneuver it performs, and how strongly it intervenes. Accident evidence can inform these choices, yet closed-loop execution introduces a further challenge: fixed trajectories cannot adapt to the ego response, while unconstrained replanning may alter the intended mane...
+The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene state and shapes what follows. We present ABot-World-0.5, pairing Iris-5B for action-conditioned video with Halo-30B for native audiovisual generation, to establish how physical intelligence scales with interaction data and model capacity. Scaling from 150K to 1.2M samples more than doubles physical reliability for both models, lifting previously near-failing dynamics such as gravity...
 
 </details>
 
@@ -139,13 +175,118 @@ Evaluating autonomous-driving planners requires safety-critical traffic interact
 <summary>Share</summary>
 
 ```
-CrashDojo: Accident-Grounded World Models as Closed-Loop Safety Examiners for Autonomous Driving Planners
+ABot-World-0.5: Reliable Physical Intelligence via Scaling
 
-Evaluating autonomous-driving planners requires safety-critical traffic interactions that are rarely encountered in recorded data.
+The next frontier for interactive world models is not visual realism, but worlds whose physical consequences can be relied upon - governed by an unbroken Chain of Causation (CoC) in which every action alters scene sta...
 
-arXiv: https://arxiv.org/abs/2611.35682
-Project page: https://crashdojo.github.io
-Code: https://github.com/HaoyunT/CrashDojo
+arXiv: https://arxiv.org/abs/2612.05986
+Project page: https://amap-cvlab.github.io/ABot-World
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky](https://arxiv.org/abs/2612.05086)
+
+**Authors:** Geon Yeong Park, Gayoung Lee, Jungho Lee, Minhyeok Heo, Minkyung Kwon et al. (10 authors)
+
+**Published:** 2026-12-03 | **Categories:** cs.CV, cs.LG | **Relevance:** ★★★★☆
+
+**Why surfaced:** "world model" in title; 2 distinct keyword hits; project page; robotics / embodied focus; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.05086) | [PDF](https://arxiv.org/pdf/2612.05086) | [Project Page](https://seoul-world-model-2.github.io/)
+
+<details>
+<summary>Abstract</summary>
+
+Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it. A flood spreading across a district is best seen from above; a tree falling onto a street, from the ground. A recent real-city world model, Seoul World Model (SWM1), renders long-range videos across Seoul from retrieved street-view images, but it leaves these decisions to user-specified text prompts and camera paths, and it observes the city only from street level. To mitigate these limitations, we presen...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky
+
+Simulating a hypothetical scenario in a real city requires more than rendering it: one must determine what the scenario implies at that location, and where and from what height to observe it.
+
+arXiv: https://arxiv.org/abs/2612.05086
+Project page: https://seoul-world-model-2.github.io/
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models](https://arxiv.org/abs/2612.06153)
+
+**Authors:** Bofang Jia, Xinyang Song, Runxu He, Wei Xiao, Fengyin Ke et al. (18 authors)
+
+**Published:** 2026-12-03 | **Categories:** cs.RO | **Relevance:** ★★★★☆
+
+**Why surfaced:** "world model" in abstract; project page; code repo; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.06153) | [PDF](https://arxiv.org/pdf/2612.06153) | [Project Page](https://bofangjia.github.io/SIP/) | [Code](https://github.com/BofangJia/SIP)
+
+<details>
+<summary>Abstract</summary>
+
+World Action Models (WAMs) scale well because their world model learns future prediction from large video corpora and an inverse dynamics action expert turns the imagined future into actions. Every action is decoded from the imagined future, so the world model must imagine futures that the action expert can execute. We refer to this as aligning imagination to action. However, offline training and most existing post-training supervise the world model with recorded observations and thereby align imagination to observation. Such supervision makes the imagined future similar to the recorded observ...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models
+
+World Action Models (WAMs) scale well because their world model learns future prediction from large video corpora and an inverse dynamics action expert turns the imagined future into actions.
+
+arXiv: https://arxiv.org/abs/2612.06153
+Project page: https://bofangjia.github.io/SIP/
+Code: https://github.com/BofangJia/SIP
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [The Camera Changes the Image, Not the Physics: Learning Robot Policies from View-Independent Consequences](https://arxiv.org/abs/2612.05956)
+
+**Authors:** Tuan Van Vo, Anamika J H, Ian Reid
+
+**Published:** 2026-12-03 | **Categories:** cs.CV, cs.RO | **Relevance:** ★★★★☆
+
+**Why surfaced:** "world model" in abstract; 2 distinct keyword hits; project page; robotics / embodied focus; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.05956) | [PDF](https://arxiv.org/pdf/2612.05956) | [Project Page](https://vovantuan1999a.github.io/vicol-project/)
+
+<details>
+<summary>Abstract</summary>
+
+Move the camera away from its training view, and a robot policy often fails, although the task has not changed. The move changes what the policy sees, not what its actions do to the scene. Existing methods treat this failure as a problem of perception. They imitate rendered views, re-render the test image, or align features and actions across views or with 3D geometry, but none judges whether the policy's own action is still correct under a novel view. Our key idea is to judge actions by the consequence of an action, i.e. what it does to the scene, which is the same from every view. Surprising...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+The Camera Changes the Image, Not the Physics: Learning Robot Policies from View-Independent Consequences
+
+Move the camera away from its training view, and a robot policy often fails, although the task has not changed.
+
+arXiv: https://arxiv.org/abs/2612.05956
+Project page: https://vovantuan1999a.github.io/vicol-project/
 
 #worldmodels #robotics
 ```
@@ -156,9 +297,9 @@ Code: https://github.com/HaoyunT/CrashDojo
 
 ### [Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering](https://arxiv.org/abs/2611.41729)
 
-**Authors:** Hongjin Chen, Liangwei Qin, Shaojie Ren, Weicheng Feng, Jingwen Sun et al. (11 authors)
+**Authors:** Hongjin Chen, Liangwei Qin, Weicheng Feng, Shaojie Ren, Jingwen Sun et al. (11 authors)
 
-**Published:** 2026-11-30 (updated 2026-12-01) | **Categories:** cs.RO, cs.AI, cs.CV | **Relevance:** ★★★★☆
+**Published:** 2026-11-30 (updated 2026-12-03) | **Categories:** cs.RO, cs.AI, cs.CV | **Relevance:** ★★★★☆
 
 **Why surfaced:** "world model" in title; project page; robotics / embodied focus
 
@@ -167,7 +308,7 @@ Code: https://github.com/HaoyunT/CrashDojo
 <details>
 <summary>Abstract</summary>
 
-Embodied navigation requires spatial reasoning to reach semantic goals, motivating world models that simulate future observations for planning. Yet current video world models often couple spatial state with visual appearance in pixel or latent rollouts, where mode collapse and limited cross-domain generalization remain persistent challenges. We introduce Navigation Code World Model (NavCWM), a training-free framework that decouples semantic path planning from visual rendering through executable 3D scene code. Given historical egocentric observations and a language instruction, its code front e...
+Embodied navigation requires grounded spatial reasoning to reach semantic goals, motivating world models that simulate future observations for planning. Yet current video world models often couple spatial state with visual appearance in pixel or latent rollouts, where mode collapse and limited cross-domain generalization remain persistent challenges. We introduce Navigation Code World Model (NavCWM), a training-free framework that decouples semantic path planning from visual rendering through executable 3D scene code. Given causal egocentric observations and a language instruction, its front e...
 
 </details>
 
@@ -177,7 +318,7 @@ Embodied navigation requires spatial reasoning to reach semantic goals, motivati
 ```
 Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering
 
-Embodied navigation requires spatial reasoning to reach semantic goals, motivating world models that simulate future observations for planning.
+Embodied navigation requires grounded spatial reasoning to reach semantic goals, motivating world models that simulate future observations for planning.
 
 arXiv: https://arxiv.org/abs/2611.41729
 Project page: https://chenhongjin811.github.io/NavCWM/
@@ -294,77 +435,6 @@ Code: https://github.com/Jacobhhy/conman
 
 ---
 
-### [World Models on Segmentation Features enable Mask-Guided Planning](https://arxiv.org/abs/2612.01651)
-
-**Authors:** Lorenzo Bianchi, Luca Barsellotti, Fabrizio Falchi, Nicola Messina, Fabio Carrara
-
-**Published:** 2026-12-01 | **Categories:** cs.CV | **Relevance:** ★★★★☆
-
-**Why surfaced:** "world model" in title; project page; robotics / embodied focus; posted in last 2 days
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.01651) | [PDF](https://arxiv.org/pdf/2612.01651) | [Project Page](https://lorebianchi98.github.io/SAM-WM/)
-
-<details>
-<summary>Abstract</summary>
-
-Latent world models typically rely on full RGB goal images to guide trajectory optimization, an assumption that is impractical in real-world scenarios and highly sensitive to task-irrelevant visual shifts. In this work, we show that mask-based visual planning offers a robust and practical alternative, provided the optimization landscape is guided by an informative geometric cost function. By employing distance-aware formulations like Generalized Intersection over Union (gIoU), the planner receives continuous, non-local optimization signals across the scene to drive effective trajectory search....
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-World Models on Segmentation Features enable Mask-Guided Planning
-
-Latent world models typically rely on full RGB goal images to guide trajectory optimization, an assumption that is impractical in real-world scenarios and highly sensitive to task-irrelevant visual shifts.
-
-arXiv: https://arxiv.org/abs/2612.01651
-Project page: https://lorebianchi98.github.io/SAM-WM/
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
-### [CounterStrike-25K: A Large, Multi-View Gameplay Dataset for Multi-Agent Imitation Learning & Shared World Modeling](https://arxiv.org/abs/2612.01376)
-
-**Authors:** Anirudhh Ramesh
-
-**Published:** 2026-12-01 | **Categories:** cs.AI, cs.CV, cs.LG | **Relevance:** ★★★★☆
-
-**Why surfaced:** "world model" in abstract; project page; code repo; posted in last 2 days
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.01376) | [PDF](https://arxiv.org/pdf/2612.01376) | [Project Page](https://anirudhhramesh.github.io/counterstrike/) | [Code](https://github.com/AnirudhhRamesh/CounterStrike-Dataset)
-
-<details>
-<summary>Abstract</summary>
-
-Action and world models are predominantly trained on single-view data, yet real environments involve multiple agents who cooperate and compete. Modeling these interactions requires synchronized observations: an action that changes the shared environment should be reflected consistently across viewpoints. Existing data collection approaches present challenges. Internet videos are difficult to synchronize, recording human participants is hard to scale, and scripted bots do not capture human behavior. We introduce CounterStrike-25K, a dataset of ~25,000 player-view hours of professional Counter-S...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-CounterStrike-25K: A Large, Multi-View Gameplay Dataset for Multi-Agent Imitation Learning & Shared World Modeling
-
-Action and world models are predominantly trained on single-view data, yet real environments involve multiple agents who cooperate and compete.
-
-arXiv: https://arxiv.org/abs/2612.01376
-Project page: https://anirudhhramesh.github.io/counterstrike/
-Code: https://github.com/AnirudhhRamesh/CounterStrike-Dataset
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
 ### [Code2RSI: Towards Recursive Self-Improvement for Real-to-Sim Code World Models](https://arxiv.org/abs/2611.40749)
 
 **Authors:** Jingyu Hu, Haoxuan Cao, Zeyu Zhang, Mingju Gao, Hao Tang
@@ -401,20 +471,20 @@ Code: https://github.com/AIGeeksGroup/Code2RSI
 
 ---
 
-### [DexIC: Dexterous Humanoid Agile Object Interaction Control and Skill Composition via World Models](https://arxiv.org/abs/2612.01123)
+### [RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model](https://arxiv.org/abs/2612.06159)
 
-**Authors:** Dongting Li, Shilong Tao, Tianyi Zhang, Jie Hu, Zipeng Ye et al. (6 authors)
+**Authors:** Chenhui Dong, Zhipeng Wang, Haozhe Xu, Wenhao Feng, Yifei Zhao et al. (7 authors)
 
-**Published:** 2026-12-01 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
+**Published:** 2026-12-03 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
 
 **Why surfaced:** "world model" in title; project page; posted in last 2 days
 
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.01123) | [PDF](https://arxiv.org/pdf/2612.01123) | [Project Page](https://ldt29.github.io/DexIC/)
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.06159) | [PDF](https://arxiv.org/pdf/2612.06159) | [Project Page](https://Robo-Mo.github.io)
 
 <details>
 <summary>Abstract</summary>
 
-Humanoid object interaction demands tightly coupled control of whole-body balance, articulated fingers, and object dynamics alongside consistent inter-skill transitions. We present DexIC, a unified framework combining differentiable robot-finger-object world-model control with statically checked, LLM-authored skill composition. Our transition model jointly predicts coupled robot, finger, and object states, optimizing policies via shared forward kinematics and contact-aware proximity and thumb-finger opposition objectives. For reset-free long-horizon execution, we introduce a verified skill reg...
+Humanoid robots have made significant progress in motion control and whole-body motion tracking. However, existing systems predominantly rely on preplanned trajectories or teleoperation. Enabling autonomous and stable whole-body motion control from high-level task instructions remains a key challenge. This paper presents RoboMo, a condition-driven framework for whole-body motion generation and control. RoboMo employs modality-specific representations to extract semantic information from text and hierarchical temporal features from music. These representations guide a latent-space conditional d...
 
 </details>
 
@@ -422,12 +492,12 @@ Humanoid object interaction demands tightly coupled control of whole-body balanc
 <summary>Share</summary>
 
 ```
-DexIC: Dexterous Humanoid Agile Object Interaction Control and Skill Composition via World Models
+RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model
 
-Humanoid object interaction demands tightly coupled control of whole-body balance, articulated fingers, and object dynamics alongside consistent inter-skill transitions.
+Humanoid robots have made significant progress in motion control and whole-body motion tracking.
 
-arXiv: https://arxiv.org/abs/2612.01123
-Project page: https://ldt29.github.io/DexIC/
+arXiv: https://arxiv.org/abs/2612.06159
+Project page: https://Robo-Mo.github.io
 
 #worldmodels #robotics
 ```
@@ -436,20 +506,20 @@ Project page: https://ldt29.github.io/DexIC/
 
 ---
 
-### [Physical AI through Touch: From Embodied Perception and Learning to Foundation and World Models for Robotic Manipulation](https://arxiv.org/abs/2612.00636)
+### [Cosmos as a Few-Shot Robot Learner](https://arxiv.org/abs/2612.05803)
 
-**Authors:** Mohsen Kaboli
+**Authors:** Zhuoyang Chen, Jiahang Cao, Hanzhong Guo, Qihao Zheng, Chunfeng Song et al. (7 authors)
 
-**Published:** 2026-12-01 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
+**Published:** 2026-12-03 | **Categories:** cs.RO, cs.CV | **Relevance:** ★★★☆☆
 
-**Why surfaced:** "world model" in title; robotics / embodied focus; posted in last 2 days
+**Why surfaced:** "world model" in abstract; code repo; robotics / embodied focus; posted in last 2 days
 
-**Links:** [arXiv](https://arxiv.org/abs/2612.00636) | [PDF](https://arxiv.org/pdf/2612.00636)
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.05803) | [PDF](https://arxiv.org/pdf/2612.05803) | [Code](https://github.com/janChen0310/cosmos_few_shot)
 
 <details>
 <summary>Abstract</summary>
 
-Robotic manipulation requires the acquisition and regulation of physical interactions under uncertainty. This review develops an interaction-centric perspective on Physical AI in which tactile observations are generated by embodied actions, rather than treated as independent measurements of object identity. We connect contact mechanics and heterogeneous sensing with physical observability, interactive and predictive perception, sensorimotor learning, grasping, dexterous manipulation, foundation models and world models. We distinguish transferable representations from transferable policies, sen...
+Pretrained world models offer a potential foundation for data-efficient robot learning, yet the best way to extract useful representations for control is unclear. We investigate Cosmos3-Nano-16B as a few-shot robot learner, freezing its weights and training only a lightweight behavior-cloning head. We evaluate ten tasks across MetaWorld, Franka Kitchen, and Adroit with 5, 10, or 25 demonstrations per task. Control performance depends strongly on readout location, denoising stage, and robot-state conditioning. Understanding features from middle layers outperform final-layer features on MetaWorl...
 
 </details>
 
@@ -457,11 +527,12 @@ Robotic manipulation requires the acquisition and regulation of physical interac
 <summary>Share</summary>
 
 ```
-Physical AI through Touch: From Embodied Perception and Learning to Foundation and World Models for Robotic Manipulation
+Cosmos as a Few-Shot Robot Learner
 
-Robotic manipulation requires the acquisition and regulation of physical interactions under uncertainty.
+Pretrained world models offer a potential foundation for data-efficient robot learning, yet the best way to extract useful representations for control is unclear.
 
-arXiv: https://arxiv.org/abs/2612.00636
+arXiv: https://arxiv.org/abs/2612.05803
+Code: https://github.com/janChen0310/cosmos_few_shot
 
 #worldmodels #robotics
 ```
@@ -575,6 +646,41 @@ Project page: https://pseudoworld.cs.uni-freiburg.de
 
 ---
 
+### [AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression](https://arxiv.org/abs/2612.05524)
+
+**Authors:** Yuchao Gu, Guian Fang, Yiren Song, Junyi Wu, Lan Chen et al. (18 authors)
+
+**Published:** 2026-12-03 | **Categories:** cs.CV | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "world model" in abstract; project page; robotics / embodied focus; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.05524) | [PDF](https://arxiv.org/pdf/2612.05524) | [Project Page](https://nvlabs.github.io/AnyFlow/2.0)
+
+<details>
+<summary>Abstract</summary>
+
+Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models. However, prior joint distillation methods such as AnyFlow still suffer from diversity loss. We attribute this to insufficient guidance within large transitions and the application of trajectory and distribution supervision to different states. To address these limitations, we introduce AnyFlow 2.0, a single-stage diffusion distillation framework trained with distributional trajectory regression (DTR). The key idea of DTR is that traj...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression
+
+Joint trajectory and distribution distillation aims to preserve teacher dynamics and diversity while correcting distributional drift in few-step diffusion models.
+
+arXiv: https://arxiv.org/abs/2612.05524
+Project page: https://nvlabs.github.io/AnyFlow/2.0
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
 ### [Fast and Adaptive Visual Memory for Video and World Models](https://arxiv.org/abs/2612.04174)
 
 **Authors:** Liyuan Zhu, Chao Liu, Julius Berner, Tao Sun, Ying Shen et al. (15 authors)
@@ -680,22 +786,20 @@ Project page: https://www.khylon.wang/paper/pilot
 
 ---
 
-### [DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation](https://arxiv.org/abs/2612.01411)
+### [World Models on Segmentation Features enable Mask-Guided Planning](https://arxiv.org/abs/2612.01651)
 
-**Authors:** Junbin Xie, Kaixi Zhou, Zhuo Li, Mingyue Zhou, Ruibing Hou et al. (7 authors)
+**Authors:** Lorenzo Bianchi, Luca Barsellotti, Fabrizio Falchi, Nicola Messina, Fabio Carrara
 
 **Published:** 2026-12-01 | **Categories:** cs.CV | **Relevance:** ★★★☆☆
 
-**Why surfaced:** "world model" in title; 2 distinct keyword hits; robotics / embodied focus; posted in last 2 days
+**Why surfaced:** "world model" in title; project page; robotics / embodied focus
 
-**Also relevant to:** Egocentric Data
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.01411) | [PDF](https://arxiv.org/pdf/2612.01411)
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.01651) | [PDF](https://arxiv.org/pdf/2612.01651) | [Project Page](https://lorebianchi98.github.io/SAM-WM/)
 
 <details>
 <summary>Abstract</summary>
 
-Action-conditioned video world models predict future visual observations given candidate actions, offering a promising paradigm for robotic planning and learning. In dexterous manipulation, accurate prediction requires capturing fine-grained finger coordination, since subtle changes in hand kinematics can alter hand-object contacts and subsequent object motion. Collecting diverse demonstrations with dexterous robotic hands at scale remains costly. Egocentric human videos offer abundant examples of finger coordination and hand-object interactions, while robot demonstrations ground predictions i...
+Latent world models typically rely on full RGB goal images to guide trajectory optimization, an assumption that is impractical in real-world scenarios and highly sensitive to task-irrelevant visual shifts. In this work, we show that mask-based visual planning offers a robust and practical alternative, provided the optimization landscape is guided by an informative geometric cost function. By employing distance-aware formulations like Generalized Intersection over Union (gIoU), the planner receives continuous, non-local optimization signals across the scene to drive effective trajectory search....
 
 </details>
 
@@ -703,11 +807,12 @@ Action-conditioned video world models predict future visual observations given c
 <summary>Share</summary>
 
 ```
-DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation
+World Models on Segmentation Features enable Mask-Guided Planning
 
-Action-conditioned video world models predict future visual observations given candidate actions, offering a promising paradigm for robotic planning and learning.
+Latent world models typically rely on full RGB goal images to guide trajectory optimization, an assumption that is impractical in real-world scenarios and highly sensitive to task-irrelevant visual shifts.
 
-arXiv: https://arxiv.org/abs/2612.01411
+arXiv: https://arxiv.org/abs/2612.01651
+Project page: https://lorebianchi98.github.io/SAM-WM/
 
 #worldmodels #robotics
 ```
@@ -716,20 +821,20 @@ arXiv: https://arxiv.org/abs/2612.01411
 
 ---
 
-### [EvoGauss: A Multimodal Structured Gaussian Evolution World Model For Occupancy Forecasting and Planning](https://arxiv.org/abs/2612.00716)
+### [CounterStrike-25K: A Large, Multi-View Gameplay Dataset for Multi-Agent Imitation Learning & Shared World Modeling](https://arxiv.org/abs/2612.01376)
 
-**Authors:** Kanglin Ning, Xingtao Wang, Wenrui Li, Kaiyuan Dong, Yu Gong et al. (6 authors)
+**Authors:** Anirudhh Ramesh
 
-**Published:** 2026-12-01 | **Categories:** cs.CV | **Relevance:** ★★★☆☆
+**Published:** 2026-12-01 | **Categories:** cs.AI, cs.CV, cs.LG | **Relevance:** ★★★☆☆
 
-**Why surfaced:** "world model" in title; robotics / embodied focus; posted in last 2 days
+**Why surfaced:** "world model" in abstract; project page; code repo
 
-**Links:** [arXiv](https://arxiv.org/abs/2612.00716) | [PDF](https://arxiv.org/pdf/2612.00716)
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.01376) | [PDF](https://arxiv.org/pdf/2612.01376) | [Project Page](https://anirudhhramesh.github.io/counterstrike/) | [Code](https://github.com/AnirudhhRamesh/CounterStrike-Dataset)
 
 <details>
 <summary>Abstract</summary>
 
-Occupancy-based world models connect three-dimensional scene understanding with future prediction and planning for autonomous driving. Current methods have two limitations: limited perception quality leaves scene initialization incomplete, while the lack of explicit local rigidity constraints permits structural drift during prediction. We propose EvoGauss a multimodal structured Gaussian evolution world model that addresses scene initialization and predictive consistency within a unified framework. EvoGauss reuses semantic Gaussians and encoder features from camera--LiDAR perception, then recu...
+Action and world models are predominantly trained on single-view data, yet real environments involve multiple agents who cooperate and compete. Modeling these interactions requires synchronized observations: an action that changes the shared environment should be reflected consistently across viewpoints. Existing data collection approaches present challenges. Internet videos are difficult to synchronize, recording human participants is hard to scale, and scripted bots do not capture human behavior. We introduce CounterStrike-25K, a dataset of ~25,000 player-view hours of professional Counter-S...
 
 </details>
 
@@ -737,11 +842,13 @@ Occupancy-based world models connect three-dimensional scene understanding with 
 <summary>Share</summary>
 
 ```
-EvoGauss: A Multimodal Structured Gaussian Evolution World Model For Occupancy Forecasting and Planning
+CounterStrike-25K: A Large, Multi-View Gameplay Dataset for Multi-Agent Imitation Learning & Shared World Modeling
 
-Occupancy-based world models connect three-dimensional scene understanding with future prediction and planning for autonomous driving.
+Action and world models are predominantly trained on single-view data, yet real environments involve multiple agents who cooperate and compete.
 
-arXiv: https://arxiv.org/abs/2612.00716
+arXiv: https://arxiv.org/abs/2612.01376
+Project page: https://anirudhhramesh.github.io/counterstrike/
+Code: https://github.com/AnirudhhRamesh/CounterStrike-Dataset
 
 #worldmodels #robotics
 ```
@@ -890,91 +997,20 @@ Project page: https://paprikkam9.github.io/swerve-project/
 
 ---
 
-### [BoschDreams-7V: Controllable Surround-View Video World Model for Long-Horizon Autonomous Driving](https://arxiv.org/abs/2611.36334)
+### [HandoffSelect: External Skill Retrieval and World-Model-Guided Selection for Robotic Manipulation](https://arxiv.org/abs/2612.05107)
 
-**Authors:** Chaokang Jiang, Yucai Bai, Peng Zhou, Frank Zhang
+**Authors:** Haoyuan Hu
 
-**Published:** 2026-11-26 | **Categories:** cs.CV, cs.AI | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "world model" in title; project page; robotics / embodied focus
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.36334) | [PDF](https://arxiv.org/pdf/2611.36334) | [Project Page](https://jiangchaokang.github.io/boschdreams-7v-report)
-
-<details>
-<summary>Abstract</summary>
-
-Closed-loop validation of autonomous driving requires surround-camera video streams that preserve 3D geometric coherence across overlapping views, remain visually stable over multi-minute rollouts, respond faithfully to counterfactual maneuvers, and run at real-time sensor rates. We present BoschDreams-7V, a controllable seven-camera world model that decouples physical state evolution from neural sensor synthesis. An explicit 3D simulator advances traffic dynamics and projects HDMap vectors and oriented 3D bounding boxes into each calibrated camera. This lets a 28-block causal Diffusion Transf...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-BoschDreams-7V: Controllable Surround-View Video World Model for Long-Horizon Autonomous Driving
-
-Closed-loop validation of autonomous driving requires surround-camera video streams that preserve 3D geometric coherence across overlapping views, remain visually stable over multi-minute rollouts, respond faithfully...
-
-arXiv: https://arxiv.org/abs/2611.36334
-Project page: https://jiangchaokang.github.io/boschdreams-7v-report
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
-### [Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation](https://arxiv.org/abs/2612.01845)
-
-**Authors:** Shuyang Hao, Shuaijun Liu, Chenglong Zhang, Feiyang You, Ningxin Su
-
-**Published:** 2026-12-01 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "world model" in abstract; robotics / embodied focus; posted in last 2 days
-
-**Also relevant to:** Vision-Language-Action Models
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.01845) | [PDF](https://arxiv.org/pdf/2612.01845)
-
-<details>
-<summary>Abstract</summary>
-
-Vision-Language-Action (VLA) models excel in robotic manipulation but often lack the explicit 3D physical foresight required for complex interactions. While integrating world models enables the anticipation of future states, unconditionally forecasting the entire global scene inherently dilutes a model's representational capacity, yielding imprecise spatial priors. In reality, physical interactions are strictly skill-dependent: the spatial geometric focus required to pick up an object differs drastically from the planar dynamics needed to push it. To address this, we propose Anticipating Physi...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation
-
-Vision-Language-Action (VLA) models excel in robotic manipulation but often lack the explicit 3D physical foresight required for complex interactions.
-
-arXiv: https://arxiv.org/abs/2612.01845
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
-### [ShiftWM-Bench: Planning with Frozen Latent World Models under Hidden Within-Episode Dynamics Shifts](https://arxiv.org/abs/2612.01237)
-
-**Authors:** Xu-Jing Ye, Yuan-Gen Wang
-
-**Published:** 2026-12-01 | **Categories:** cs.RO, cs.CV | **Relevance:** ★★★☆☆
+**Published:** 2026-12-03 | **Categories:** cs.RO, cs.AI | **Relevance:** ★★★☆☆
 
 **Why surfaced:** "world model" in title; robotics / embodied focus; posted in last 2 days
 
-**Links:** [arXiv](https://arxiv.org/abs/2612.01237) | [PDF](https://arxiv.org/pdf/2612.01237)
+**Links:** [arXiv](https://arxiv.org/abs/2612.05107) | [PDF](https://arxiv.org/pdf/2612.05107)
 
 <details>
 <summary>Abstract</summary>
 
-Pretrained latent world models are typically evaluated under fixed within-episode dynamics, although changes during execution can invalidate the action-outcome relationships used for planning. We introduce ShiftWM-Bench, a benchmark of four task-specific, state-triggered dynamics changes in manipulation and navigation, with event timing and response parameters hidden from the planner. We study a planning stack with two complementary components and no test-time parameter updates. Proposal Shift combines latent retrieval, cross-entropy method (CEM) initialization, and reliability-weighted action...
+When a robot agent reviews its execution history, it may find that its existing skills cannot meet a task requirement. It can import established skills from the web to fill the gap. As the library grows, however, several skills may serve the same purpose, leaving the agent to decide which one suits the scene. We introduce HandoffSelect to address this choice. An outer agent retrieves, adapts, and tests external skills when it identifies a capability gap. An inner agent reads descriptions of competing skills from memory and uses an action-conditioned world model to generate video previews of th...
 
 </details>
 
@@ -982,11 +1018,11 @@ Pretrained latent world models are typically evaluated under fixed within-episod
 <summary>Share</summary>
 
 ```
-ShiftWM-Bench: Planning with Frozen Latent World Models under Hidden Within-Episode Dynamics Shifts
+HandoffSelect: External Skill Retrieval and World-Model-Guided Selection for Robotic Manipulation
 
-Pretrained latent world models are typically evaluated under fixed within-episode dynamics, although changes during execution can invalidate the action-outcome relationships used for planning.
+When a robot agent reviews its execution history, it may find that its existing skills cannot meet a task requirement.
 
-arXiv: https://arxiv.org/abs/2612.01237
+arXiv: https://arxiv.org/abs/2612.05107
 
 #worldmodels #robotics
 ```
@@ -995,20 +1031,20 @@ arXiv: https://arxiv.org/abs/2612.01237
 
 ---
 
-### [MetaBioFab: towards a world model for self-building and self-planning biofoundries](https://arxiv.org/abs/2612.01229)
+### [Nostos: Towards Place Permanence in Interactive World Generation](https://arxiv.org/abs/2612.04759)
 
-**Authors:** Yuan Gao, Tong Si
+**Authors:** Guoxi Huang
 
-**Published:** 2026-12-01 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
+**Published:** 2026-12-03 | **Categories:** cs.CV, cs.AI, cs.GR | **Relevance:** ★★★☆☆
 
-**Why surfaced:** "world model" in title; robotics / embodied focus; posted in last 2 days
+**Why surfaced:** "world model" in abstract; project page; posted in last 2 days
 
-**Links:** [arXiv](https://arxiv.org/abs/2612.01229) | [PDF](https://arxiv.org/pdf/2612.01229)
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.04759) | [PDF](https://arxiv.org/pdf/2612.04759) | [Project Page](https://bincver.github.io/nostos)
 
 <details>
 <summary>Abstract</summary>
 
-Autonomous science calls for AI that can help design the laboratories in which it experiments. Building biofoundries and translating scientific goals into executable workflows draw on scarce expertise spanning biology, automation and systems integration. A laboratory world model could help AI reason from scientific goals to the capabilities a facility would need (self-building), and from a proposed configuration to executable experimental plans (self-planning). We developed MetaBioFab as a step toward this vision. It uses a shared executable model to generate and rehearse experimental plans an...
+When a user explores an interactive video world and returns to an earlier viewpoint, the surrounding scene should still be there even as characters and vehicles move on. Current streaming world models lack this place permanence: even with a full lifelong key-value (KV) cache, past tokens remain in their original camera views, so the scene drifts upon return. We present Nostos, a view-aligned projective memory for streaming video diffusion transformers (DiTs) that adds only 0.115% trainable parameters without modifying the backbone or its KV cache. At each segment, Nostos retrieves recent and l...
 
 </details>
 
@@ -1016,11 +1052,12 @@ Autonomous science calls for AI that can help design the laboratories in which i
 <summary>Share</summary>
 
 ```
-MetaBioFab: towards a world model for self-building and self-planning biofoundries
+Nostos: Towards Place Permanence in Interactive World Generation
 
-Autonomous science calls for AI that can help design the laboratories in which it experiments.
+When a user explores an interactive video world and returns to an earlier viewpoint, the surrounding scene should still be there even as characters and vehicles move on.
 
-arXiv: https://arxiv.org/abs/2612.01229
+arXiv: https://arxiv.org/abs/2612.04759
+Project page: https://bincver.github.io/nostos
 
 #worldmodels #robotics
 ```
@@ -1029,20 +1066,20 @@ arXiv: https://arxiv.org/abs/2612.01229
 
 ---
 
-### [Same Goal, Wrong Plan-Goal-Image Attacks on World-Model Planning](https://arxiv.org/abs/2612.00695)
+### [DexIC: Dexterous Humanoid Agile Object Interaction Control and Skill Composition via World Models](https://arxiv.org/abs/2612.01123)
 
-**Authors:** Hyungmin Kim, Jinhyeok Jang, Min-Gyu Kim
+**Authors:** Dongting Li, Shilong Tao, Tianyi Zhang, Jie Hu, Zipeng Ye et al. (6 authors)
 
 **Published:** 2026-12-01 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
 
-**Why surfaced:** "world model" in title; robotics / embodied focus; posted in last 2 days
+**Why surfaced:** "world model" in title; project page
 
-**Links:** [arXiv](https://arxiv.org/abs/2612.00695) | [PDF](https://arxiv.org/pdf/2612.00695)
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.01123) | [PDF](https://arxiv.org/pdf/2612.01123) | [Project Page](https://ldt29.github.io/DexIC/)
 
 <details>
 <summary>Abstract</summary>
 
-Why would a robot reject a plan that would reach its target? A visual world-model planner scores plans by comparing their predicted outcomes with a goal image. A successful plan can lead a failing one by only a small margin. A barely noticeable change to the goal image can reverse that choice, but the final outcome does not reveal the plan left behind. We replay recorded candidates to find which ones reach the target. Using their predictions and replay outcomes, we perturb only the goal used for scoring. With the same plans and predictions, the planner chooses a failure in about two thirds of...
+Humanoid object interaction demands tightly coupled control of whole-body balance, articulated fingers, and object dynamics alongside consistent inter-skill transitions. We present DexIC, a unified framework combining differentiable robot-finger-object world-model control with statically checked, LLM-authored skill composition. Our transition model jointly predicts coupled robot, finger, and object states, optimizing policies via shared forward kinematics and contact-aware proximity and thumb-finger opposition objectives. For reset-free long-horizon execution, we introduce a verified skill reg...
 
 </details>
 
@@ -1050,11 +1087,46 @@ Why would a robot reject a plan that would reach its target? A visual world-mode
 <summary>Share</summary>
 
 ```
-Same Goal, Wrong Plan-Goal-Image Attacks on World-Model Planning
+DexIC: Dexterous Humanoid Agile Object Interaction Control and Skill Composition via World Models
 
-Why would a robot reject a plan that would reach its target?
+Humanoid object interaction demands tightly coupled control of whole-body balance, articulated fingers, and object dynamics alongside consistent inter-skill transitions.
 
-arXiv: https://arxiv.org/abs/2612.00695
+arXiv: https://arxiv.org/abs/2612.01123
+Project page: https://ldt29.github.io/DexIC/
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [Physical AI through Touch: From Embodied Perception and Learning to Foundation and World Models for Robotic Manipulation](https://arxiv.org/abs/2612.00636)
+
+**Authors:** Mohsen Kaboli
+
+**Published:** 2026-12-01 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "world model" in title; robotics / embodied focus
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.00636) | [PDF](https://arxiv.org/pdf/2612.00636)
+
+<details>
+<summary>Abstract</summary>
+
+Robotic manipulation requires the acquisition and regulation of physical interactions under uncertainty. This review develops an interaction-centric perspective on Physical AI in which tactile observations are generated by embodied actions, rather than treated as independent measurements of object identity. We connect contact mechanics and heterogeneous sensing with physical observability, interactive and predictive perception, sensorimotor learning, grasping, dexterous manipulation, foundation models and world models. We distinguish transferable representations from transferable policies, sen...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Physical AI through Touch: From Embodied Perception and Learning to Foundation and World Models for Robotic Manipulation
+
+Robotic manipulation requires the acquisition and regulation of physical interactions under uncertainty.
+
+arXiv: https://arxiv.org/abs/2612.00636
 
 #worldmodels #robotics
 ```
@@ -1415,20 +1487,20 @@ Project page: https://bfa-wam.github.io/
 
 ---
 
-### [Peeled Depth as a Unified Action Interface for Dexterous World Models](https://arxiv.org/abs/2611.36535)
+### [Decodable, Not Transferable: Latent Actions Across Worlds](https://arxiv.org/abs/2612.06101)
 
-**Authors:** Alara Dirik, Rolandos Alexandros Potamias, Stefanos Zafeiriou
+**Authors:** Alessio Colombo, May Lee, Elyanne Oey, Isabelle A. Kampono, Stipe Frkovic et al. (7 authors)
 
-**Published:** 2026-11-26 | **Categories:** cs.CV, cs.RO | **Relevance:** ★★★☆☆
+**Published:** 2026-12-03 | **Categories:** cs.CV, cs.AI | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "world model" in title; project page
+**Why surfaced:** "world model" in abstract; project page; posted in last 2 days
 
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.36535) | [PDF](https://arxiv.org/pdf/2611.36535) | [Project Page](https://alaradirik.github.io/hoiworld/)
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.06101) | [PDF](https://arxiv.org/pdf/2612.06101) | [Project Page](https://sland0r.github.io/decodable-not-transferable/)
 
 <details>
 <summary>Abstract</summary>
 
-Emerging dexterous world models predict how a scene evolves under hand-object interaction, but are driven by hand trajectories alone. Hand trajectories offer fine-grained control, but the natural command is often what should happen to the object. We present HOIWorld, a flexible dexterous world model that can be driven by bimanual hand trajectories, 6-DoF object trajectories, or both, and imagines whatever the action leaves unspecified. Our key idea is a geometric action compiler that renders scene, camera, and action into a hybrid control video, in which the controlled hands or objects appear...
+Latent action models aim to make unlabeled video useful for learning controllable world models by inferring latent actions from visual transitions. For these latents to serve as reusable action representations, however, their semantics must remain consistent across changes in visual context and environment. We ask what action-related structure can be identified in pretrained latent action model representations, and whether this structure can support action prediction in known and unknown environments. We answer it as three nested questions: (i) how is action information (controller labels) enc...
 
 </details>
 
@@ -1436,12 +1508,12 @@ Emerging dexterous world models predict how a scene evolves under hand-object in
 <summary>Share</summary>
 
 ```
-Peeled Depth as a Unified Action Interface for Dexterous World Models
+Decodable, Not Transferable: Latent Actions Across Worlds
 
-Emerging dexterous world models predict how a scene evolves under hand-object interaction, but are driven by hand trajectories alone.
+Latent action models aim to make unlabeled video useful for learning controllable world models by inferring latent actions from visual transitions.
 
-arXiv: https://arxiv.org/abs/2611.36535
-Project page: https://alaradirik.github.io/hoiworld/
+arXiv: https://arxiv.org/abs/2612.06101
+Project page: https://sland0r.github.io/decodable-not-transferable/
 
 #worldmodels #robotics
 ```
@@ -1484,20 +1556,22 @@ arXiv: https://arxiv.org/abs/2612.03548
 
 ---
 
-### [What do elite plans tell us? Matched controls for visual world-model planning](https://arxiv.org/abs/2612.00814)
+### [DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation](https://arxiv.org/abs/2612.01411)
 
-**Authors:** Alexandre Cassimiro Andreani
+**Authors:** Junbin Xie, Kaixi Zhou, Zhuo Li, Mingyue Zhou, Ruibing Hou et al. (7 authors)
 
-**Published:** 2026-12-01 | **Categories:** cs.LG | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-01 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "world model" in title; robotics / embodied focus; posted in last 2 days
+**Why surfaced:** "world model" in title; 2 distinct keyword hits; robotics / embodied focus
 
-**Links:** [arXiv](https://arxiv.org/abs/2612.00814) | [PDF](https://arxiv.org/pdf/2612.00814)
+**Also relevant to:** Egocentric Data
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.01411) | [PDF](https://arxiv.org/pdf/2612.01411)
 
 <details>
 <summary>Abstract</summary>
 
-A visual planner keeps the action sequences with the lowest predicted cost for its next round of search. Does learning to rank plans on opposite sides of that cutoff help an agent reach its goal? In Wall, we tested whether the agent could navigate when a doorway moved (adaptation) and still solve tasks with the doorway in its original position (retention). In a pilot, ranking across the cutoff (frontier ranking) solved eight more adaptation tasks than uniform ranking and one more than multistep regression alone. We then tested 64 new tasks, 32 per layout. Regression solved more adaptation task...
+Action-conditioned video world models predict future visual observations given candidate actions, offering a promising paradigm for robotic planning and learning. In dexterous manipulation, accurate prediction requires capturing fine-grained finger coordination, since subtle changes in hand kinematics can alter hand-object contacts and subsequent object motion. Collecting diverse demonstrations with dexterous robotic hands at scale remains costly. Egocentric human videos offer abundant examples of finger coordination and hand-object interactions, while robot demonstrations ground predictions i...
 
 </details>
 
@@ -1505,11 +1579,45 @@ A visual planner keeps the action sequences with the lowest predicted cost for i
 <summary>Share</summary>
 
 ```
-What do elite plans tell us? Matched controls for visual world-model planning
+DexUnity: Towards Unified Cross-Embodiment World Models for Dexterous Manipulation
 
-A visual planner keeps the action sequences with the lowest predicted cost for its next round of search.
+Action-conditioned video world models predict future visual observations given candidate actions, offering a promising paradigm for robotic planning and learning.
 
-arXiv: https://arxiv.org/abs/2612.00814
+arXiv: https://arxiv.org/abs/2612.01411
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [EvoGauss: A Multimodal Structured Gaussian Evolution World Model For Occupancy Forecasting and Planning](https://arxiv.org/abs/2612.00716)
+
+**Authors:** Kanglin Ning, Xingtao Wang, Wenrui Li, Kaiyuan Dong, Yu Gong et al. (6 authors)
+
+**Published:** 2026-12-01 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in title; robotics / embodied focus
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.00716) | [PDF](https://arxiv.org/pdf/2612.00716)
+
+<details>
+<summary>Abstract</summary>
+
+Occupancy-based world models connect three-dimensional scene understanding with future prediction and planning for autonomous driving. Current methods have two limitations: limited perception quality leaves scene initialization incomplete, while the lack of explicit local rigidity constraints permits structural drift during prediction. We propose EvoGauss a multimodal structured Gaussian evolution world model that addresses scene initialization and predictive consistency within a unified framework. EvoGauss reuses semantic Gaussians and encoder features from camera--LiDAR perception, then recu...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+EvoGauss: A Multimodal Structured Gaussian Evolution World Model For Occupancy Forecasting and Planning
+
+Occupancy-based world models connect three-dimensional scene understanding with future prediction and planning for autonomous driving.
+
+arXiv: https://arxiv.org/abs/2612.00716
 
 #worldmodels #robotics
 ```
@@ -1660,6 +1768,108 @@ Project page: https://mundo-world-model.github.io/
 
 ---
 
+### [Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients](https://arxiv.org/abs/2612.06199)
+
+**Authors:** Tianhao Zang, Pengfei Zhou, Hanyu Zhou, Haidong Huang, Shixuan Chen et al. (6 authors)
+
+**Published:** 2026-12-03 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in abstract; robotics / embodied focus; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.06199) | [PDF](https://arxiv.org/pdf/2612.06199)
+
+<details>
+<summary>Abstract</summary>
+
+Learning robot dexterity from human hand-object interaction remains a central challenge. Physics-based tracking makes human demonstrations executable, yet most trackers rely on reinforcement learning, whose compute grows with data, while exact simulator gradients vanish or explode at contact. We introduce Toccata, a generalist dexterous hand-object tracking policy learned through world-model gradients. Learning through contact needs informative gradients before and during contact; a learned world model provides them by smoothing contact. Toccata realizes this insight with an object-conditioned...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients
+
+Learning robot dexterity from human hand-object interaction remains a central challenge.
+
+arXiv: https://arxiv.org/abs/2612.06199
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [GRIPWorld: Interaction-Aware Robot World Modeling with Single-Pass Geometric Guidance](https://arxiv.org/abs/2612.04926)
+
+**Authors:** Bin Han, Zhexin Zhang, Zhixin Wu, Yangyang Xu, Jun Yu
+
+**Published:** 2026-12-03 | **Categories:** cs.RO, cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in abstract; robotics / embodied focus; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.04926) | [PDF](https://arxiv.org/pdf/2612.04926)
+
+<details>
+<summary>Abstract</summary>
+
+Action-conditioned world models offer a promising route to simulating robot interactions for policy evaluation and learning. However, RGB-centric prediction learns spatial structure implicitly, while explicit geometry generation introduces additional denoising, and scene-wide objectives do not explicitly prioritize manipulation-critical regions. To address these challenges, we propose GRIPWorld, an interaction-aware robot world model with single-pass geometric guidance. An action-conditioned depth-prediction branch learns future scene structure and provides intermediate features in a single fo...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+GRIPWorld: Interaction-Aware Robot World Modeling with Single-Pass Geometric Guidance
+
+Action-conditioned world models offer a promising route to simulating robot interactions for policy evaluation and learning.
+
+arXiv: https://arxiv.org/abs/2612.04926
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [UA-WMP: Uncertainty-Aware World Models toward Robust Perceptive Legged Locomotion over Challenging Terrains](https://arxiv.org/abs/2612.04822)
+
+**Authors:** Jimin Song, Yongsik Jin, Sang Jun Lee
+
+**Published:** 2026-12-03 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in title; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.04822) | [PDF](https://arxiv.org/pdf/2612.04822)
+
+<details>
+<summary>Abstract</summary>
+
+Legged robots require accurate perception of both their internal states and surrounding environments to traverse challenging terrains. Recent end-to-end perceptive locomotion approaches leverage world models to encode high-dimensional visual observations into compact latent representations. However, these latent representations are incorporated into the policy input without an explicit estimate of perceptual reliability, which may degrade locomotion performance under ambiguous or temporally inconsistent depth observations. In this work, we propose Uncertainty-Aware World Model-based Perception...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+UA-WMP: Uncertainty-Aware World Models toward Robust Perceptive Legged Locomotion over Challenging Terrains
+
+Legged robots require accurate perception of both their internal states and surrounding environments to traverse challenging terrains.
+
+arXiv: https://arxiv.org/abs/2612.04822
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
 ### [C-PHAST: Compositional Port-Hamiltonian World Models for Structured Dynamics Transfer](https://arxiv.org/abs/2612.03677)
 
 **Authors:** Shubham Bhardwaj, Chandrajit Bajaj
@@ -1762,22 +1972,22 @@ arXiv: https://arxiv.org/abs/2612.03058
 
 ---
 
-### [DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation](https://arxiv.org/abs/2612.00916)
+### [Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation](https://arxiv.org/abs/2612.01845)
 
-**Authors:** Yuheng Zhao, Jianshu Hu, Zhiyuan Guan, Shujia Li, Yutong Ban
+**Authors:** Shuyang Hao, Shuaijun Liu, Chenglong Zhang, Feiyang You, Ningxin Su
 
 **Published:** 2026-12-01 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "world model" in abstract; robotics / embodied focus; posted in last 2 days
+**Why surfaced:** "world model" in abstract; robotics / embodied focus
 
-**Also relevant to:** Egocentric Data
+**Also relevant to:** Vision-Language-Action Models
 
-**Links:** [arXiv](https://arxiv.org/abs/2612.00916) | [PDF](https://arxiv.org/pdf/2612.00916)
+**Links:** [arXiv](https://arxiv.org/abs/2612.01845) | [PDF](https://arxiv.org/pdf/2612.01845)
 
 <details>
 <summary>Abstract</summary>
 
-Latent world models have manifested great potential in enhancing policies' performance on various kinds of gripper-based manipulation tasks with world dynamic priors gained through pretraining over colossal egocentric data, but extending their success to dexterous manipulation tasks remains challenging because the coarse-grained nature of latent feature representations makes it difficult to fully model the fine details of interactions between dexterous hands and objects. To better incorporate object-awareness into action generation, we introduce DexLaWAM, a geometry-supervised latent world-act...
+Vision-Language-Action (VLA) models excel in robotic manipulation but often lack the explicit 3D physical foresight required for complex interactions. While integrating world models enables the anticipation of future states, unconditionally forecasting the entire global scene inherently dilutes a model's representational capacity, yielding imprecise spatial priors. In reality, physical interactions are strictly skill-dependent: the spatial geometric focus required to pick up an object differs drastically from the planar dynamics needed to push it. To address this, we propose Anticipating Physi...
 
 </details>
 
@@ -1785,11 +1995,11 @@ Latent world models have manifested great potential in enhancing policies' perfo
 <summary>Share</summary>
 
 ```
-DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation
+Anticipating Physical Consequences: Skill-Conditioned World Tokens for Robotic Manipulation
 
-Latent world models have manifested great potential in enhancing policies' performance on various kinds of gripper-based manipulation tasks with world dynamic priors gained through pretraining over colossal egocentric...
+Vision-Language-Action (VLA) models excel in robotic manipulation but often lack the explicit 3D physical foresight required for complex interactions.
 
-arXiv: https://arxiv.org/abs/2612.00916
+arXiv: https://arxiv.org/abs/2612.01845
 
 #worldmodels #robotics
 ```
@@ -1798,20 +2008,20 @@ arXiv: https://arxiv.org/abs/2612.00916
 
 ---
 
-### [Beyond Single Goal Images: Learning Goal Metrics for LeWorldModel Planning](https://arxiv.org/abs/2612.01869)
+### [ShiftWM-Bench: Planning with Frozen Latent World Models under Hidden Within-Episode Dynamics Shifts](https://arxiv.org/abs/2612.01237)
 
-**Authors:** Marc Höftmann, Jan Robine, Stefan Harmeling
+**Authors:** Xu-Jing Ye, Yuan-Gen Wang
 
-**Published:** 2026-12-01 | **Categories:** cs.AI, cs.RO | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-01 | **Categories:** cs.RO, cs.CV | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "world model" in abstract; robotics / embodied focus; posted in last 2 days
+**Why surfaced:** "world model" in title; robotics / embodied focus
 
-**Links:** [arXiv](https://arxiv.org/abs/2612.01869) | [PDF](https://arxiv.org/pdf/2612.01869)
+**Links:** [arXiv](https://arxiv.org/abs/2612.01237) | [PDF](https://arxiv.org/pdf/2612.01237)
 
 <details>
 <summary>Abstract</summary>
 
-A single goal image shows both task-relevant information and incidental visual details, although many visually different outcomes may solve the same task. We extend LeWorldModel (LeWM) to plan toward sets of successful outcomes by separating predictive representations from goal-specific cost evaluation. We freeze the encoder and action-conditioned latent dynamics and learn a goal projector, used as either a linear map or a nonlinear network. The distance between a projected latent vector and the mean of projected goal examples defines the planning cost. Training combines compactness of success...
+Pretrained latent world models are typically evaluated under fixed within-episode dynamics, although changes during execution can invalidate the action-outcome relationships used for planning. We introduce ShiftWM-Bench, a benchmark of four task-specific, state-triggered dynamics changes in manipulation and navigation, with event timing and response parameters hidden from the planner. We study a planning stack with two complementary components and no test-time parameter updates. Proposal Shift combines latent retrieval, cross-entropy method (CEM) initialization, and reliability-weighted action...
 
 </details>
 
@@ -1819,11 +2029,11 @@ A single goal image shows both task-relevant information and incidental visual d
 <summary>Share</summary>
 
 ```
-Beyond Single Goal Images: Learning Goal Metrics for LeWorldModel Planning
+ShiftWM-Bench: Planning with Frozen Latent World Models under Hidden Within-Episode Dynamics Shifts
 
-A single goal image shows both task-relevant information and incidental visual details, although many visually different outcomes may solve the same task.
+Pretrained latent world models are typically evaluated under fixed within-episode dynamics, although changes during execution can invalidate the action-outcome relationships used for planning.
 
-arXiv: https://arxiv.org/abs/2612.01869
+arXiv: https://arxiv.org/abs/2612.01237
 
 #worldmodels #robotics
 ```
@@ -1832,20 +2042,20 @@ arXiv: https://arxiv.org/abs/2612.01869
 
 ---
 
-### [AeroOcc: Geometry-Aware 4D Occupancy Generation for Aerial World Modeling](https://arxiv.org/abs/2612.01672)
+### [MetaBioFab: towards a world model for self-building and self-planning biofoundries](https://arxiv.org/abs/2612.01229)
 
-**Authors:** Jianqiang Xiao, Zhengyang Han, Xiang Deng, Zhekai Zhang, Changfeng Sun et al. (6 authors)
+**Authors:** Yuan Gao, Tong Si
 
-**Published:** 2026-12-01 | **Categories:** cs.CV, cs.AI, cs.RO | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-01 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "world model" in abstract; robotics / embodied focus; posted in last 2 days
+**Why surfaced:** "world model" in title; robotics / embodied focus
 
-**Links:** [arXiv](https://arxiv.org/abs/2612.01672) | [PDF](https://arxiv.org/pdf/2612.01672)
+**Links:** [arXiv](https://arxiv.org/abs/2612.01229) | [PDF](https://arxiv.org/pdf/2612.01229)
 
 <details>
 <summary>Abstract</summary>
 
-Three-dimensional semantic occupancy provides a structured representation of scene geometry, free space, and unobserved regions, offering a promising foundation for unmanned aerial vehicle (UAV) motion planning. However, onboard sensors provide only partial observations, motivating generative models that learn the spatiotemporal distribution of aerial occupancy as a foundation for future predictive world models. Existing 4D occupancy generation methods target autonomous driving, whose planar motion and constrained viewpoints differ from aerial environments. To address this gap, we introduce Ae...
+Autonomous science calls for AI that can help design the laboratories in which it experiments. Building biofoundries and translating scientific goals into executable workflows draw on scarce expertise spanning biology, automation and systems integration. A laboratory world model could help AI reason from scientific goals to the capabilities a facility would need (self-building), and from a proposed configuration to executable experimental plans (self-planning). We developed MetaBioFab as a step toward this vision. It uses a shared executable model to generate and rehearse experimental plans an...
 
 </details>
 
@@ -1853,11 +2063,11 @@ Three-dimensional semantic occupancy provides a structured representation of sce
 <summary>Share</summary>
 
 ```
-AeroOcc: Geometry-Aware 4D Occupancy Generation for Aerial World Modeling
+MetaBioFab: towards a world model for self-building and self-planning biofoundries
 
-Three-dimensional semantic occupancy provides a structured representation of scene geometry, free space, and unobserved regions, offering a promising foundation for unmanned aerial vehicle (UAV) motion planning.
+Autonomous science calls for AI that can help design the laboratories in which it experiments.
 
-arXiv: https://arxiv.org/abs/2612.01672
+arXiv: https://arxiv.org/abs/2612.01229
 
 #worldmodels #robotics
 ```
@@ -1866,20 +2076,20 @@ arXiv: https://arxiv.org/abs/2612.01672
 
 ---
 
-### [Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents](https://arxiv.org/abs/2612.00978)
+### [Same Goal, Wrong Plan-Goal-Image Attacks on World-Model Planning](https://arxiv.org/abs/2612.00695)
 
-**Authors:** Shan You, Fei Wang, Wenhao Li, Ruixuan Zhang, Feng Lv et al. (26 authors)
+**Authors:** Hyungmin Kim, Jinhyeok Jang, Min-Gyu Kim
 
-**Published:** 2026-12-01 | **Categories:** cs.AI, cs.RO | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-01 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "world model" in abstract; robotics / embodied focus; posted in last 2 days
+**Why surfaced:** "world model" in title; robotics / embodied focus
 
-**Links:** [arXiv](https://arxiv.org/abs/2612.00978) | [PDF](https://arxiv.org/pdf/2612.00978)
+**Links:** [arXiv](https://arxiv.org/abs/2612.00695) | [PDF](https://arxiv.org/pdf/2612.00695)
 
 <details>
 <summary>Abstract</summary>
 
-General-purpose agents excel at reasoning, planning, and tool use, yet reliable physical task completion remains challenging. World-action models (WAMs) can bridge this gap, but physical capability alone does not make them reliably accessible to an agent. We identify steerability as a core WAM requirement in agentic systems: correctly executing the current instruction across temporal granularities and under instruction updates. Pretraining steerable WAMs at scale faces two challenges: episode-level supervision rarely covers multi-granularity instructions, and missing action labels and embodime...
+Why would a robot reject a plan that would reach its target? A visual world-model planner scores plans by comparing their predicted outcomes with a goal image. A successful plan can lead a failing one by only a small margin. A barely noticeable change to the goal image can reverse that choice, but the final outcome does not reveal the plan left behind. We replay recorded candidates to find which ones reach the target. Using their predictions and replay outcomes, we perturb only the goal used for scoring. With the same plans and predictions, the planner chooses a failure in about two thirds of...
 
 </details>
 
@@ -1887,45 +2097,11 @@ General-purpose agents excel at reasoning, planning, and tool use, yet reliable 
 <summary>Share</summary>
 
 ```
-Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents
+Same Goal, Wrong Plan-Goal-Image Attacks on World-Model Planning
 
-General-purpose agents excel at reasoning, planning, and tool use, yet reliable physical task completion remains challenging.
+Why would a robot reject a plan that would reach its target?
 
-arXiv: https://arxiv.org/abs/2612.00978
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
-### [ReKAP: Residual Koopman Adaptation of Pretrained World Models](https://arxiv.org/abs/2612.00711)
-
-**Authors:** Yinhong Qin, Sriram S. K. S. Narayanan, Umesh Vaidya, Luyang Zhao
-
-**Published:** 2026-12-01 | **Categories:** cs.RO, cs.LG | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "world model" in title; posted in last 2 days
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.00711) | [PDF](https://arxiv.org/pdf/2612.00711)
-
-<details>
-<summary>Abstract</summary>
-
-A pretrained world model can become inaccurate when a robot changes policy, encounters new terrain, or carries an unknown load. Retraining the world model can be costly, raising two research questions: when is lightweight online correction sufficient to adapt a pretrained world model, and when does improved prediction translate into better robot performance? To explore these questions, we introduce a compact error-feedback predictor that is fitted by ridge regression and adapted using recursive least squares, with corrected states fed back into the model's recurrent history. Our experiments fi...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-ReKAP: Residual Koopman Adaptation of Pretrained World Models
-
-A pretrained world model can become inaccurate when a robot changes policy, encounters new terrain, or carries an unknown load.
-
-arXiv: https://arxiv.org/abs/2612.00711
+arXiv: https://arxiv.org/abs/2612.00695
 
 #worldmodels #robotics
 ```
@@ -2240,41 +2416,6 @@ arXiv: https://arxiv.org/abs/2611.38268
 
 ---
 
-### [Apollo World: Building Driveable Worlds at Scale](https://arxiv.org/abs/2611.36445)
-
-**Authors:** Chao Ban, Yangyang Chang, Kai Cheng, Yu Guo, Baicheng Li et al. (30 authors)
-
-**Published:** 2026-11-26 | **Categories:** cs.CV, cs.AI, cs.RO | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "world model" in abstract; project page
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.36445) | [PDF](https://arxiv.org/pdf/2611.36445) | [Project Page](https://apollogo.com/apolloworld)
-
-<details>
-<summary>Abstract</summary>
-
-Autonomous driving requires experience with rare and unfamiliar situations, as well as interactions that change in response to the vehicle's actions. Driving logs provide an essential foundation, but each recording captures only one realization of a scene: one route, one set of conditions, and one sequence of interactions. To model how these interactions unfold under different driving decisions, we introduce Apollo World, an agentic multimodal world model for autonomous driving. Apollo World builds an Agentic World in which traffic participants are modeled as interacting AI-driven agents. Each...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Apollo World: Building Driveable Worlds at Scale
-
-Autonomous driving requires experience with rare and unfamiliar situations, as well as interactions that change in response to the vehicle's actions.
-
-arXiv: https://arxiv.org/abs/2611.36445
-Project page: https://apollogo.com/apolloworld
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
 ### [Competing Event World Models: Autoregressive Generation Under Interventions on When and What to Do](https://arxiv.org/abs/2612.04199)
 
 **Authors:** Yoav Wald, Xiang Gao, Sumit Chopra, Juho Lee, Rajesh Ranganath
@@ -2479,54 +2620,20 @@ arXiv: https://arxiv.org/abs/2612.03100
 
 ---
 
-### [Q-Map Fusion: Recovering Shared World Models from Frozen Value Functions](https://arxiv.org/abs/2612.02901)
+### [What do elite plans tell us? Matched controls for visual world-model planning](https://arxiv.org/abs/2612.00814)
 
-**Authors:** Fangzhou Lin, Shuo Xing, Xin Li, Wenbin He, Zhengzhong Tu et al. (6 authors)
-
-**Published:** 2026-12-01 | **Categories:** cs.AI | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "world model" in title; posted in last 2 days
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.02901) | [PDF](https://arxiv.org/pdf/2612.02901)
-
-<details>
-<summary>Abstract</summary>
-
-Value functions in reinforcement learning are tied to specific rewards and termination rules, yet tasks within the same environment share the underlying transition dynamics. We study how value functions learned separately across tasks can be consolidated after training to support planning for new objectives. Building on Bellman inversion, we treat frozen Q-functions as complementary linear measurements of the unknown transition law and propose Q-Map Fusion to jointly fit a single shared dynamics model. Model recovery relies only on the source Q-functions and known task specifications, requirin...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Q-Map Fusion: Recovering Shared World Models from Frozen Value Functions
-
-Value functions in reinforcement learning are tied to specific rewards and termination rules, yet tasks within the same environment share the underlying transition dynamics.
-
-arXiv: https://arxiv.org/abs/2612.02901
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
-### [ContextWorld: Benchmarking In-Context Dynamics Adaptation in Latent World Models](https://arxiv.org/abs/2612.01530)
-
-**Authors:** Guo An, Yuhao Yan, Zijing Wu, Honghua Dong, Yurong Ling
+**Authors:** Alexandre Cassimiro Andreani
 
 **Published:** 2026-12-01 | **Categories:** cs.LG | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "world model" in title; posted in last 2 days
+**Why surfaced:** "world model" in title; robotics / embodied focus
 
-**Links:** [arXiv](https://arxiv.org/abs/2612.01530) | [PDF](https://arxiv.org/pdf/2612.01530)
+**Links:** [arXiv](https://arxiv.org/abs/2612.00814) | [PDF](https://arxiv.org/pdf/2612.00814)
 
 <details>
 <summary>Abstract</summary>
 
-Latent world models learn environment dynamics to predict future states from visual observations and action sequences. These dynamics are not always fixed, and interaction history can help models adapt their predictions to different conditions. Yet low prediction error does not necessarily indicate that models have learned to adapt from interaction history. We introduce ContextWorld, a benchmark for evaluating in-context dynamics adaptation in action-conditioned latent world models without weight updates. ContextWorld uses paired counterfactual evaluations that vary interaction histories while...
+A visual planner keeps the action sequences with the lowest predicted cost for its next round of search. Does learning to rank plans on opposite sides of that cutoff help an agent reach its goal? In Wall, we tested whether the agent could navigate when a doorway moved (adaptation) and still solve tasks with the doorway in its original position (retention). In a pilot, ranking across the cutoff (frontier ranking) solved eight more adaptation tasks than uniform ranking and one more than multistep regression alone. We then tested 64 new tasks, 32 per layout. Regression solved more adaptation task...
 
 </details>
 
@@ -2534,147 +2641,11 @@ Latent world models learn environment dynamics to predict future states from vis
 <summary>Share</summary>
 
 ```
-ContextWorld: Benchmarking In-Context Dynamics Adaptation in Latent World Models
+What do elite plans tell us? Matched controls for visual world-model planning
 
-Latent world models learn environment dynamics to predict future states from visual observations and action sequences.
+A visual planner keeps the action sequences with the lowest predicted cost for its next round of search.
 
-arXiv: https://arxiv.org/abs/2612.01530
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
-### [Code World Models: Architectures, Capabilities, and Evaluation](https://arxiv.org/abs/2612.01249)
-
-**Authors:** Yuqi Li, Zike Wu, Junming Liu, Huiran Duan, Jizhong Xiao et al. (8 authors)
-
-**Published:** 2026-12-01 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "world model" in title; posted in last 2 days
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.01249) | [PDF](https://arxiv.org/pdf/2612.01249)
-
-<details>
-<summary>Abstract</summary>
-
-Code world models couple executable representations with generative video: programs determine selected world transitions, while learned generators depict their consequences. Their central design choice is which responsibilities to assign to code. This review organizes that choice into six roles: rules and discrete state, physical and kinematic simulation, scene and layout proxies, verification and gating, persistence and memory, and world authoring. We compare how existing systems implement these roles and distinguish them from interface design and operating horizon. Relative to learned-transi...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Code World Models: Architectures, Capabilities, and Evaluation
-
-Code world models couple executable representations with generative video: programs determine selected world transitions, while learned generators depict their consequences.
-
-arXiv: https://arxiv.org/abs/2612.01249
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
-### [FaB-Fly: Foresight and Backtracking for Aerial Vision-and-Language Navigation](https://arxiv.org/abs/2612.01211)
-
-**Authors:** Masanari Oi, Taiki Miyanishi, Nakamasa Inoue, Daisuke Oba, Naoaki Okazaki
-
-**Published:** 2026-12-01 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "world model" in abstract; robotics / embodied focus; posted in last 2 days
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.01211) | [PDF](https://arxiv.org/pdf/2612.01211)
-
-<details>
-<summary>Abstract</summary>
-
-In aerial vision-and-language navigation, an unmanned aerial vehicle (UAV) follows natural-language instructions specifying landmarks and movement relative to them. Recent memory-based hierarchical approaches retrieve candidate landmark locations from memory and use a planner to select successive targets. However, several locations may match the same landmark description, so the planner must assess whether flying to each candidate would satisfy the instruction. If the UAV moves on after arrival without checking whether its flight followed the instruction, an incorrect choice can lead to furthe...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-FaB-Fly: Foresight and Backtracking for Aerial Vision-and-Language Navigation
-
-In aerial vision-and-language navigation, an unmanned aerial vehicle (UAV) follows natural-language instructions specifying landmarks and movement relative to them.
-
-arXiv: https://arxiv.org/abs/2612.01211
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
-### [FastCWM: Streaming Code World Models That Learn from Their Own Renders](https://arxiv.org/abs/2612.01144)
-
-**Authors:** Hao Wu, Fan Zhang, Yuqi Li, Yizhou Zhao, Yingli Tian et al. (9 authors)
-
-**Published:** 2026-12-01 | **Categories:** cs.CV, cs.AI | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "world model" in title; posted in last 2 days
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.01144) | [PDF](https://arxiv.org/pdf/2612.01144)
-
-<details>
-<summary>Abstract</summary>
-
-Code world models combine executable scene programs with video diffusion for physically structured simulation, yet existing pipelines compile full scripts before offline rendering. Consequently, mid-stream user edits take minutes and force full prefix recomputation, while open-loop execution prevents the code policy from learning from rendered frames. We introduce FastCWM, a chunk-synchronized code world model that allows users to steer a simulation in seconds without re-rendering prefix history and learns from its own rendered feedback. At each $17$-frame causal chunk, a code agent emits comp...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-FastCWM: Streaming Code World Models That Learn from Their Own Renders
-
-Code world models combine executable scene programs with video diffusion for physically structured simulation, yet existing pipelines compile full scripts before offline rendering.
-
-arXiv: https://arxiv.org/abs/2612.01144
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
-### [Retail Merchandise Planning using Reinforcement Learning](https://arxiv.org/abs/2612.00913)
-
-**Authors:** Ankur Verma, Namrata Gupta, Siddharth Shahi, Ankit Raj, Vasu Bhanderi et al. (8 authors)
-
-**Published:** 2026-12-01 | **Categories:** cs.LG | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "world model" in abstract; robotics / embodied focus; posted in last 2 days
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.00913) | [PDF](https://arxiv.org/pdf/2612.00913)
-
-<details>
-<summary>Abstract</summary>
-
-Retail planning often treats demand forecasting, inventory, and pricing in silos, even though decisions in one function affect outcomes in the others. We present an integrated planning framework that connects these functions in a single decision system. Each function keeps its own model but exposes a small set of sanctioned, probabilistic actions. Neural network demand models and Operations Research simulations form a probabilistic world model of how planning choices may affect business outcomes. A Reinforcement Learning agent uses this model to evaluate interconnected decisions over time, acc...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Retail Merchandise Planning using Reinforcement Learning
-
-Retail planning often treats demand forecasting, inventory, and pricing in silos, even though decisions in one function affect outcomes in the others.
-
-arXiv: https://arxiv.org/abs/2612.00913
+arXiv: https://arxiv.org/abs/2612.00814
 
 #worldmodels #robotics
 ```
@@ -2924,191 +2895,20 @@ arXiv: https://arxiv.org/abs/2611.36881
 
 ---
 
-### [Planning with Expected Free Energy in Learned World Models](https://arxiv.org/abs/2611.36588)
+### [One Memory, Three Interfaces: Aligned Latent Codes for Shared World Memory and the Capacity-Interference Limit](https://arxiv.org/abs/2612.05638)
 
-**Authors:** Wouter W. L. Nuijten, Bert de Vries
+**Authors:** Haoxuan Jia, Yang Liu, Yingguang Yang, Feiyu Han, Shang Luo et al. (8 authors)
 
-**Published:** 2026-11-26 | **Categories:** cs.AI | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "world model" in title; robotics / embodied focus
-
-**Links:** [arXiv](https://arxiv.org/abs/2611.36588) | [PDF](https://arxiv.org/pdf/2611.36588)
-
-<details>
-<summary>Abstract</summary>
-
-An agent that learns a model of its environment from scratch has to choose which data to collect. When the reward is sparse, the reward is no help with that choice until the agent has found the goal. Active inference adds a reason to explore: the expected free energy (EFE) of a plan combines a preference over observations with the information that the plan is expected to give about the agent's model, in one functional. So far, EFE-based planners have explored only in models whose structure the agent is given, and most active inference agents with learned neural models train policy networks or...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Planning with Expected Free Energy in Learned World Models
-
-An agent that learns a model of its environment from scratch has to choose which data to collect.
-
-arXiv: https://arxiv.org/abs/2611.36588
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
-### [ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent](https://arxiv.org/abs/2611.36517)
-
-**Authors:** Jiahao Lu, Shicheng Fang, Jiajun Chen, Chuanyuan Tan, Chunbiao Feng et al. (9 authors)
-
-**Published:** 2026-11-26 (updated 2026-11-30) | **Categories:** cs.AI, cs.CL | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "world model" in abstract; robotics / embodied focus
-
-**Links:** [arXiv](https://arxiv.org/abs/2611.36517) | [PDF](https://arxiv.org/pdf/2611.36517)
-
-<details>
-<summary>Abstract</summary>
-
-Frontier AAA games provide a challenging testbed for artificial general intelligence (AGI), requiring agents to master diverse skills, interact with dynamic environments in real time, and pursue complex objectives over extended temporal horizons. While recent game agents have demonstrated promising capabilities in small-scale games and isolated segments of AAA titles, sustained gameplay remains challenging due to highly state-dependent action semantics and the tension between real-time responsiveness and long-horizon reasoning. To address these challenges, we introduce ZETA (Zeroth Embodied Ta...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-ZETA: Towards Real-time AGI in the Frontier AAA Game with Zeroth Embodied Task Agent
-
-Frontier AAA games provide a challenging testbed for artificial general intelligence (AGI), requiring agents to master diverse skills, interact with dynamic environments in real time, and pursue complex objectives ove...
-
-arXiv: https://arxiv.org/abs/2611.36517
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
-### [Fewer Steps, Better Plans: Sampling Variance in Flow-Matching Navigation World Models](https://arxiv.org/abs/2611.36153)
-
-**Authors:** Po-Heng Chen, Maks Ovsjanikov, Leonidas Guibas, Chi-Que Pan, Ming-Hsuan Yang
-
-**Published:** 2026-11-26 | **Categories:** cs.AI | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "world model" in title; robotics / embodied focus
-
-**Links:** [arXiv](https://arxiv.org/abs/2611.36153) | [PDF](https://arxiv.org/pdf/2611.36153)
-
-<details>
-<summary>Abstract</summary>
-
-Navigation world models use one backbone and one dense multi-step sampler both to generate future frames and to rank candidate plans. We ask whether planning needs the capacity and integration accuracy that generation does. To answer this within one training run, we train MatNWM, whose feed-forward layers nest four granularities, alongside an identically trained monolithic baseline. Using MatNWM as a controlled probe, we find that the two tasks have asymmetric demands. Visual realism requires full granularity and many neural function evaluations (NFEs). In contrast, planning ranks candidates b...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Fewer Steps, Better Plans: Sampling Variance in Flow-Matching Navigation World Models
-
-Navigation world models use one backbone and one dense multi-step sampler both to generate future frames and to rank candidate plans.
-
-arXiv: https://arxiv.org/abs/2611.36153
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
-### [From Watching to Playing: Auto-Playing Video Games with a Self-Constructed Code World Model](https://arxiv.org/abs/2611.35702)
-
-**Authors:** Yao Tong, Jiaxin Qi, Yan Cui, Yuhua Zheng, Jianqiang Huang
-
-**Published:** 2026-11-26 | **Categories:** cs.AI | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "world model" in title; robotics / embodied focus
-
-**Links:** [arXiv](https://arxiv.org/abs/2611.35702) | [PDF](https://arxiv.org/pdf/2611.35702)
-
-<details>
-<summary>Abstract</summary>
-
-Vision-language model (VLM) agents can play video games by selecting actions from successive screenshots, but calling a VLM at each decision step incurs prohibitive time and token costs. Compiling a VLM's game knowledge into reusable code would amortize these costs, yet raw visual gameplay entangles autonomous physics with player actions, obscuring the transition dynamics a compiled model needs. To address both challenges, we present PlaySmith, an agent harness that constructs three modules from visual gameplay. First, a visual Observer detects game objects and tracks them across frames with p...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-From Watching to Playing: Auto-Playing Video Games with a Self-Constructed Code World Model
-
-Vision-language model (VLM) agents can play video games by selecting actions from successive screenshots, but calling a VLM at each decision step incurs prohibitive time and token costs.
-
-arXiv: https://arxiv.org/abs/2611.35702
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
-### [VideoCoS: When Do Executable World States Help Video Reasoning and Generation?](https://arxiv.org/abs/2611.35375)
-
-**Authors:** Shoubin Yu, Daeun Lee, Zun Wang, Han Lin, Yue Zhang et al. (6 authors)
-
-**Published:** 2026-11-26 | **Categories:** cs.CV, cs.AI | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "world model" in abstract; project page
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.35375) | [PDF](https://arxiv.org/pdf/2611.35375) | [Project Page](https://videocos.github.io/)
-
-<details>
-<summary>Abstract</summary>
-
-Video reasoning and generation often depend on the underlying world state, e.g., scene entities, their spatial layouts, and object and camera motion. We investigate whether and when representing this state as an executable program improves video reasoning, generation, and embodied planning. We introduce a unified read-write formulation that casts reasoning as state queries and generation as state edits, alongside Video Reasoning and Generation via Code States (VideoCoS), a decoupled agentic framework operating via Blender code. A perception-grounded codification agent first reconstructs a reus...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-VideoCoS: When Do Executable World States Help Video Reasoning and Generation?
-
-Video reasoning and generation often depend on the underlying world state, e.g., scene entities, their spatial layouts, and object and camera motion.
-
-arXiv: https://arxiv.org/abs/2611.35375
-Project page: https://videocos.github.io/
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
-### [UnloadBench: A Closed-Loop, Ground-Truth-Free Benchmark for Robotic Truck Unloading and Depalletizing](https://arxiv.org/abs/2612.02100)
-
-**Authors:** Haohua Que, Yishan Wang, Haojia Gao, Mingkai Liu, Qian Zhang et al. (10 authors)
-
-**Published:** 2026-12-01 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-03 | **Categories:** cs.CV, cs.LG, cs.RO | **Relevance:** ★★☆☆☆
 
 **Why surfaced:** "world model" in abstract; posted in last 2 days
 
-**Links:** [arXiv](https://arxiv.org/abs/2612.02100) | [PDF](https://arxiv.org/pdf/2612.02100)
+**Links:** [arXiv](https://arxiv.org/abs/2612.05638) | [PDF](https://arxiv.org/pdf/2612.05638)
 
 <details>
 <summary>Abstract</summary>
 
-Robotic truck unloading and depalletizing lack a common benchmark: perception is scored on photo datasets, and manufacturers report pick rates on private sites. We introduce UnloadBench, to our knowledge the first benchmark in which complete systems for these tasks, from perception to motion, unload mixed loads in closed loop. A system drives a replaceable robot through frozen physics scenes using sensor streams, proprioception and the shipment manifest, without ground truth. Only simulator-verified outcomes enter the score. A benchmark-side ledger counts delivered, disturbed and damaged items...
+World models now keep persistent, geometry-consistent latent memory, but each consumer rebuilds its own copy: a latent cache for video generation, a rendered snapshot for language queries, a token bank for action policies. The same opened drawer is stored three times, and the copies can disagree. Recent "unified" models share a backbone, attention or an action vocabulary, not the memory itself. We propose BindGram, an alignment representation that makes one latent memory readable and writable by a generative, a language-query and an action interface while every backbone stays frozen. The test...
 
 </details>
 
@@ -3116,11 +2916,217 @@ Robotic truck unloading and depalletizing lack a common benchmark: perception is
 <summary>Share</summary>
 
 ```
-UnloadBench: A Closed-Loop, Ground-Truth-Free Benchmark for Robotic Truck Unloading and Depalletizing
+One Memory, Three Interfaces: Aligned Latent Codes for Shared World Memory and the Capacity-Interference Limit
 
-Robotic truck unloading and depalletizing lack a common benchmark: perception is scored on photo datasets, and manufacturers report pick rates on private sites.
+World models now keep persistent, geometry-consistent latent memory, but each consumer rebuilds its own copy: a latent cache for video generation, a rendered snapshot for language queries, a token bank for action poli...
 
-arXiv: https://arxiv.org/abs/2612.02100
+arXiv: https://arxiv.org/abs/2612.05638
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching](https://arxiv.org/abs/2612.05187)
+
+**Authors:** Jianxun Cui, Ping Wu, Tianhao Yang, Xiaoji Zhou, Shen Zhang et al. (6 authors)
+
+**Published:** 2026-12-03 | **Categories:** cs.LG, cs.CV, cs.RO | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in abstract; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.05187) | [PDF](https://arxiv.org/pdf/2612.05187)
+
+<details>
+<summary>Abstract</summary>
+
+World-Action Models (WAMs) unify predictive world modeling with closed-loop policy generation for autonomous driving, yet prevailing pixel-level and unconstrained latent reconstruction objectives suffer from a severe objective mismatch in complex urban scenes. We propose MinSu-WAM, a decoder-free Minimal Sufficient World-Action Model replacing generative observation reconstruction with Action-Sensitive Bisimulation Metric (ASBM) contraction, deterministic information bottleneck regularization, decoupled residual rectified-flow latent dynamics, and zero-initialized residual world guidance. Mode...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching
+
+World-Action Models (WAMs) unify predictive world modeling with closed-loop policy generation for autonomous driving, yet prevailing pixel-level and unconstrained latent reconstruction objectives suffer from a severe...
+
+arXiv: https://arxiv.org/abs/2612.05187
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation](https://arxiv.org/abs/2612.00916)
+
+**Authors:** Yuheng Zhao, Jianshu Hu, Zhiyuan Guan, Shujia Li, Yutong Ban
+
+**Published:** 2026-12-01 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in abstract; robotics / embodied focus
+
+**Also relevant to:** Egocentric Data
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.00916) | [PDF](https://arxiv.org/pdf/2612.00916)
+
+<details>
+<summary>Abstract</summary>
+
+Latent world models have manifested great potential in enhancing policies' performance on various kinds of gripper-based manipulation tasks with world dynamic priors gained through pretraining over colossal egocentric data, but extending their success to dexterous manipulation tasks remains challenging because the coarse-grained nature of latent feature representations makes it difficult to fully model the fine details of interactions between dexterous hands and objects. To better incorporate object-awareness into action generation, we introduce DexLaWAM, a geometry-supervised latent world-act...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+DexLaWAM: Geometry-Grounded Latent World Action Model for Dexterous Manipulation
+
+Latent world models have manifested great potential in enhancing policies' performance on various kinds of gripper-based manipulation tasks with world dynamic priors gained through pretraining over colossal egocentric...
+
+arXiv: https://arxiv.org/abs/2612.00916
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [Beyond Single Goal Images: Learning Goal Metrics for LeWorldModel Planning](https://arxiv.org/abs/2612.01869)
+
+**Authors:** Marc Höftmann, Jan Robine, Stefan Harmeling
+
+**Published:** 2026-12-01 | **Categories:** cs.AI, cs.RO | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in abstract; robotics / embodied focus
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.01869) | [PDF](https://arxiv.org/pdf/2612.01869)
+
+<details>
+<summary>Abstract</summary>
+
+A single goal image shows both task-relevant information and incidental visual details, although many visually different outcomes may solve the same task. We extend LeWorldModel (LeWM) to plan toward sets of successful outcomes by separating predictive representations from goal-specific cost evaluation. We freeze the encoder and action-conditioned latent dynamics and learn a goal projector, used as either a linear map or a nonlinear network. The distance between a projected latent vector and the mean of projected goal examples defines the planning cost. Training combines compactness of success...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Beyond Single Goal Images: Learning Goal Metrics for LeWorldModel Planning
+
+A single goal image shows both task-relevant information and incidental visual details, although many visually different outcomes may solve the same task.
+
+arXiv: https://arxiv.org/abs/2612.01869
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [AeroOcc: Geometry-Aware 4D Occupancy Generation for Aerial World Modeling](https://arxiv.org/abs/2612.01672)
+
+**Authors:** Jianqiang Xiao, Zhengyang Han, Xiang Deng, Zhekai Zhang, Changfeng Sun et al. (6 authors)
+
+**Published:** 2026-12-01 | **Categories:** cs.CV, cs.AI, cs.RO | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in abstract; robotics / embodied focus
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.01672) | [PDF](https://arxiv.org/pdf/2612.01672)
+
+<details>
+<summary>Abstract</summary>
+
+Three-dimensional semantic occupancy provides a structured representation of scene geometry, free space, and unobserved regions, offering a promising foundation for unmanned aerial vehicle (UAV) motion planning. However, onboard sensors provide only partial observations, motivating generative models that learn the spatiotemporal distribution of aerial occupancy as a foundation for future predictive world models. Existing 4D occupancy generation methods target autonomous driving, whose planar motion and constrained viewpoints differ from aerial environments. To address this gap, we introduce Ae...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+AeroOcc: Geometry-Aware 4D Occupancy Generation for Aerial World Modeling
+
+Three-dimensional semantic occupancy provides a structured representation of scene geometry, free space, and unobserved regions, offering a promising foundation for unmanned aerial vehicle (UAV) motion planning.
+
+arXiv: https://arxiv.org/abs/2612.01672
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents](https://arxiv.org/abs/2612.00978)
+
+**Authors:** Shan You, Fei Wang, Wenhao Li, Ruixuan Zhang, Feng Lv et al. (26 authors)
+
+**Published:** 2026-12-01 | **Categories:** cs.AI, cs.RO | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in abstract; robotics / embodied focus
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.00978) | [PDF](https://arxiv.org/pdf/2612.00978)
+
+<details>
+<summary>Abstract</summary>
+
+General-purpose agents excel at reasoning, planning, and tool use, yet reliable physical task completion remains challenging. World-action models (WAMs) can bridge this gap, but physical capability alone does not make them reliably accessible to an agent. We identify steerability as a core WAM requirement in agentic systems: correctly executing the current instruction across temporal granularities and under instruction updates. Pretraining steerable WAMs at scale faces two challenges: episode-level supervision rarely covers multi-granularity instructions, and missing action labels and embodime...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Kairos3.2: Steerability-Centric Scaling of World-Action Pretraining for Reliable Embodied Agents
+
+General-purpose agents excel at reasoning, planning, and tool use, yet reliable physical task completion remains challenging.
+
+arXiv: https://arxiv.org/abs/2612.00978
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [ReKAP: Residual Koopman Adaptation of Pretrained World Models](https://arxiv.org/abs/2612.00711)
+
+**Authors:** Yinhong Qin, Sriram S. K. S. Narayanan, Umesh Vaidya, Luyang Zhao
+
+**Published:** 2026-12-01 | **Categories:** cs.RO, cs.LG | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in title
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.00711) | [PDF](https://arxiv.org/pdf/2612.00711)
+
+<details>
+<summary>Abstract</summary>
+
+A pretrained world model can become inaccurate when a robot changes policy, encounters new terrain, or carries an unknown load. Retraining the world model can be costly, raising two research questions: when is lightweight online correction sufficient to adapt a pretrained world model, and when does improved prediction translate into better robot performance? To explore these questions, we introduce a compact error-feedback predictor that is fitted by ridge regression and adapted using recursive least squares, with corrected states fed back into the model's recurrent history. Our experiments fi...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+ReKAP: Residual Koopman Adaptation of Pretrained World Models
+
+A pretrained world model can become inaccurate when a robot changes policy, encounters new terrain, or carries an unknown load.
+
+arXiv: https://arxiv.org/abs/2612.00711
 
 #worldmodels #robotics
 ```
@@ -3503,6 +3509,210 @@ arXiv: https://arxiv.org/abs/2612.04116
 
 ---
 
+### [Q-Map Fusion: Recovering Shared World Models from Frozen Value Functions](https://arxiv.org/abs/2612.02901)
+
+**Authors:** Fangzhou Lin, Shuo Xing, Xin Li, Wenbin He, Zhengzhong Tu et al. (6 authors)
+
+**Published:** 2026-12-01 | **Categories:** cs.AI | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in title
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.02901) | [PDF](https://arxiv.org/pdf/2612.02901)
+
+<details>
+<summary>Abstract</summary>
+
+Value functions in reinforcement learning are tied to specific rewards and termination rules, yet tasks within the same environment share the underlying transition dynamics. We study how value functions learned separately across tasks can be consolidated after training to support planning for new objectives. Building on Bellman inversion, we treat frozen Q-functions as complementary linear measurements of the unknown transition law and propose Q-Map Fusion to jointly fit a single shared dynamics model. Model recovery relies only on the source Q-functions and known task specifications, requirin...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Q-Map Fusion: Recovering Shared World Models from Frozen Value Functions
+
+Value functions in reinforcement learning are tied to specific rewards and termination rules, yet tasks within the same environment share the underlying transition dynamics.
+
+arXiv: https://arxiv.org/abs/2612.02901
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [ContextWorld: Benchmarking In-Context Dynamics Adaptation in Latent World Models](https://arxiv.org/abs/2612.01530)
+
+**Authors:** Guo An, Yuhao Yan, Zijing Wu, Honghua Dong, Yurong Ling
+
+**Published:** 2026-12-01 | **Categories:** cs.LG | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in title
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.01530) | [PDF](https://arxiv.org/pdf/2612.01530)
+
+<details>
+<summary>Abstract</summary>
+
+Latent world models learn environment dynamics to predict future states from visual observations and action sequences. These dynamics are not always fixed, and interaction history can help models adapt their predictions to different conditions. Yet low prediction error does not necessarily indicate that models have learned to adapt from interaction history. We introduce ContextWorld, a benchmark for evaluating in-context dynamics adaptation in action-conditioned latent world models without weight updates. ContextWorld uses paired counterfactual evaluations that vary interaction histories while...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+ContextWorld: Benchmarking In-Context Dynamics Adaptation in Latent World Models
+
+Latent world models learn environment dynamics to predict future states from visual observations and action sequences.
+
+arXiv: https://arxiv.org/abs/2612.01530
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [Code World Models: Architectures, Capabilities, and Evaluation](https://arxiv.org/abs/2612.01249)
+
+**Authors:** Yuqi Li, Zike Wu, Junming Liu, Huiran Duan, Jizhong Xiao et al. (8 authors)
+
+**Published:** 2026-12-01 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in title
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.01249) | [PDF](https://arxiv.org/pdf/2612.01249)
+
+<details>
+<summary>Abstract</summary>
+
+Code world models couple executable representations with generative video: programs determine selected world transitions, while learned generators depict their consequences. Their central design choice is which responsibilities to assign to code. This review organizes that choice into six roles: rules and discrete state, physical and kinematic simulation, scene and layout proxies, verification and gating, persistence and memory, and world authoring. We compare how existing systems implement these roles and distinguish them from interface design and operating horizon. Relative to learned-transi...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Code World Models: Architectures, Capabilities, and Evaluation
+
+Code world models couple executable representations with generative video: programs determine selected world transitions, while learned generators depict their consequences.
+
+arXiv: https://arxiv.org/abs/2612.01249
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [FaB-Fly: Foresight and Backtracking for Aerial Vision-and-Language Navigation](https://arxiv.org/abs/2612.01211)
+
+**Authors:** Masanari Oi, Taiki Miyanishi, Nakamasa Inoue, Daisuke Oba, Naoaki Okazaki
+
+**Published:** 2026-12-01 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in abstract; robotics / embodied focus
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.01211) | [PDF](https://arxiv.org/pdf/2612.01211)
+
+<details>
+<summary>Abstract</summary>
+
+In aerial vision-and-language navigation, an unmanned aerial vehicle (UAV) follows natural-language instructions specifying landmarks and movement relative to them. Recent memory-based hierarchical approaches retrieve candidate landmark locations from memory and use a planner to select successive targets. However, several locations may match the same landmark description, so the planner must assess whether flying to each candidate would satisfy the instruction. If the UAV moves on after arrival without checking whether its flight followed the instruction, an incorrect choice can lead to furthe...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+FaB-Fly: Foresight and Backtracking for Aerial Vision-and-Language Navigation
+
+In aerial vision-and-language navigation, an unmanned aerial vehicle (UAV) follows natural-language instructions specifying landmarks and movement relative to them.
+
+arXiv: https://arxiv.org/abs/2612.01211
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [FastCWM: Streaming Code World Models That Learn from Their Own Renders](https://arxiv.org/abs/2612.01144)
+
+**Authors:** Hao Wu, Fan Zhang, Yuqi Li, Yizhou Zhao, Yingli Tian et al. (9 authors)
+
+**Published:** 2026-12-01 | **Categories:** cs.CV, cs.AI | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in title
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.01144) | [PDF](https://arxiv.org/pdf/2612.01144)
+
+<details>
+<summary>Abstract</summary>
+
+Code world models combine executable scene programs with video diffusion for physically structured simulation, yet existing pipelines compile full scripts before offline rendering. Consequently, mid-stream user edits take minutes and force full prefix recomputation, while open-loop execution prevents the code policy from learning from rendered frames. We introduce FastCWM, a chunk-synchronized code world model that allows users to steer a simulation in seconds without re-rendering prefix history and learns from its own rendered feedback. At each $17$-frame causal chunk, a code agent emits comp...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+FastCWM: Streaming Code World Models That Learn from Their Own Renders
+
+Code world models combine executable scene programs with video diffusion for physically structured simulation, yet existing pipelines compile full scripts before offline rendering.
+
+arXiv: https://arxiv.org/abs/2612.01144
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [Retail Merchandise Planning using Reinforcement Learning](https://arxiv.org/abs/2612.00913)
+
+**Authors:** Ankur Verma, Namrata Gupta, Siddharth Shahi, Ankit Raj, Vasu Bhanderi et al. (8 authors)
+
+**Published:** 2026-12-01 | **Categories:** cs.LG | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in abstract; robotics / embodied focus
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.00913) | [PDF](https://arxiv.org/pdf/2612.00913)
+
+<details>
+<summary>Abstract</summary>
+
+Retail planning often treats demand forecasting, inventory, and pricing in silos, even though decisions in one function affect outcomes in the others. We present an integrated planning framework that connects these functions in a single decision system. Each function keeps its own model but exposes a small set of sanctioned, probabilistic actions. Neural network demand models and Operations Research simulations form a probabilistic world model of how planning choices may affect business outcomes. A Reinforcement Learning agent uses this model to evaluate interconnected decisions over time, acc...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Retail Merchandise Planning using Reinforcement Learning
+
+Retail planning often treats demand forecasting, inventory, and pricing in silos, even though decisions in one function affect outcomes in the others.
+
+arXiv: https://arxiv.org/abs/2612.00913
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
 ### [Linearize the World: A Linear-Quadratic Control Framework for World Models](https://arxiv.org/abs/2612.00552)
 
 **Authors:** Ziheng Cheng, Xin Guo, Fanghan Liu, Qinxin Yan
@@ -3877,20 +4087,20 @@ arXiv: https://arxiv.org/abs/2611.36982
 
 ---
 
-### [LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction](https://arxiv.org/abs/2611.36088)
+### [UnloadBench: A Closed-Loop, Ground-Truth-Free Benchmark for Robotic Truck Unloading and Depalletizing](https://arxiv.org/abs/2612.02100)
 
-**Authors:** Jiaming Wang, Yufei Chen, Jiangtao Wu, Zhiqi Bai, Ziming Pan et al. (14 authors)
+**Authors:** Haohua Que, Yishan Wang, Haojia Gao, Mingkai Liu, Qian Zhang et al. (10 authors)
 
-**Published:** 2026-11-26 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-01 | **Categories:** cs.RO | **Relevance:** ★☆☆☆☆
 
-**Why surfaced:** "world model" in abstract; 2 distinct keyword hits
+**Why surfaced:** "world model" in abstract
 
-**Links:** [arXiv](https://arxiv.org/abs/2611.36088) | [PDF](https://arxiv.org/pdf/2611.36088)
+**Links:** [arXiv](https://arxiv.org/abs/2612.02100) | [PDF](https://arxiv.org/pdf/2612.02100)
 
 <details>
 <summary>Abstract</summary>
 
-Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use. We introduce LongWM-Bench, a benchmark of 300 tasks with target rollout durations of 60-180 seconds. Two task suites evaluate sustained control and revisit memory through combined inputs, repeated changes in control, and six families of trajectories with delayed and repeated revisits. We combine automatic visual and motion measurements with checklists tailored to each scene to assess visual quality, temporal consistency, revisit retention, physical a...
+Robotic truck unloading and depalletizing lack a common benchmark: perception is scored on photo datasets, and manufacturers report pick rates on private sites. We introduce UnloadBench, to our knowledge the first benchmark in which complete systems for these tasks, from perception to motion, unload mixed loads in closed loop. A system drives a replaceable robot through frozen physics scenes using sensor streams, proprioception and the shipment manifest, without ground truth. Only simulator-verified outcomes enter the score. A benchmark-side ledger counts delivered, disturbed and damaged items...
 
 </details>
 
@@ -3898,11 +4108,11 @@ Short-term visual quality and action following offer limited evidence of whether
 <summary>Share</summary>
 
 ```
-LongWM-Bench: Benchmarking Persistent and Navigable Worlds over Long-Horizon Interaction
+UnloadBench: A Closed-Loop, Ground-Truth-Free Benchmark for Robotic Truck Unloading and Depalletizing
 
-Short-term visual quality and action following offer limited evidence of whether an interactive world model remains reliable during extended use.
+Robotic truck unloading and depalletizing lack a common benchmark: perception is scored on photo datasets, and manufacturers report pick rates on private sites.
 
-arXiv: https://arxiv.org/abs/2611.36088
+arXiv: https://arxiv.org/abs/2612.02100
 
 #worldmodels #robotics
 ```
@@ -4107,74 +4317,6 @@ Predicting Sight and Sound for Audio-Visual Perception, World Modeling and Intui
 Sight and sound provide complementary supervision on a shared time axis.
 
 arXiv: https://arxiv.org/abs/2611.37579
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
-### [POINT: Robust Humanoid Tennis on Real-World Courts with Single-View Perception](https://arxiv.org/abs/2611.36413)
-
-**Authors:** Yiming Ren, Yichuan Yu, Aoru Xue, Yujing Sun, Zhenxuan Wu et al. (10 authors)
-
-**Published:** 2026-11-26 | **Categories:** cs.RO, cs.CV | **Relevance:** ★☆☆☆☆
-
-**Why surfaced:** "world model" in abstract
-
-**Links:** [arXiv](https://arxiv.org/abs/2611.36413) | [PDF](https://arxiv.org/pdf/2611.36413)
-
-<details>
-<summary>Abstract</summary>
-
-Humanoid tennis requires accurate 3D perception and coordinated whole-body control, yet existing systems rely heavily on motion-capture infrastructure, limiting their deployment on ordinary courts. We present POINT, a unified perception-to-action framework that enables reactive humanoid tennis using a single external LiDAR and onboard proprioception. To recover continuous 3D world states from sparse, asynchronous observations, POINT combines multimodal humanoid localization with physics-guided ball tracking, integrating proprioceptive motion, contact constraints, and bounce-aware trajectory re...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-POINT: Robust Humanoid Tennis on Real-World Courts with Single-View Perception
-
-Humanoid tennis requires accurate 3D perception and coordinated whole-body control, yet existing systems rely heavily on motion-capture infrastructure, limiting their deployment on ordinary courts.
-
-arXiv: https://arxiv.org/abs/2611.36413
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
-### [SeGo-WAM: Does Action Need Appearance? Semantics and Geometry Suffice](https://arxiv.org/abs/2611.35609)
-
-**Authors:** Yu Liu, Jialiang Zhang, Haitao Lin, Ziyi Cai, Yanqi Bao et al. (10 authors)
-
-**Published:** 2026-11-26 | **Categories:** cs.CV, cs.RO | **Relevance:** ★☆☆☆☆
-
-**Why surfaced:** "world model" in abstract
-
-**Links:** [arXiv](https://arxiv.org/abs/2611.35609) | [PDF](https://arxiv.org/pdf/2611.35609)
-
-<details>
-<summary>Abstract</summary>
-
-World action models (WAMs) typically condition actions on appearance-dominated RGB features, conflating what the action reads with what the world model predicts. We ask whether action needs appearance. Inspired by the what and where pathways of primate vision, we hypothesize that action requires only current and predicted semantics and geometry, with appearance serving as a learning signal. We present SeGo-WAM, which represents appearance, semantics and geometry as RGB, DINOv3 and metric-depth latents in a shared video diffusion transformer with a dense, modality-routed mixture of experts. A v...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-SeGo-WAM: Does Action Need Appearance? Semantics and Geometry Suffice
-
-World action models (WAMs) typically condition actions on appearance-dominated RGB features, conflating what the action reads with what the world model predicts.
-
-arXiv: https://arxiv.org/abs/2611.35609
 
 #worldmodels #robotics
 ```

@@ -16192,5 +16192,441 @@
     "topics": [
       "egocentric_data"
     ]
+  },
+  "2612.04415": {
+    "first_seen": "2026-12-04",
+    "title": "InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.04466": {
+    "first_seen": "2026-12-04",
+    "title": "CASC: Cross-Attention Safety Critic for Failure Prediction and Mitigation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.04672": {
+    "first_seen": "2026-12-04",
+    "title": "Look or Wait: Dispersion-Gated Sensor Acquisition for Driving Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.04728": {
+    "first_seen": "2026-12-04",
+    "title": "EgoArt: Learning 3D Articulation Affordances from Egocentric Human Interaction Videos",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.04747": {
+    "first_seen": "2026-12-04",
+    "title": "EgoPVA: When and Where Must We Look? Benchmarking Precise Visual Attention on Egocentric AI Glasses",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.04759": {
+    "first_seen": "2026-12-04",
+    "title": "Nostos: Towards Place Permanence in Interactive World Generation",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.04796": {
+    "first_seen": "2026-12-04",
+    "title": "Repair2Skill: A Vision-Language-Action Framework for Robotic Furniture Repair",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.04816": {
+    "first_seen": "2026-12-04",
+    "title": "Did It Actually Happen? Benchmarking Hallucinations in Instruction-Guided Procedural Video Understanding",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.04822": {
+    "first_seen": "2026-12-04",
+    "title": "UA-WMP: Uncertainty-Aware World Models toward Robust Perceptive Legged Locomotion over Challenging Terrains",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.04896": {
+    "first_seen": "2026-12-04",
+    "title": "PAT: A Local Physical Agent That Teaches Its Own VLA",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.04906": {
+    "first_seen": "2026-12-04",
+    "title": "TachinPose-VET: Egocentric 3D Hand Tracking with Vision, Electromagnetic, and Tactile Sensing",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.04922": {
+    "first_seen": "2026-12-04",
+    "title": "Coarse-to-Refine: Trajectory Self-Refinement in Single Autoregressive Pass for Driving VLA",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.04926": {
+    "first_seen": "2026-12-04",
+    "title": "GRIPWorld: Interaction-Aware Robot World Modeling with Single-Pass Geometric Guidance",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.04953": {
+    "first_seen": "2026-12-04",
+    "title": "System-Level Pipeline Architectures for Eliminating Inference and Data Redundancy in Autonomous Robots",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.05002": {
+    "first_seen": "2026-12-04",
+    "title": "Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.05027": {
+    "first_seen": "2026-12-04",
+    "title": "PEACH: Grasping Fast, Accelerating Objects with a VLA and High-Speed Vision",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.05086": {
+    "first_seen": "2026-12-04",
+    "title": "Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.05088": {
+    "first_seen": "2026-12-04",
+    "title": "EgoWearGen: Egocentric Video Generation for Diverse Wearable Cameras from Third-Person Videos",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.05107": {
+    "first_seen": "2026-12-04",
+    "title": "HandoffSelect: External Skill Retrieval and World-Model-Guided Selection for Robotic Manipulation",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.05108": {
+    "first_seen": "2026-12-04",
+    "title": "JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.05133": {
+    "first_seen": "2026-12-04",
+    "title": "RoboIntervene: A Dataset for Learning When to Step In and How to Recover Robot Policy Execution",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.05148": {
+    "first_seen": "2026-12-04",
+    "title": "CARE-VLA: Context-Aware Retrieval of Execution Experience for Agentic VLA Planning",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.05187": {
+    "first_seen": "2026-12-04",
+    "title": "Why Reconstruction Hurts Driving: Minimal Sufficient World-Action Models via Action-Sensitive Bisimulation Flow Matching",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.05206": {
+    "first_seen": "2026-12-04",
+    "title": "Dual-Channel Human Intervention Learning and Variable Residual Authority for Frozen-VLA Residual RL",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.05221": {
+    "first_seen": "2026-12-04",
+    "title": "StriPE: A Phase-Aware Two-Stage Training Framework for Effective and Efficient Robotic Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.05230": {
+    "first_seen": "2026-12-04",
+    "title": "CLOSURE-VLA: Narrow Visual States for Efficient Robot Policies",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.05268": {
+    "first_seen": "2026-12-04",
+    "title": "CrossWAM: Imagine, Execute, Refine for Zero-Shot Cross-Embodiment Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.05317": {
+    "first_seen": "2026-12-04",
+    "title": "Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.05391": {
+    "first_seen": "2026-12-04",
+    "title": "SayCan+: Equip Your Buddy Assistant with Human Commonsense and Social Knowledge",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.05396": {
+    "first_seen": "2026-12-04",
+    "title": "WBench-Long: Benchmarking Interactive World Models from Minute to Hour",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.05412": {
+    "first_seen": "2026-12-04",
+    "title": "When Action History Overrides Vision: Understanding and Mitigating Late-Layer Copying in Multimodal Game Agents",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.05524": {
+    "first_seen": "2026-12-04",
+    "title": "AnyFlow 2.0: Large-Scale Video Diffusion Distillation with Distributional Trajectory Regression",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.05562": {
+    "first_seen": "2026-12-04",
+    "title": "REMAIN: Remembering Past the Context in Streaming Egocentric Video",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.05625": {
+    "first_seen": "2026-12-04",
+    "title": "Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.05635": {
+    "first_seen": "2026-12-04",
+    "title": "Imitation Policies Fail Between Contacts: From Target Capability to Data Requirements",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.05638": {
+    "first_seen": "2026-12-04",
+    "title": "One Memory, Three Interfaces: Aligned Latent Codes for Shared World Memory and the Capacity-Interference Limit",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.05650": {
+    "first_seen": "2026-12-04",
+    "title": "When Does a Small VLA Pay Off? A Controlled Study of SmolVLA and Diffusion Policy on PushT",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.05666": {
+    "first_seen": "2026-12-04",
+    "title": "Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.05699": {
+    "first_seen": "2026-12-04",
+    "title": "What Transfers to Action: Linking VLM Capabilities to VLA Performance",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.05733": {
+    "first_seen": "2026-12-04",
+    "title": "Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.05789": {
+    "first_seen": "2026-12-04",
+    "title": "Learning Task Completion: Unified Training for VLA and Egocentric Video",
+    "topics": [
+      "egocentric_data",
+      "vla"
+    ]
+  },
+  "2612.05796": {
+    "first_seen": "2026-12-04",
+    "title": "Ego Hands' Last Exam",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.05803": {
+    "first_seen": "2026-12-04",
+    "title": "Cosmos as a Few-Shot Robot Learner",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.05836": {
+    "first_seen": "2026-12-04",
+    "title": "Beyond Motion Execution: Benchmarking Embodied Agents on Wet-Lab Operations and Procedures",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.05906": {
+    "first_seen": "2026-12-04",
+    "title": "More Than One Way to Crack an Egg: Manner-Conditioned Egocentric Video Generation of Everyday Actions",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.05956": {
+    "first_seen": "2026-12-04",
+    "title": "The Camera Changes the Image, Not the Physics: Learning Robot Policies from View-Independent Consequences",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.05971": {
+    "first_seen": "2026-12-04",
+    "title": "Next-WAM: Any-to-any World Action Model for Robotic Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.05977": {
+    "first_seen": "2026-12-04",
+    "title": "Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.05986": {
+    "first_seen": "2026-12-04",
+    "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.06007": {
+    "first_seen": "2026-12-04",
+    "title": "DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.06043": {
+    "first_seen": "2026-12-04",
+    "title": "DemoPrior: Learning a One-Shot Demo-to-Action Policy for Unseen Robot Tasks",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.06067": {
+    "first_seen": "2026-12-04",
+    "title": "Scaling Neural Network Verification with Distributed $αβ$-CROWN",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.06076": {
+    "first_seen": "2026-12-04",
+    "title": "Exploration through Splicing",
+    "topics": [
+      "vla",
+      "world_models"
+    ]
+  },
+  "2612.06101": {
+    "first_seen": "2026-12-04",
+    "title": "Decodable, Not Transferable: Latent Actions Across Worlds",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.06133": {
+    "first_seen": "2026-12-04",
+    "title": "S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.06153": {
+    "first_seen": "2026-12-04",
+    "title": "Aligning Imagination to Action: Self-Imagination Post-Training for World Action Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.06159": {
+    "first_seen": "2026-12-04",
+    "title": "RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.06199": {
+    "first_seen": "2026-12-04",
+    "title": "Toccata: Scaling Dexterous Hand-Object Tracking with Physics Simulation Gradients",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.06252": {
+    "first_seen": "2026-12-04",
+    "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.06274": {
+    "first_seen": "2026-12-04",
+    "title": "Clay4D: A Video Dataset of Whole-Body and Hand Interactions with Deforming Clay",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.06297": {
+    "first_seen": "2026-12-04",
+    "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.06308": {
+    "first_seen": "2026-12-04",
+    "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
   }
 }
