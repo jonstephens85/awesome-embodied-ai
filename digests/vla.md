@@ -2,7 +2,7 @@
 
 Papers on VLAs and vision-language-action architectures for robotics.
 
-**Last updated:** 2026-12-05 03:12 UTC
+**Last updated:** 2026-12-05 22:36 UTC
 
 **Papers shown:** 146 (relevance ≥ 2, last 7 days)
 

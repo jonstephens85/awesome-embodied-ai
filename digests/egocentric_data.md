@@ -2,7 +2,7 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-12-05 03:12 UTC
+**Last updated:** 2026-12-05 22:36 UTC
 
 **Papers shown:** 37 (relevance ≥ 2, last 7 days)
 
