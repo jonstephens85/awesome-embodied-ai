@@ -2,9 +2,9 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-12-04 10:51 UTC
+**Last updated:** 2026-12-05 03:12 UTC
 
-**Papers shown:** 40 (relevance ≥ 2, last 7 days)
+**Papers shown:** 37 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
 
@@ -152,41 +152,6 @@ Code: https://github.com/SparshRastogi/RETAIN
 
 ---
 
-### [EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying](https://arxiv.org/abs/2612.04361)
-
-**Authors:** Qixin Xiao, Zhengjie Xu, Ye Li, Haochen Liu, Stella X. Yu
-
-**Published:** 2026-12-02 | **Categories:** cs.RO, cs.CV, cs.LG | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "egocentric perception" in title; project page; posted in last 2 days
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.04361) | [PDF](https://arxiv.org/pdf/2612.04361) | [Project Page](https://chloeqxq.github.io/egoco/)
-
-<details>
-<summary>Abstract</summary>
-
-Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed motion guidance. We propose EgoCo, a hierarchical framework that organizes navigation and coordination around the shared object using onboard LiDAR, proprioception, and inter-robot communication. A situation-centric planner selects object waypoints from egocentric perception through privileged imitation and reinforcement learning, without requiring a prior map or route. For coordina...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying
-
-Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support.
-
-arXiv: https://arxiv.org/abs/2612.04361
-Project page: https://chloeqxq.github.io/egoco/
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
 ### [More Than One Way to Crack an Egg: Manner-Conditioned Egocentric Video Generation of Everyday Actions](https://arxiv.org/abs/2612.05906)
 
 **Authors:** Prajwal Gatti, Simon Jenni, Fabian Caba Heilbron, Dima Damen
@@ -257,20 +222,20 @@ Code: https://github.com/chen-psi/EgoProof
 
 ---
 
-### [EgoArt: Learning 3D Articulation Affordances from Egocentric Human Interaction Videos](https://arxiv.org/abs/2612.04728)
+### [EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying](https://arxiv.org/abs/2612.04361)
 
-**Authors:** Andrew Sangwoo Ye, Jiaqi Chen, Marc Pollefeys, Taein Kwon
+**Authors:** Qixin Xiao, Zhengjie Xu, Ye Li, Haochen Liu, Stella X. Yu
 
-**Published:** 2026-12-02 | **Categories:** cs.RO, cs.CV | **Relevance:** ★★★☆☆
+**Published:** 2026-12-02 | **Categories:** cs.RO, cs.CV, cs.LG | **Relevance:** ★★★☆☆
 
-**Why surfaced:** "egocentric human" in title; 2 distinct keyword hits; posted in last 2 days
+**Why surfaced:** "egocentric perception" in title; project page
 
-**Links:** [arXiv](https://arxiv.org/abs/2612.04728) | [PDF](https://arxiv.org/pdf/2612.04728)
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.04361) | [PDF](https://arxiv.org/pdf/2612.04361) | [Project Page](https://chloeqxq.github.io/egoco/)
 
 <details>
 <summary>Abstract</summary>
 
-Manipulating articulated objects requires identifying the relevant part and predicting how it can move. We present EgoArt, an instruction-conditioned model that grounds the task-relevant part from a single RGB image and predicts its 3D articulation affordance, including the mask, interaction point, motion type, axis, hinge, and motion extent. These predictions directly define a 3D interaction trajectory. To reduce reliance on limited 3D annotations, we bridge 2D human hand trajectories and 3D articulation through an analytic trajectory generator, allowing egocentric videos without 3D labels to...
+Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support. Existing methods typically rely on external tracking or prescribed motion guidance. We propose EgoCo, a hierarchical framework that organizes navigation and coordination around the shared object using onboard LiDAR, proprioception, and inter-robot communication. A situation-centric planner selects object waypoints from egocentric perception through privileged imitation and reinforcement learning, without requiring a prior map or route. For coordina...
 
 </details>
 
@@ -278,48 +243,12 @@ Manipulating articulated objects requires identifying the relevant part and pred
 <summary>Share</summary>
 
 ```
-EgoArt: Learning 3D Articulation Affordances from Egocentric Human Interaction Videos
+EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying
 
-Manipulating articulated objects requires identifying the relevant part and predicting how it can move.
+Two humanoids carrying a long object through unfamiliar rooms must navigate narrow passages, coordinate their motions, and maintain stable support.
 
-arXiv: https://arxiv.org/abs/2612.04728
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos](https://arxiv.org/abs/2612.03019)
-
-**Authors:** Jiayi Wu, Hadi Alzayer, Botao He, Zihao He, Cornelia Fermuller et al. (9 authors)
-
-**Published:** 2026-12-02 | **Categories:** cs.RO, cs.AI, cs.CV | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "world model" in abstract; project page; posted in last 2 days
-
-**Also relevant to:** World Models
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.03019) | [PDF](https://arxiv.org/pdf/2612.03019) | [Project Page](https://jiayi-wu-leo.github.io/robotzero/)
-
-<details>
-<summary>Abstract</summary>
-
-Robot world models often rely on embodiment-specific action interfaces and robot interaction data, so they transfer poorly across embodiments. Human egocentric videos often capture more diverse, flexible, and natural interactions than robot manipulation videos collected in controlled environments, and may therefore provide a particularly effective source of experience for world modeling. The key challenge is to bridge embodiments through a shared representation. A human is one embodiment among many. If observations, actions, and contact share one representation across bodies, human interaction...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos
-
-Robot world models often rely on embodiment-specific action interfaces and robot interaction data, so they transfer poorly across embodiments.
-
-arXiv: https://arxiv.org/abs/2612.03019
-Project page: https://jiayi-wu-leo.github.io/robotzero/
+arXiv: https://arxiv.org/abs/2612.04361
+Project page: https://chloeqxq.github.io/egoco/
 
 #egocentric #robotlearning
 ```
@@ -505,20 +434,20 @@ Project page: https://shigurex.github.io/egom3
 
 ---
 
-### [PREP: Predictive Polymorphic Memory for Long-form Egocentric Videos](https://arxiv.org/abs/2611.37686)
+### [EgoArt: Learning 3D Articulation Affordances from Egocentric Human Interaction Videos](https://arxiv.org/abs/2612.04728)
 
-**Authors:** Lorenzo Venturoli, Nikola Popovic, Alessio Tonioni, Yongqin Xian, Luc Van Gool et al. (7 authors)
+**Authors:** Andrew Sangwoo Ye, Jiaqi Chen, Marc Pollefeys, Taein Kwon
 
-**Published:** 2026-11-27 | **Categories:** cs.CV, cs.AI, cs.LG | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-02 | **Categories:** cs.RO, cs.CV | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "egocentric video" in title; project page
+**Why surfaced:** "egocentric human" in title; 2 distinct keyword hits
 
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.37686) | [PDF](https://arxiv.org/pdf/2611.37686) | [Project Page](http://prep.insait.ai)
+**Links:** [arXiv](https://arxiv.org/abs/2612.04728) | [PDF](https://arxiv.org/pdf/2612.04728)
 
 <details>
 <summary>Abstract</summary>
 
-Long-form memory is crucial for egocentric video understanding and its applications in augmented reality and robotics, since questions often hinge on what happened, who was involved, when, and where, minutes or hours earlier. However, existing memory methods are too specialized. Episodic methods lose visual and spatial detail, while spatial methods ignore events and time. None holistically outperforms a general-purpose vision-language model (VLM), and most cannot process streaming video or require hundreds of megabytes per hour. We propose PREP, a streaming memory framework with two branches....
+Manipulating articulated objects requires identifying the relevant part and predicting how it can move. We present EgoArt, an instruction-conditioned model that grounds the task-relevant part from a single RGB image and predicts its 3D articulation affordance, including the mask, interaction point, motion type, axis, hinge, and motion extent. These predictions directly define a 3D interaction trajectory. To reduce reliance on limited 3D annotations, we bridge 2D human hand trajectories and 3D articulation through an analytic trajectory generator, allowing egocentric videos without 3D labels to...
 
 </details>
 
@@ -526,12 +455,48 @@ Long-form memory is crucial for egocentric video understanding and its applicati
 <summary>Share</summary>
 
 ```
-PREP: Predictive Polymorphic Memory for Long-form Egocentric Videos
+EgoArt: Learning 3D Articulation Affordances from Egocentric Human Interaction Videos
 
-Long-form memory is crucial for egocentric video understanding and its applications in augmented reality and robotics, since questions often hinge on what happened, who was involved, when, and where, minutes or hours...
+Manipulating articulated objects requires identifying the relevant part and predicting how it can move.
 
-arXiv: https://arxiv.org/abs/2611.37686
-Project page: http://prep.insait.ai
+arXiv: https://arxiv.org/abs/2612.04728
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos](https://arxiv.org/abs/2612.03019)
+
+**Authors:** Jiayi Wu, Hadi Alzayer, Botao He, Zihao He, Cornelia Fermuller et al. (9 authors)
+
+**Published:** 2026-12-02 | **Categories:** cs.RO, cs.AI, cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in abstract; project page
+
+**Also relevant to:** World Models
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.03019) | [PDF](https://arxiv.org/pdf/2612.03019) | [Project Page](https://jiayi-wu-leo.github.io/robotzero/)
+
+<details>
+<summary>Abstract</summary>
+
+Robot world models often rely on embodiment-specific action interfaces and robot interaction data, so they transfer poorly across embodiments. Human egocentric videos often capture more diverse, flexible, and natural interactions than robot manipulation videos collected in controlled environments, and may therefore provide a particularly effective source of experience for world modeling. The key challenge is to bridge embodiments through a shared representation. A human is one embodiment among many. If observations, actions, and contact share one representation across bodies, human interaction...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos
+
+Robot world models often rely on embodiment-specific action interfaces and robot interaction data, so they transfer poorly across embodiments.
+
+arXiv: https://arxiv.org/abs/2612.03019
+Project page: https://jiayi-wu-leo.github.io/robotzero/
 
 #egocentric #robotlearning
 ```
@@ -601,142 +566,6 @@ REMAIN: Remembering Past the Context in Streaming Egocentric Video
 Streaming video understanding faces a fundamental trade-off between memory efficiency and long-horizon retention.
 
 arXiv: https://arxiv.org/abs/2612.05562
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [EgoPVA: When and Where Must We Look? Benchmarking Precise Visual Attention on Egocentric AI Glasses](https://arxiv.org/abs/2612.04747)
-
-**Authors:** Yuhong Zhang, Ye Tian, Guanhua Chen, Anthony L. Hu, Tiantian Xie et al. (15 authors)
-
-**Published:** 2026-12-02 | **Categories:** cs.CV, cs.AI, cs.HC | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "egocentric video" in abstract; 2 distinct keyword hits; posted in last 2 days
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.04747) | [PDF](https://arxiv.org/pdf/2612.04747)
-
-<details>
-<summary>Abstract</summary>
-
-Many everyday actions, such as inserting a key or threading a needle, succeed only if the wearer looks closely at one small target at the right moment. Existing egocentric datasets annotate actions, gaze, and intent, but none marks when and where such close looking is needed. We call these moments precise visual attention (PVA) events. EgoPVA contains 220 recordings (23.9 h): our own recordings of scripted tasks in four scenes (an office, an electrical engineering bench, a biochemistry wet lab, and a gym) and annotated recordings from Aria Everyday Activities (AEA). Each recording has synchron...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-EgoPVA: When and Where Must We Look? Benchmarking Precise Visual Attention on Egocentric AI Glasses
-
-Many everyday actions, such as inserting a key or threading a needle, succeed only if the wearer looks closely at one small target at the right moment.
-
-arXiv: https://arxiv.org/abs/2612.04747
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [Vistral: Streaming Egocentric Video Generation Grounded in Exocentric 3D](https://arxiv.org/abs/2612.03175)
-
-**Authors:** Yunyi Chen, Yang Gao, Wuyang Li, Yu-Cheng Chou, Xingrui Wang et al. (9 authors)
-
-**Published:** 2026-12-02 | **Categories:** cs.CV, cs.AI | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "egocentric video" in title; posted in last 2 days
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.03175) | [PDF](https://arxiv.org/pdf/2612.03175)
-
-<details>
-<summary>Abstract</summary>
-
-Video generation models often synthesize visually plausible yet scene-inconsistent content, hallucinating unobserved regions from learned priors. Over long autoregressive roll-outs, these hallucinations compound and cause the generated video to drift away from the actual environment. A simultaneous third-person exocentric video provides an independent observation of the physical scene that can ground first-person egocentric generation in reality. However, bridging the extreme viewpoint gap between third- and first-person cameras while maintaining this grounding over long horizons remains chall...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Vistral: Streaming Egocentric Video Generation Grounded in Exocentric 3D
-
-Video generation models often synthesize visually plausible yet scene-inconsistent content, hallucinating unobserved regions from learned priors.
-
-arXiv: https://arxiv.org/abs/2612.03175
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [Adaptive Query-Conditional Fusion for Egocentric Natural Language Query Grounding](https://arxiv.org/abs/2612.03792)
-
-**Authors:** Enmin Zhong, Carlos R. del-Blanco, Fernando Jaureguizar, Narciso García
-
-**Published:** 2026-12-02 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "first-person video" in abstract; 2 distinct keyword hits; posted in last 2 days
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.03792) | [PDF](https://arxiv.org/pdf/2612.03792)
-
-<details>
-<summary>Abstract</summary>
-
-Egocentric Natural Language Query (NLQ) grounding aims to localize, within a long first-person video, the temporal interval that answers a free-form text query. Not all queries rely on the same visual evidence: a manipulation query is answered by hand kinematics, a social query by appearance, and a localization query by scene context. Existing systems, however, fuse auxiliary modalities uniformly across all query types and ignore the semantic structure that the queries themselves encode. We argue that fusion should instead be conditioned on the query, so that each evidence source contributes o...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Adaptive Query-Conditional Fusion for Egocentric Natural Language Query Grounding
-
-Egocentric Natural Language Query (NLQ) grounding aims to localize, within a long first-person video, the temporal interval that answers a free-form text query.
-
-arXiv: https://arxiv.org/abs/2612.03792
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [Alignment-Gated Cross-View Learning for Reference-Guided Skill Assessment](https://arxiv.org/abs/2612.03213)
-
-**Authors:** Kanglei Zhou, Weiyi Dong, Chen Xie, Liyuan Wang
-
-**Published:** 2026-12-02 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "EgoExo" in abstract; 2 distinct keyword hits; posted in last 2 days
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.03213) | [PDF](https://arxiv.org/pdf/2612.03213)
-
-<details>
-<summary>Abstract</summary>
-
-Reference-guided skill assessment compares learner executions with expert demonstrations to provide feedback for embodied systems. Existing methods lack explicit stage-level correspondence across the ego-exo viewpoint gap. Our empirical analysis links prediction errors to temporal and viewpoint mismatches, suggesting reliance on timing or camera artifacts. We propose Follow the Pro (FtP), a feature-level framework coupling procedural alignment with alignment-gated cross-view learning. Assuming coarse stage progression despite variations in execution pace, FtP discovers latent stages from exoce...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Alignment-Gated Cross-View Learning for Reference-Guided Skill Assessment
-
-Reference-guided skill assessment compares learner executions with expert demonstrations to provide feedback for embodied systems.
-
-arXiv: https://arxiv.org/abs/2612.03213
 
 #egocentric #robotlearning
 ```
@@ -850,41 +679,6 @@ Project page: https://dynamics-claw.pages.dev/
 
 ---
 
-### [CoPlay: Learning When to Speak and What to Say as Game Companions](https://arxiv.org/abs/2611.37162)
-
-**Authors:** Chenkai Pan, Xinglong Xu, Yuxia Zhu, Wenhui Ren, Jintao Chen et al. (7 authors)
-
-**Published:** 2026-11-27 | **Categories:** cs.AI | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "first-person video" in abstract; code repo
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.37162) | [PDF](https://arxiv.org/pdf/2611.37162) | [Code](https://github.com/openraiser/CoPlayer)
-
-<details>
-<summary>Abstract</summary>
-
-A game companion watches the player's screen and must decide both what to say and whether to speak at all. A warning about an incoming threat is useful only while the player can still act on it, and for most of a session silence is the right response. Question-driven video benchmarks score answers to questions that accompany a clip or a stream. They evaluate the answer rather than the decision to intervene, and a posed question marks when a reply is expected. We formulate game companionship as two complementary modes, reactive answering and proactive intervention, and build CoPlayBench: 818 fi...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-CoPlay: Learning When to Speak and What to Say as Game Companions
-
-A game companion watches the player's screen and must decide both what to say and whether to speak at all.
-
-arXiv: https://arxiv.org/abs/2611.37162
-Code: https://github.com/openraiser/CoPlayer
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
 ### [Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation](https://arxiv.org/abs/2612.05977)
 
 **Authors:** Yingnan Guo, Jintao Kong, Zedong Chu, Minghua Luo, Zhicheng Liu et al. (10 authors)
@@ -953,42 +747,6 @@ arXiv: https://arxiv.org/abs/2612.04906
 
 ---
 
-### [ZEGO: Large-Scale Egocentric Human Manipulation Video Curation from Unconstrained Web Videos](https://arxiv.org/abs/2611.37282)
-
-**Authors:** Qiushen Pan, Haoming Zhao, Chen Lin, Song Ran, Ruicheng Zhong
-
-**Published:** 2026-11-27 | **Categories:** cs.CV, cs.RO | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "VLA" in abstract; 2 distinct keyword hits
-
-**Also relevant to:** Vision-Language-Action Models
-
-**Links:** [arXiv](https://arxiv.org/abs/2611.37282) | [PDF](https://arxiv.org/pdf/2611.37282)
-
-<details>
-<summary>Abstract</summary>
-
-Large-scale egocentric human manipulation video provides essential physical interaction priors for embodied intelligence and vision-language-action (VLA) pretraining. Although open web videos span diverse chores, crafts, and repairs, clean continuous manipulation is scarce---diluted by non-manipulative footage, narration, and rapid cuts, while tool occlusions and blur cause single hand detectors to drop frames intermittently. We present a scalable multi-stage curation and annotation methodology for mining egocentric manipulation clips from web videos, together with the ZEGO dataset. Across $\s...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-ZEGO: Large-Scale Egocentric Human Manipulation Video Curation from Unconstrained Web Videos
-
-Large-scale egocentric human manipulation video provides essential physical interaction priors for embodied intelligence and vision-language-action (VLA) pretraining.
-
-arXiv: https://arxiv.org/abs/2611.37282
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
 ### [Clay4D: A Video Dataset of Whole-Body and Hand Interactions with Deforming Clay](https://arxiv.org/abs/2612.06274)
 
 **Authors:** Zhewen Zheng, Simon Minami, Jyun-Ting Song, Nicolás Ugrinovic, Dina El-Zanfaly et al. (7 authors)
@@ -1023,20 +781,20 @@ arXiv: https://arxiv.org/abs/2612.06274
 
 ---
 
-### [GazeAhead: Future Gaze Anticipation in Driving Scenes](https://arxiv.org/abs/2612.04146)
+### [EgoPVA: When and Where Must We Look? Benchmarking Precise Visual Attention on Egocentric AI Glasses](https://arxiv.org/abs/2612.04747)
 
-**Authors:** Dionysios Kritharoulas, Arkady Zgonnikov, Ville Kyrki, Farzeen Munir
+**Authors:** Yuhong Zhang, Ye Tian, Guanhua Chen, Anthony L. Hu, Tiantian Xie et al. (15 authors)
 
-**Published:** 2026-12-02 (updated 2026-12-03) | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-02 | **Categories:** cs.CV, cs.AI, cs.HC | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "egocentric video" in abstract; posted in last 2 days
+**Why surfaced:** "egocentric video" in abstract; 2 distinct keyword hits
 
-**Links:** [arXiv](https://arxiv.org/abs/2612.04146) | [PDF](https://arxiv.org/pdf/2612.04146)
+**Links:** [arXiv](https://arxiv.org/abs/2612.04747) | [PDF](https://arxiv.org/pdf/2612.04747)
 
 <details>
 <summary>Abstract</summary>
 
-Driver gaze models can provide cues about which parts of a driving scene are relevant to the ongoing task by estimating where drivers direct their visual attention. Recent work has made substantial progress in estimating gaze within observed scenes, while anticipating future driver attention from observed video remains comparatively underexplored. Such anticipation could provide driver-assistance systems with an earlier indication of scene regions that may become relevant before the driver attends to them. To address this gap, we propose GazeAhead, a multi-horizon model that predicts future sp...
+Many everyday actions, such as inserting a key or threading a needle, succeed only if the wearer looks closely at one small target at the right moment. Existing egocentric datasets annotate actions, gaze, and intent, but none marks when and where such close looking is needed. We call these moments precise visual attention (PVA) events. EgoPVA contains 220 recordings (23.9 h): our own recordings of scripted tasks in four scenes (an office, an electrical engineering bench, a biochemistry wet lab, and a gym) and annotated recordings from Aria Everyday Activities (AEA). Each recording has synchron...
 
 </details>
 
@@ -1044,11 +802,113 @@ Driver gaze models can provide cues about which parts of a driving scene are rel
 <summary>Share</summary>
 
 ```
-GazeAhead: Future Gaze Anticipation in Driving Scenes
+EgoPVA: When and Where Must We Look? Benchmarking Precise Visual Attention on Egocentric AI Glasses
 
-Driver gaze models can provide cues about which parts of a driving scene are relevant to the ongoing task by estimating where drivers direct their visual attention.
+Many everyday actions, such as inserting a key or threading a needle, succeed only if the wearer looks closely at one small target at the right moment.
 
-arXiv: https://arxiv.org/abs/2612.04146
+arXiv: https://arxiv.org/abs/2612.04747
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [Vistral: Streaming Egocentric Video Generation Grounded in Exocentric 3D](https://arxiv.org/abs/2612.03175)
+
+**Authors:** Yunyi Chen, Yang Gao, Wuyang Li, Yu-Cheng Chou, Xingrui Wang et al. (9 authors)
+
+**Published:** 2026-12-02 | **Categories:** cs.CV, cs.AI | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric video" in title
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.03175) | [PDF](https://arxiv.org/pdf/2612.03175)
+
+<details>
+<summary>Abstract</summary>
+
+Video generation models often synthesize visually plausible yet scene-inconsistent content, hallucinating unobserved regions from learned priors. Over long autoregressive roll-outs, these hallucinations compound and cause the generated video to drift away from the actual environment. A simultaneous third-person exocentric video provides an independent observation of the physical scene that can ground first-person egocentric generation in reality. However, bridging the extreme viewpoint gap between third- and first-person cameras while maintaining this grounding over long horizons remains chall...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Vistral: Streaming Egocentric Video Generation Grounded in Exocentric 3D
+
+Video generation models often synthesize visually plausible yet scene-inconsistent content, hallucinating unobserved regions from learned priors.
+
+arXiv: https://arxiv.org/abs/2612.03175
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [Adaptive Query-Conditional Fusion for Egocentric Natural Language Query Grounding](https://arxiv.org/abs/2612.03792)
+
+**Authors:** Enmin Zhong, Carlos R. del-Blanco, Fernando Jaureguizar, Narciso García
+
+**Published:** 2026-12-02 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "first-person video" in abstract; 2 distinct keyword hits
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.03792) | [PDF](https://arxiv.org/pdf/2612.03792)
+
+<details>
+<summary>Abstract</summary>
+
+Egocentric Natural Language Query (NLQ) grounding aims to localize, within a long first-person video, the temporal interval that answers a free-form text query. Not all queries rely on the same visual evidence: a manipulation query is answered by hand kinematics, a social query by appearance, and a localization query by scene context. Existing systems, however, fuse auxiliary modalities uniformly across all query types and ignore the semantic structure that the queries themselves encode. We argue that fusion should instead be conditioned on the query, so that each evidence source contributes o...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Adaptive Query-Conditional Fusion for Egocentric Natural Language Query Grounding
+
+Egocentric Natural Language Query (NLQ) grounding aims to localize, within a long first-person video, the temporal interval that answers a free-form text query.
+
+arXiv: https://arxiv.org/abs/2612.03792
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [Alignment-Gated Cross-View Learning for Reference-Guided Skill Assessment](https://arxiv.org/abs/2612.03213)
+
+**Authors:** Kanglei Zhou, Weiyi Dong, Chen Xie, Liyuan Wang
+
+**Published:** 2026-12-02 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "EgoExo" in abstract; 2 distinct keyword hits
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.03213) | [PDF](https://arxiv.org/pdf/2612.03213)
+
+<details>
+<summary>Abstract</summary>
+
+Reference-guided skill assessment compares learner executions with expert demonstrations to provide feedback for embodied systems. Existing methods lack explicit stage-level correspondence across the ego-exo viewpoint gap. Our empirical analysis links prediction errors to temporal and viewpoint mismatches, suggesting reliance on timing or camera artifacts. We propose Follow the Pro (FtP), a feature-level framework coupling procedural alignment with alignment-gated cross-view learning. Assuming coarse stage progression despite variations in execution pace, FtP discovers latent stages from exoce...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Alignment-Gated Cross-View Learning for Reference-Guided Skill Assessment
+
+Reference-guided skill assessment compares learner executions with expert demonstrations to provide feedback for embodied systems.
+
+arXiv: https://arxiv.org/abs/2612.03213
 
 #egocentric #robotlearning
 ```
@@ -1253,6 +1113,40 @@ Gravis: Embodied-Native Pretraining for Generalizable World Action Models
 Building embodied-native foundation models requires learning both physical dynamics and executable behavior.
 
 arXiv: https://arxiv.org/abs/2611.40617
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [GazeAhead: Future Gaze Anticipation in Driving Scenes](https://arxiv.org/abs/2612.04146)
+
+**Authors:** Dionysios Kritharoulas, Arkady Zgonnikov, Ville Kyrki, Farzeen Munir
+
+**Published:** 2026-12-02 (updated 2026-12-03) | **Categories:** cs.CV | **Relevance:** ★☆☆☆☆
+
+**Why surfaced:** "egocentric video" in abstract
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.04146) | [PDF](https://arxiv.org/pdf/2612.04146)
+
+<details>
+<summary>Abstract</summary>
+
+Driver gaze models can provide cues about which parts of a driving scene are relevant to the ongoing task by estimating where drivers direct their visual attention. Recent work has made substantial progress in estimating gaze within observed scenes, while anticipating future driver attention from observed video remains comparatively underexplored. Such anticipation could provide driver-assistance systems with an earlier indication of scene regions that may become relevant before the driver attends to them. To address this gap, we propose GazeAhead, a multi-horizon model that predicts future sp...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+GazeAhead: Future Gaze Anticipation in Driving Scenes
+
+Driver gaze models can provide cues about which parts of a driving scene are relevant to the ongoing task by estimating where drivers direct their visual attention.
+
+arXiv: https://arxiv.org/abs/2612.04146
 
 #egocentric #robotlearning
 ```
