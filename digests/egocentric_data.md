@@ -2,117 +2,11 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-12-05 22:36 UTC
+**Last updated:** 2026-12-06 02:52 UTC
 
-**Papers shown:** 37 (relevance ≥ 2, last 7 days)
+**Papers shown:** 35 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
-
----
-
-### [RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos](https://arxiv.org/abs/2612.06297)
-
-**Authors:** Mingfei Chen, Amrita Mazumdar, Elie Aljalbout, Alperen Degirmenci, Shengze Wang et al. (11 authors)
-
-**Published:** 2026-12-03 | **Categories:** cs.RO, cs.AI, cs.CV | **Relevance:** ★★★★☆
-
-**Why surfaced:** "egocentric human" in title; 2 distinct keyword hits; project page; posted in last 2 days
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.06297) | [PDF](https://arxiv.org/pdf/2612.06297) | [Project Page](https://research.nvidia.com/labs/amri/projects/RoboLINE)
-
-<details>
-<summary>Abstract</summary>
-
-For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. While existing works study social navigation or conversational interaction in isolation, we address both together and formulate this fundamental capability as interaction-aware navigation, pursuing a destination while orienting toward live speakers within a natural reaction window even when the speaker is independent of the destination. We present RoboLINE, th...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos
-
-For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people dur...
-
-arXiv: https://arxiv.org/abs/2612.06297
-Project page: https://research.nvidia.com/labs/amri/projects/RoboLINE
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [Ego Hands' Last Exam](https://arxiv.org/abs/2612.05796)
-
-**Authors:** Hui En Pang, Fangzhou Hong, Hanfei Zhao, Xinhao Ji, Tianqi Liu et al. (10 authors)
-
-**Published:** 2026-12-03 | **Categories:** cs.CV | **Relevance:** ★★★★☆
-
-**Why surfaced:** "egocentric video" in abstract; project page; code repo; posted in last 2 days
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.05796) | [PDF](https://arxiv.org/pdf/2612.05796) | [Project Page](https://ropedia.github.io/EHLE) | [Code](https://github.com/Ropedia/EHLE)
-
-<details>
-<summary>Abstract</summary>
-
-Hand pose annotations are increasingly generated at scale for egocentric video datasets, yet their quality remains difficult to compare. Whole-video averages can obscure failures in challenging moments, while evaluations using ground-truth hand boxes bypass detection errors. We introduce Ego Hands' Last Exam (EHLE), a benchmark of 3,600 five-second stereo clips spanning 13 hard conditions, with clean and randomly sampled clips for comparison. Reference labels are established through human review and correction of model proposals in both views, with adjudication of disputed left-view hand label...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Ego Hands' Last Exam
-
-Hand pose annotations are increasingly generated at scale for egocentric video datasets, yet their quality remains difficult to compare.
-
-arXiv: https://arxiv.org/abs/2612.05796
-Project page: https://ropedia.github.io/EHLE
-Code: https://github.com/Ropedia/EHLE
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [EgoWearGen: Egocentric Video Generation for Diverse Wearable Cameras from Third-Person Videos](https://arxiv.org/abs/2612.05088)
-
-**Authors:** Gen Li, Jian Wang, Chengan He, Taein Kwon, Federica Bogo et al. (7 authors)
-
-**Published:** 2026-12-03 | **Categories:** cs.CV, cs.AI | **Relevance:** ★★★★☆
-
-**Why surfaced:** "egocentric video" in title; 2 distinct keyword hits; project page; posted in last 2 days
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.05088) | [PDF](https://arxiv.org/pdf/2612.05088) | [Project Page](https://egoweargen.github.io/)
-
-<details>
-<summary>Abstract</summary>
-
-Egocentric video is valuable for training embodied agents, but collecting it at scale is expensive, and each recording is tied to a fixed camera placement. We present EgoWearGen, a framework that converts third-person videos into egocentric videos conditioned on explicit target camera poses, and we demonstrate it on six wearable camera placements across the head, face, chest, and wrists. We first estimate depth from the exocentric video and render the resulting point cloud from the target camera. This render provides camera motion and coarse scene layout, but under large viewpoint changes it i...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-EgoWearGen: Egocentric Video Generation for Diverse Wearable Cameras from Third-Person Videos
-
-Egocentric video is valuable for training embodied agents, but collecting it at scale is expensive, and each recording is tied to a fixed camera placement.
-
-arXiv: https://arxiv.org/abs/2612.05088
-Project page: https://egoweargen.github.io/
-
-#egocentric #robotlearning
-```
-
-</details>
 
 ---
 
@@ -152,20 +46,20 @@ Code: https://github.com/SparshRastogi/RETAIN
 
 ---
 
-### [More Than One Way to Crack an Egg: Manner-Conditioned Egocentric Video Generation of Everyday Actions](https://arxiv.org/abs/2612.05906)
+### [RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos](https://arxiv.org/abs/2612.06297)
 
-**Authors:** Prajwal Gatti, Simon Jenni, Fabian Caba Heilbron, Dima Damen
+**Authors:** Mingfei Chen, Amrita Mazumdar, Elie Aljalbout, Alperen Degirmenci, Shengze Wang et al. (11 authors)
 
-**Published:** 2026-12-03 | **Categories:** cs.CV | **Relevance:** ★★★☆☆
+**Published:** 2026-12-03 | **Categories:** cs.RO, cs.AI, cs.CV | **Relevance:** ★★★☆☆
 
-**Why surfaced:** "egocentric video" in title; project page; posted in last 2 days
+**Why surfaced:** "egocentric human" in title; 2 distinct keyword hits; project page
 
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.05906) | [PDF](https://arxiv.org/pdf/2612.05906) | [Project Page](https://prajwalgatti.github.io/manners/)
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.06297) | [PDF](https://arxiv.org/pdf/2612.06297) | [Project Page](https://research.nvidia.com/labs/amri/projects/RoboLINE)
 
 <details>
 <summary>Abstract</summary>
 
-Two people rarely perform the same action the same way. One may use a different grasp, hand, tool, or speed, yet reach the same outcome. We call these different ways of performing an action 'manners'. In contrast, current video generators often default to a single common manner when generating daily actions. We introduce manner-conditioned generation, the task of envisaging an action in a desired manner within a given scene. As manners are often hard to describe but easy to demonstrate, we specify each with a few reference videos showing it. To obtain these examples, we automatically discover...
+For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people during an ongoing task. While existing works study social navigation or conversational interaction in isolation, we address both together and formulate this fundamental capability as interaction-aware navigation, pursuing a destination while orienting toward live speakers within a natural reaction window even when the speaker is independent of the destination. We present RoboLINE, th...
 
 </details>
 
@@ -173,12 +67,12 @@ Two people rarely perform the same action the same way. One may use a different 
 <summary>Share</summary>
 
 ```
-More Than One Way to Crack an Egg: Manner-Conditioned Egocentric Video Generation of Everyday Actions
+RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos
 
-Two people rarely perform the same action the same way.
+For general-purpose and humanoid robots to be useful in human-centric worlds (e.g., homes, clinics, and offices), they must be able to navigate safely in dynamic, multi-person environments and interact with people dur...
 
-arXiv: https://arxiv.org/abs/2612.05906
-Project page: https://prajwalgatti.github.io/manners/
+arXiv: https://arxiv.org/abs/2612.06297
+Project page: https://research.nvidia.com/labs/amri/projects/RoboLINE
 
 #egocentric #robotlearning
 ```
@@ -187,20 +81,20 @@ Project page: https://prajwalgatti.github.io/manners/
 
 ---
 
-### [Did It Actually Happen? Benchmarking Hallucinations in Instruction-Guided Procedural Video Understanding](https://arxiv.org/abs/2612.04816)
+### [Ego Hands' Last Exam](https://arxiv.org/abs/2612.05796)
 
-**Authors:** Zhihang Chen, Di Wen, Wenhao Guo, Haiwen Sun, Fei Teng et al. (16 authors)
+**Authors:** Hui En Pang, Fangzhou Hong, Hanfei Zhao, Xinhao Ji, Tianqi Liu et al. (10 authors)
 
-**Published:** 2026-12-03 | **Categories:** cs.CV, cs.AI, cs.RO | **Relevance:** ★★★☆☆
+**Published:** 2026-12-03 | **Categories:** cs.CV | **Relevance:** ★★★☆☆
 
-**Why surfaced:** "egocentric video" in abstract; code repo; posted in last 2 days
+**Why surfaced:** "egocentric video" in abstract; project page; code repo
 
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.04816) | [PDF](https://arxiv.org/pdf/2612.04816) | [Code](https://github.com/chen-psi/EgoProof)
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.05796) | [PDF](https://arxiv.org/pdf/2612.05796) | [Project Page](https://ropedia.github.io/EHLE) | [Code](https://github.com/Ropedia/EHLE)
 
 <details>
 <summary>Abstract</summary>
 
-Multimodal large language models (MLLMs) are increasingly used to understand procedural activities from egocentric videos, often with the help of textual instructions. However, textual instructions may differ from what actually happens in the video, leading models to make claims that are not supported by visual evidence. Moreover, a correct final answer does not necessarily mean that the model has correctly understood the underlying actions. In this paper, we introduce EgoProof, a benchmark designed to investigate these failures in procedural video understanding. EgoProof contains 5,010 multip...
+Hand pose annotations are increasingly generated at scale for egocentric video datasets, yet their quality remains difficult to compare. Whole-video averages can obscure failures in challenging moments, while evaluations using ground-truth hand boxes bypass detection errors. We introduce Ego Hands' Last Exam (EHLE), a benchmark of 3,600 five-second stereo clips spanning 13 hard conditions, with clean and randomly sampled clips for comparison. Reference labels are established through human review and correction of model proposals in both views, with adjudication of disputed left-view hand label...
 
 </details>
 
@@ -208,12 +102,48 @@ Multimodal large language models (MLLMs) are increasingly used to understand pro
 <summary>Share</summary>
 
 ```
-Did It Actually Happen? Benchmarking Hallucinations in Instruction-Guided Procedural Video Understanding
+Ego Hands' Last Exam
 
-Multimodal large language models (MLLMs) are increasingly used to understand procedural activities from egocentric videos, often with the help of textual instructions.
+Hand pose annotations are increasingly generated at scale for egocentric video datasets, yet their quality remains difficult to compare.
 
-arXiv: https://arxiv.org/abs/2612.04816
-Code: https://github.com/chen-psi/EgoProof
+arXiv: https://arxiv.org/abs/2612.05796
+Project page: https://ropedia.github.io/EHLE
+Code: https://github.com/Ropedia/EHLE
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [EgoWearGen: Egocentric Video Generation for Diverse Wearable Cameras from Third-Person Videos](https://arxiv.org/abs/2612.05088)
+
+**Authors:** Gen Li, Jian Wang, Chengan He, Taein Kwon, Federica Bogo et al. (7 authors)
+
+**Published:** 2026-12-03 | **Categories:** cs.CV, cs.AI | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "egocentric video" in title; 2 distinct keyword hits; project page
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.05088) | [PDF](https://arxiv.org/pdf/2612.05088) | [Project Page](https://egoweargen.github.io/)
+
+<details>
+<summary>Abstract</summary>
+
+Egocentric video is valuable for training embodied agents, but collecting it at scale is expensive, and each recording is tied to a fixed camera placement. We present EgoWearGen, a framework that converts third-person videos into egocentric videos conditioned on explicit target camera poses, and we demonstrate it on six wearable camera placements across the head, face, chest, and wrists. We first estimate depth from the exocentric video and render the resulting point cloud from the target camera. This render provides camera motion and coarse scene layout, but under large viewpoint changes it i...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+EgoWearGen: Egocentric Video Generation for Diverse Wearable Cameras from Third-Person Videos
+
+Egocentric video is valuable for training embodied agents, but collecting it at scale is expensive, and each recording is tied to a fixed camera placement.
+
+arXiv: https://arxiv.org/abs/2612.05088
+Project page: https://egoweargen.github.io/
 
 #egocentric #robotlearning
 ```
@@ -294,20 +224,20 @@ Project page: https://orangerangeangenge.github.io/Demo2Skill/
 
 ---
 
-### [SayCan+: Equip Your Buddy Assistant with Human Commonsense and Social Knowledge](https://arxiv.org/abs/2612.05391)
+### [More Than One Way to Crack an Egg: Manner-Conditioned Egocentric Video Generation of Everyday Actions](https://arxiv.org/abs/2612.05906)
 
-**Authors:** Zhiming Zhang, Juntao Liang, Wei Chen, Yuhe Tian, Junbin Xiao
+**Authors:** Prajwal Gatti, Simon Jenni, Fabian Caba Heilbron, Dima Damen
 
 **Published:** 2026-12-03 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "egocentric video" in abstract; code repo; posted in last 2 days
+**Why surfaced:** "egocentric video" in title; project page
 
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.05391) | [PDF](https://arxiv.org/pdf/2612.05391) | [Code](https://github.com/Gaoxing-art/SayCan-Plus-Release)
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.05906) | [PDF](https://arxiv.org/pdf/2612.05906) | [Project Page](https://prajwalgatti.github.io/manners/)
 
 <details>
 <summary>Abstract</summary>
 
-Multimodal large language models hold the promise of becoming everyday companions that help people act in the physical world. Fulfilling this promise requires human commonsense and social knowledge: an object that fits a need may still require preparation, be occupied by someone else, or no longer be available. Such judgments depend on both the present scene and what happened before. We introduce IntentVideo, a human-annotated benchmark for state-aware visual intention grounding, comprising 3,916 queries across 832 egocentric video tasks. Models must interpret implicit intentions, assess wheth...
+Two people rarely perform the same action the same way. One may use a different grasp, hand, tool, or speed, yet reach the same outcome. We call these different ways of performing an action 'manners'. In contrast, current video generators often default to a single common manner when generating daily actions. We introduce manner-conditioned generation, the task of envisaging an action in a desired manner within a given scene. As manners are often hard to describe but easy to demonstrate, we specify each with a few reference videos showing it. To obtain these examples, we automatically discover...
 
 </details>
 
@@ -315,12 +245,12 @@ Multimodal large language models hold the promise of becoming everyday companion
 <summary>Share</summary>
 
 ```
-SayCan+: Equip Your Buddy Assistant with Human Commonsense and Social Knowledge
+More Than One Way to Crack an Egg: Manner-Conditioned Egocentric Video Generation of Everyday Actions
 
-Multimodal large language models hold the promise of becoming everyday companions that help people act in the physical world.
+Two people rarely perform the same action the same way.
 
-arXiv: https://arxiv.org/abs/2612.05391
-Code: https://github.com/Gaoxing-art/SayCan-Plus-Release
+arXiv: https://arxiv.org/abs/2612.05906
+Project page: https://prajwalgatti.github.io/manners/
 
 #egocentric #robotlearning
 ```
@@ -399,20 +329,20 @@ Project page: https://dinnno.github.io/catch
 
 ---
 
-### [EgoM3: Multi-View Multi-Human Mesh Reconstruction from Egocentric Videos](https://arxiv.org/abs/2611.38950)
+### [Did It Actually Happen? Benchmarking Hallucinations in Instruction-Guided Procedural Video Understanding](https://arxiv.org/abs/2612.04816)
 
-**Authors:** Yamato Hokari, Zhifan Zhu, Ryosuke Hori, Hiroyuki Deguchi, Hideo Saito
+**Authors:** Zhihang Chen, Di Wen, Wenhao Guo, Haiwen Sun, Fei Teng et al. (16 authors)
 
-**Published:** 2026-11-28 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-03 | **Categories:** cs.CV, cs.AI, cs.RO | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "egocentric video" in title; project page
+**Why surfaced:** "egocentric video" in abstract; code repo
 
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.38950) | [PDF](https://arxiv.org/pdf/2611.38950) | [Project Page](https://shigurex.github.io/egom3)
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.04816) | [PDF](https://arxiv.org/pdf/2612.04816) | [Code](https://github.com/chen-psi/EgoProof)
 
 <details>
 <summary>Abstract</summary>
 
-We address the problem of reconstructing a group of people using only egocentric videos, without any stationary or third-person cameras. Several participants wear egocentric cameras and perform a group activity while moving freely. The participants cannot see their own bodies, but can see the others, and we aim to reconstruct the body meshes of all participants in a shared coordinate system. This setting is challenging because the cameras are constantly moving, the same person must be matched across views, and participants may temporarily go out of view. We address these challenges by proposin...
+Multimodal large language models (MLLMs) are increasingly used to understand procedural activities from egocentric videos, often with the help of textual instructions. However, textual instructions may differ from what actually happens in the video, leading models to make claims that are not supported by visual evidence. Moreover, a correct final answer does not necessarily mean that the model has correctly understood the underlying actions. In this paper, we introduce EgoProof, a benchmark designed to investigate these failures in procedural video understanding. EgoProof contains 5,010 multip...
 
 </details>
 
@@ -420,12 +350,12 @@ We address the problem of reconstructing a group of people using only egocentric
 <summary>Share</summary>
 
 ```
-EgoM3: Multi-View Multi-Human Mesh Reconstruction from Egocentric Videos
+Did It Actually Happen? Benchmarking Hallucinations in Instruction-Guided Procedural Video Understanding
 
-We address the problem of reconstructing a group of people using only egocentric videos, without any stationary or third-person cameras.
+Multimodal large language models (MLLMs) are increasingly used to understand procedural activities from egocentric videos, often with the help of textual instructions.
 
-arXiv: https://arxiv.org/abs/2611.38950
-Project page: https://shigurex.github.io/egom3
+arXiv: https://arxiv.org/abs/2612.04816
+Code: https://github.com/chen-psi/EgoProof
 
 #egocentric #robotlearning
 ```
@@ -540,20 +470,20 @@ Project page: http://e2ewam.github.io
 
 ---
 
-### [REMAIN: Remembering Past the Context in Streaming Egocentric Video](https://arxiv.org/abs/2612.05562)
+### [SayCan+: Equip Your Buddy Assistant with Human Commonsense and Social Knowledge](https://arxiv.org/abs/2612.05391)
 
-**Authors:** An-Kai Chen, Yi-Chun Chang, Cheng-Han Chiang, Chi-Wei Lee, Wingwa Fu et al. (7 authors)
+**Authors:** Zhiming Zhang, Juntao Liang, Wei Chen, Yuhe Tian, Junbin Xiao
 
-**Published:** 2026-12-03 | **Categories:** eess.IV, cs.CV, cs.IR | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-03 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "egocentric video" in title; posted in last 2 days
+**Why surfaced:** "egocentric video" in abstract; code repo
 
-**Links:** [arXiv](https://arxiv.org/abs/2612.05562) | [PDF](https://arxiv.org/pdf/2612.05562)
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.05391) | [PDF](https://arxiv.org/pdf/2612.05391) | [Code](https://github.com/Gaoxing-art/SayCan-Plus-Release)
 
 <details>
 <summary>Abstract</summary>
 
-Streaming video understanding faces a fundamental trade-off between memory efficiency and long-horizon retention. Existing streaming models discard or compress distant history, losing context from hours earlier, whereas long-video memory systems preserve it by captioning every clip with a generative model regardless of query demand. We introduce REMAIN, which pairs a local streaming window with a caption-free long-term memory. Instead of captions, REMAIN indexes past clips by two complementary keys, speech and frames, and reads the retrieved clips with the current window in one model call. By...
+Multimodal large language models hold the promise of becoming everyday companions that help people act in the physical world. Fulfilling this promise requires human commonsense and social knowledge: an object that fits a need may still require preparation, be occupied by someone else, or no longer be available. Such judgments depend on both the present scene and what happened before. We introduce IntentVideo, a human-annotated benchmark for state-aware visual intention grounding, comprising 3,916 queries across 832 egocentric video tasks. Models must interpret implicit intentions, assess wheth...
 
 </details>
 
@@ -561,11 +491,12 @@ Streaming video understanding faces a fundamental trade-off between memory effic
 <summary>Share</summary>
 
 ```
-REMAIN: Remembering Past the Context in Streaming Egocentric Video
+SayCan+: Equip Your Buddy Assistant with Human Commonsense and Social Knowledge
 
-Streaming video understanding faces a fundamental trade-off between memory efficiency and long-horizon retention.
+Multimodal large language models hold the promise of becoming everyday companions that help people act in the physical world.
 
-arXiv: https://arxiv.org/abs/2612.05562
+arXiv: https://arxiv.org/abs/2612.05391
+Code: https://github.com/Gaoxing-art/SayCan-Plus-Release
 
 #egocentric #robotlearning
 ```
@@ -679,20 +610,20 @@ Project page: https://dynamics-claw.pages.dev/
 
 ---
 
-### [Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation](https://arxiv.org/abs/2612.05977)
+### [REMAIN: Remembering Past the Context in Streaming Egocentric Video](https://arxiv.org/abs/2612.05562)
 
-**Authors:** Yingnan Guo, Jintao Kong, Zedong Chu, Minghua Luo, Zhicheng Liu et al. (10 authors)
+**Authors:** An-Kai Chen, Yi-Chun Chang, Cheng-Han Chiang, Chi-Wei Lee, Wingwa Fu et al. (7 authors)
 
-**Published:** 2026-12-03 | **Categories:** cs.CV, cs.RO | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-03 | **Categories:** eess.IV, cs.CV, cs.IR | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "egocentric video" in abstract; posted in last 2 days
+**Why surfaced:** "egocentric video" in title
 
-**Links:** [arXiv](https://arxiv.org/abs/2612.05977) | [PDF](https://arxiv.org/pdf/2612.05977)
+**Links:** [arXiv](https://arxiv.org/abs/2612.05562) | [PDF](https://arxiv.org/pdf/2612.05562)
 
 <details>
 <summary>Abstract</summary>
 
-World action models (WAMs) jointly generate future observations and actions, yet individually plausible outputs may not describe the same physical transition. Existing consistency objectives mainly compare predicted transitions with externally specified or executed actions, leaving mismatches within freely generated visual--action pairs without a direct training objective. We call this the Visual--Action Consistency Gap (VACG) and introduce NaviX-WAM, a navigation WAM that learns within-sample consistency during pre-training and reinforcement-learning post-training. NaviX-WAM represents visual...
+Streaming video understanding faces a fundamental trade-off between memory efficiency and long-horizon retention. Existing streaming models discard or compress distant history, losing context from hours earlier, whereas long-video memory systems preserve it by captioning every clip with a generative model regardless of query demand. We introduce REMAIN, which pairs a local streaming window with a caption-free long-term memory. Instead of captions, REMAIN indexes past clips by two complementary keys, speech and frames, and reads the retrieved clips with the current window in one model call. By...
 
 </details>
 
@@ -700,79 +631,11 @@ World action models (WAMs) jointly generate future observations and actions, yet
 <summary>Share</summary>
 
 ```
-Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation
+REMAIN: Remembering Past the Context in Streaming Egocentric Video
 
-World action models (WAMs) jointly generate future observations and actions, yet individually plausible outputs may not describe the same physical transition.
+Streaming video understanding faces a fundamental trade-off between memory efficiency and long-horizon retention.
 
-arXiv: https://arxiv.org/abs/2612.05977
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [TachinPose-VET: Egocentric 3D Hand Tracking with Vision, Electromagnetic, and Tactile Sensing](https://arxiv.org/abs/2612.04906)
-
-**Authors:** Baojun Guo, Yingtian Xu, Yi Liu, Liangsong Lu, Qing Zhu et al. (9 authors)
-
-**Published:** 2026-12-03 | **Categories:** cs.CV, cs.RO | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "egocentric data" in abstract; posted in last 2 days
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.04906) | [PDF](https://arxiv.org/pdf/2612.04906)
-
-<details>
-<summary>Abstract</summary>
-
-Egocentric (EGO) data play a critical role in training robot foundation models. High-quality egocentric data for embodied foundation models can be substantially more useful when paired with accurate hand pose and contact information; such information is currently acquired primarily using sensing gloves. However, sensing gloves alter the visual appearance of the hand, degrading the performance of hand trackers designed for bare hands and thereby reducing hand-tracking accuracy. We present TachinPose-VET, an egocentric 3D hand tracking framework that fuses stereo vision with wrist-local electrom...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-TachinPose-VET: Egocentric 3D Hand Tracking with Vision, Electromagnetic, and Tactile Sensing
-
-Egocentric (EGO) data play a critical role in training robot foundation models.
-
-arXiv: https://arxiv.org/abs/2612.04906
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [Clay4D: A Video Dataset of Whole-Body and Hand Interactions with Deforming Clay](https://arxiv.org/abs/2612.06274)
-
-**Authors:** Zhewen Zheng, Simon Minami, Jyun-Ting Song, Nicolás Ugrinovic, Dina El-Zanfaly et al. (7 authors)
-
-**Published:** 2026-12-03 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "Ego-Exo" in abstract; posted in last 2 days
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.06274) | [PDF](https://arxiv.org/pdf/2612.06274)
-
-<details>
-<summary>Abstract</summary>
-
-Reconstructing pottery making requires tracking the potter's whole-body and hand movements alongside the changing shape of the clay. This is challenging because the hands occlude the very regions of clay being deformed, while the clay's continuous deformation makes it difficult to attach markers that remain fixed relative to the material without interfering with the shaping process. Developing and evaluating reconstruction methods therefore requires data that jointly capture body motion, detailed hand movements, and evolving clay geometry, which no existing dataset provides. To address this ga...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Clay4D: A Video Dataset of Whole-Body and Hand Interactions with Deforming Clay
-
-Reconstructing pottery making requires tracking the potter's whole-body and hand movements alongside the changing shape of the clay.
-
-arXiv: https://arxiv.org/abs/2612.06274
+arXiv: https://arxiv.org/abs/2612.05562
 
 #egocentric #robotlearning
 ```
@@ -951,20 +814,20 @@ arXiv: https://arxiv.org/abs/2611.40737
 
 ---
 
-### [MultiControl: A Geometry-Aware Multi-Agent Egocentric Video World Model with 3D Full-Body Pose Control](https://arxiv.org/abs/2611.38893)
+### [Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation](https://arxiv.org/abs/2612.05977)
 
-**Authors:** Sina Mokhtarzadeh Azar, Enrico Pallotta, Sina Raoufi, Lars Doorenbos, Serdar Ozsoy et al. (7 authors)
+**Authors:** Yingnan Guo, Jintao Kong, Zedong Chu, Minghua Luo, Zhicheng Liu et al. (10 authors)
 
-**Published:** 2026-11-28 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-03 | **Categories:** cs.CV, cs.RO | **Relevance:** ★☆☆☆☆
 
-**Why surfaced:** "egocentric video" in title
+**Why surfaced:** "egocentric video" in abstract
 
-**Links:** [arXiv](https://arxiv.org/abs/2611.38893) | [PDF](https://arxiv.org/pdf/2611.38893)
+**Links:** [arXiv](https://arxiv.org/abs/2612.05977) | [PDF](https://arxiv.org/pdf/2612.05977)
 
 <details>
 <summary>Abstract</summary>
 
-Video world models are capable of generating and exploring new worlds mostly through the perspective of a single agent. These isolated worlds do not take into account the other agents that may share the same world and interact with it and with one another. We introduce MultiControl, the first multi-agent egocentric video world model with 3D full-body pose control, as a step toward shared worlds where people can act and interact. To keep the views of agents mutually consistent, we introduce cross-view attention blocks with URoPE as the geometric positional embedding. We also propose Body-Ray, a...
+World action models (WAMs) jointly generate future observations and actions, yet individually plausible outputs may not describe the same physical transition. Existing consistency objectives mainly compare predicted transitions with externally specified or executed actions, leaving mismatches within freely generated visual--action pairs without a direct training objective. We call this the Visual--Action Consistency Gap (VACG) and introduce NaviX-WAM, a navigation WAM that learns within-sample consistency during pre-training and reinforcement-learning post-training. NaviX-WAM represents visual...
 
 </details>
 
@@ -972,11 +835,45 @@ Video world models are capable of generating and exploring new worlds mostly thr
 <summary>Share</summary>
 
 ```
-MultiControl: A Geometry-Aware Multi-Agent Egocentric Video World Model with 3D Full-Body Pose Control
+Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation
 
-Video world models are capable of generating and exploring new worlds mostly through the perspective of a single agent.
+World action models (WAMs) jointly generate future observations and actions, yet individually plausible outputs may not describe the same physical transition.
 
-arXiv: https://arxiv.org/abs/2611.38893
+arXiv: https://arxiv.org/abs/2612.05977
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [TachinPose-VET: Egocentric 3D Hand Tracking with Vision, Electromagnetic, and Tactile Sensing](https://arxiv.org/abs/2612.04906)
+
+**Authors:** Baojun Guo, Yingtian Xu, Yi Liu, Liangsong Lu, Qing Zhu et al. (9 authors)
+
+**Published:** 2026-12-03 | **Categories:** cs.CV, cs.RO | **Relevance:** ★☆☆☆☆
+
+**Why surfaced:** "egocentric data" in abstract
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.04906) | [PDF](https://arxiv.org/pdf/2612.04906)
+
+<details>
+<summary>Abstract</summary>
+
+Egocentric (EGO) data play a critical role in training robot foundation models. High-quality egocentric data for embodied foundation models can be substantially more useful when paired with accurate hand pose and contact information; such information is currently acquired primarily using sensing gloves. However, sensing gloves alter the visual appearance of the hand, degrading the performance of hand trackers designed for bare hands and thereby reducing hand-tracking accuracy. We present TachinPose-VET, an egocentric 3D hand tracking framework that fuses stereo vision with wrist-local electrom...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+TachinPose-VET: Egocentric 3D Hand Tracking with Vision, Electromagnetic, and Tactile Sensing
+
+Egocentric (EGO) data play a critical role in training robot foundation models.
+
+arXiv: https://arxiv.org/abs/2612.04906
 
 #egocentric #robotlearning
 ```
@@ -1113,6 +1010,40 @@ Gravis: Embodied-Native Pretraining for Generalizable World Action Models
 Building embodied-native foundation models requires learning both physical dynamics and executable behavior.
 
 arXiv: https://arxiv.org/abs/2611.40617
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [Clay4D: A Video Dataset of Whole-Body and Hand Interactions with Deforming Clay](https://arxiv.org/abs/2612.06274)
+
+**Authors:** Zhewen Zheng, Simon Minami, Jyun-Ting Song, Nicolás Ugrinovic, Dina El-Zanfaly et al. (7 authors)
+
+**Published:** 2026-12-03 | **Categories:** cs.CV | **Relevance:** ★☆☆☆☆
+
+**Why surfaced:** "Ego-Exo" in abstract
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.06274) | [PDF](https://arxiv.org/pdf/2612.06274)
+
+<details>
+<summary>Abstract</summary>
+
+Reconstructing pottery making requires tracking the potter's whole-body and hand movements alongside the changing shape of the clay. This is challenging because the hands occlude the very regions of clay being deformed, while the clay's continuous deformation makes it difficult to attach markers that remain fixed relative to the material without interfering with the shaping process. Developing and evaluating reconstruction methods therefore requires data that jointly capture body motion, detailed hand movements, and evolving clay geometry, which no existing dataset provides. To address this ga...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Clay4D: A Video Dataset of Whole-Body and Hand Interactions with Deforming Clay
+
+Reconstructing pottery making requires tracking the potter's whole-body and hand movements alongside the changing shape of the clay.
+
+arXiv: https://arxiv.org/abs/2612.06274
 
 #egocentric #robotlearning
 ```
