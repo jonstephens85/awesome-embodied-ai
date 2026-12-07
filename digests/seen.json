@@ -16628,5 +16628,97 @@
     "topics": [
       "vla"
     ]
+  },
+  "2612.06431": {
+    "first_seen": "2026-12-07",
+    "title": "$Ψ_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation",
+    "topics": [
+      "vla",
+      "world_models"
+    ]
+  },
+  "2612.06518": {
+    "first_seen": "2026-12-07",
+    "title": "Beyond Visual Saliency: Physical Consistency-Guided Token Compression for Robust Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.06567": {
+    "first_seen": "2026-12-07",
+    "title": "SirenScene: Evaluating Video World Models in Emergency-Vehicle Scenarios",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.06637": {
+    "first_seen": "2026-12-07",
+    "title": "Efficient Latent Planning with Pretrained Encoders",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.06735": {
+    "first_seen": "2026-12-07",
+    "title": "World Model Predictive Safety Filtering",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.06747": {
+    "first_seen": "2026-12-07",
+    "title": "DrillMem: Progressive Retrieval over Hierarchical Memory for Long-Horizon Robotic Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.06802": {
+    "first_seen": "2026-12-07",
+    "title": "GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.06836": {
+    "first_seen": "2026-12-07",
+    "title": "$Φ$-WAM: A Latent World Action Model Conditioned on Control-Relevant Transitions for Vision-Language Manipulation",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.06840": {
+    "first_seen": "2026-12-07",
+    "title": "Learning Persistent-State World Models from Video",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.06850": {
+    "first_seen": "2026-12-07",
+    "title": "CoRGI: Collision-Aware VLA Replanning via Adaptive Guidance and Tail-to-Latent Initialization",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.06860": {
+    "first_seen": "2026-12-07",
+    "title": "SpecMotion: Toward Open-Ended Robot Motion Control",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.06901": {
+    "first_seen": "2026-12-07",
+    "title": "Clutch: Reasoning by Consequence with Selective Chain-of-Thought for Driving VLAs",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.06903": {
+    "first_seen": "2026-12-07",
+    "title": "PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution",
+    "topics": [
+      "world_models"
+    ]
   }
 }

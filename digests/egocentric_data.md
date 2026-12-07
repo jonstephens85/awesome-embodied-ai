@@ -2,9 +2,9 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-12-06 22:38 UTC
+**Last updated:** 2026-12-07 02:56 UTC
 
-**Papers shown:** 35 (relevance ≥ 2, last 7 days)
+**Papers shown:** 34 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
 
@@ -187,43 +187,6 @@ Project page: https://chloeqxq.github.io/egoco/
 
 ---
 
-### [Demo2Skill: Equipping Robo-Use Agents with Dexterous Skills through Demonstration and Simulation](https://arxiv.org/abs/2611.39453)
-
-**Authors:** Zijian Xiao, Jinkun Hao, Yibin Liu, Zipeng Ye, Zilin Zhou et al. (8 authors)
-
-**Published:** 2026-11-29 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "egocentric human" in abstract; 2 distinct keyword hits; project page
-
-**Also relevant to:** Vision-Language-Action Models
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2611.39453) | [PDF](https://arxiv.org/pdf/2611.39453) | [Project Page](https://orangerangeangenge.github.io/Demo2Skill/)
-
-<details>
-<summary>Abstract</summary>
-
-Robo-use agents can accumulate reusable skills, but learning dexterous manipulation from scratch is costly. Egocentric human videos offer interaction priors whose transfer requires interactive scene reconstruction and cross-embodiment motion adaptation. We present Demo2Skill, a Real-to-sim-to-real framework that converts demonstrations into executable trajectories and callable skills. Agentic code-based Real2Sim grounds a parameterized scene in video, then refines its geometry and dynamics through multi-view comparison and MuJoCo tests, retaining verified modeling procedures. Agent-driven dext...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Demo2Skill: Equipping Robo-Use Agents with Dexterous Skills through Demonstration and Simulation
-
-Robo-use agents can accumulate reusable skills, but learning dexterous manipulation from scratch is costly.
-
-arXiv: https://arxiv.org/abs/2611.39453
-Project page: https://orangerangeangenge.github.io/Demo2Skill/
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
 ### [More Than One Way to Crack an Egg: Manner-Conditioned Egocentric Video Generation of Everyday Actions](https://arxiv.org/abs/2612.05906)
 
 **Authors:** Prajwal Gatti, Simon Jenni, Fabian Caba Heilbron, Dima Damen
@@ -333,7 +296,7 @@ Project page: https://dinnno.github.io/catch
 
 **Authors:** Zhihang Chen, Di Wen, Wenhao Guo, Haiwen Sun, Fei Teng et al. (16 authors)
 
-**Published:** 2026-12-03 | **Categories:** cs.CV, cs.AI, cs.RO | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-03 (updated 2026-12-04) | **Categories:** cs.CV, cs.AI, cs.RO | **Relevance:** ★★☆☆☆
 
 **Why surfaced:** "egocentric video" in abstract; code repo
 
