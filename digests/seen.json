@@ -17292,5 +17292,310 @@
     "topics": [
       "vla"
     ]
+  },
+  "2612.09871": {
+    "first_seen": "2026-12-08",
+    "title": "Adaptive Residual Transport for Counterfactual World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.09895": {
+    "first_seen": "2026-12-08",
+    "title": "Ego2Multi: Zero-Shot Transfer from Human Egocentric Demonstrations to Multi-View Robot Manipulation",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.09925": {
+    "first_seen": "2026-12-08",
+    "title": "ConAct: Contact as Action for Multi-Fingered Robot Hand Policies from Human Videos",
+    "topics": [
+      "egocentric_data",
+      "vla"
+    ]
+  },
+  "2612.09957": {
+    "first_seen": "2026-12-08",
+    "title": "Control-centric Representation Learning using Action-free Datasets with Distinct Policies",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.09961": {
+    "first_seen": "2026-12-08",
+    "title": "Between Policy and Controller: Post-Training Position Correction for a Frozen VLA",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.09980": {
+    "first_seen": "2026-12-08",
+    "title": "RoboShadow: Benchmarking Bimanual Manipulation Policies in the Simulated Shadow of a Real Workbench",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.10018": {
+    "first_seen": "2026-12-08",
+    "title": "EgoWAVE: Eye and Head Motion Decide When and Where to Encode for Efficient Egocentric Video Understanding on AR Glasses",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.10030": {
+    "first_seen": "2026-12-08",
+    "title": "NeuroSafeNav: Scene-Adaptive Neuro-Symbolic Navigation with Cascade Caching and Spatial Memory",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.10080": {
+    "first_seen": "2026-12-08",
+    "title": "PhysicalHarm: Safety Testing of Foundation Models for Robotics",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.10177": {
+    "first_seen": "2026-12-08",
+    "title": "SealWM: Structured Visual World Model for Reinforcement Learning",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.10183": {
+    "first_seen": "2026-12-08",
+    "title": "Evaluating Physics Evolution Ability of World Models: Benchmark, Criteria, and Rectification",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.10187": {
+    "first_seen": "2026-12-08",
+    "title": "Acting Without Knowing: Multimodal Models Do Not Yet Understand the Consequences of Their Actions",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.10228": {
+    "first_seen": "2026-12-08",
+    "title": "Game Agents Are Zero-Shot Robot Agents: Gamified Embodiment Alignment for Contact-Rich Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.10240": {
+    "first_seen": "2026-12-08",
+    "title": "Sisyphus Never Stops: Task-Agnostic Object Reset Toward Unattended Real-Robot Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.10297": {
+    "first_seen": "2026-12-08",
+    "title": "WorldBind: Binding Intent and Consequence for Vision-Language-Action Policies",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.10306": {
+    "first_seen": "2026-12-08",
+    "title": "Compositional Scene-Task Transfer for Multi-Task Multi-Scene Robot Learning",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.10315": {
+    "first_seen": "2026-12-08",
+    "title": "Behavior-Aligned Embodied Visual Restoration for Vision-Language-Action Models in Smoke-Obscured Environments",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.10326": {
+    "first_seen": "2026-12-08",
+    "title": "From Editable Task Rules to Robot Videos: A Spatiotemporal Code World Model",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.10340": {
+    "first_seen": "2026-12-08",
+    "title": "Bridge-WAM: Bridging Predictive World Modeling and One-Step Vision-Language-Action Control",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.10381": {
+    "first_seen": "2026-12-08",
+    "title": "VM-VLA: Viewpoint-Robust Monocular Vision-Language-Action Model via Multi-View Representation Learning",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.10401": {
+    "first_seen": "2026-12-08",
+    "title": "KPE-AC: Kinetic Path Energy for Adaptive Chunking in Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.10434": {
+    "first_seen": "2026-12-08",
+    "title": "End-Edge-Cloud Split Computing for LLMs, VLMs, VLAs, and Agentic AI: Systems, Orchestration, Challenges, and Emerging Directions",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.10458": {
+    "first_seen": "2026-12-08",
+    "title": "Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.10470": {
+    "first_seen": "2026-12-08",
+    "title": "RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.10500": {
+    "first_seen": "2026-12-08",
+    "title": "DiscoFlow: Disentangled Component Flow Matching with Relational Flow Alignment for Bimanual Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.10559": {
+    "first_seen": "2026-12-08",
+    "title": "LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.10702": {
+    "first_seen": "2026-12-08",
+    "title": "EMBODY: From Egocentric Human Demonstrations to Whole-Body Humanoid Loco-Manipulation",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.10741": {
+    "first_seen": "2026-12-08",
+    "title": "WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.10763": {
+    "first_seen": "2026-12-08",
+    "title": "Online Conformal Shielding: Safe Adaptation under Coupled Distribution Shifts",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.10827": {
+    "first_seen": "2026-12-08",
+    "title": "NFL-World: A Multimodal World Model for Understanding American Football Plays",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.10940": {
+    "first_seen": "2026-12-08",
+    "title": "OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.10944": {
+    "first_seen": "2026-12-08",
+    "title": "JAM: A Joint-Embedding Predictive Action Model for Visual Robot Control",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.11015": {
+    "first_seen": "2026-12-08",
+    "title": "W-MoE: Predictive World-Model-Grounded Routing for Residual Flow Skill Experts",
+    "topics": [
+      "vla",
+      "world_models"
+    ]
+  },
+  "2612.11069": {
+    "first_seen": "2026-12-08",
+    "title": "RoboWorld100: Learning and Evaluating Robot World Models from Diverse Play",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.11112": {
+    "first_seen": "2026-12-08",
+    "title": "ActionTTT: Geometry-Grounded Test-Time Training for Driving Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.11135": {
+    "first_seen": "2026-12-08",
+    "title": "AnyWM: One World Model Reads Any VLA's Trajectory to Anticipate Hidden Motion",
+    "topics": [
+      "vla",
+      "world_models"
+    ]
+  },
+  "2612.11222": {
+    "first_seen": "2026-12-08",
+    "title": "Seoul Drive Model: Turning Real-World Streets into Programmable Driving Worlds",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.11319": {
+    "first_seen": "2026-12-08",
+    "title": "VidPhysOracle: Benchmarking Video World Models Against Physically Grounded Futures",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.11367": {
+    "first_seen": "2026-12-08",
+    "title": "Realistic but Not Reactive? Decomposing How Learned World Models Predict the Effects of an Agent's Actions on Other Actors",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.11385": {
+    "first_seen": "2026-12-08",
+    "title": "From Hesitation to Decision: Guiding Robotic Actions through Introspective Attention Dynamics",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.11483": {
+    "first_seen": "2026-12-08",
+    "title": "Placing the Bottleneck: Spatial Latent Scene Representations for World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.11498": {
+    "first_seen": "2026-12-08",
+    "title": "Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.11564": {
+    "first_seen": "2026-12-08",
+    "title": "GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation",
+    "topics": [
+      "egocentric_data",
+      "vla"
+    ]
   }
 }

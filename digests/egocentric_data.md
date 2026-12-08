@@ -2,11 +2,82 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-12-08 04:48 UTC
+**Last updated:** 2026-12-08 07:20 UTC
 
-**Papers shown:** 36 (relevance ≥ 2, last 7 days)
+**Papers shown:** 41 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
+
+---
+
+### [Ego2Multi: Zero-Shot Transfer from Human Egocentric Demonstrations to Multi-View Robot Manipulation](https://arxiv.org/abs/2612.09895)
+
+**Authors:** Juyi Sheng, Jinquan Zhang, Lihao Lin, Yue Mo, Jinglei Liang et al. (8 authors)
+
+**Published:** 2026-12-06 | **Categories:** cs.RO | **Relevance:** ★★★★☆
+
+**Why surfaced:** "egocentric demonstration" in title; 3 distinct keyword hits; code repo; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.09895) | [PDF](https://arxiv.org/pdf/2612.09895) | [Code](https://github.com/LogSSim/Ego2Multi)
+
+<details>
+<summary>Abstract</summary>
+
+Single-camera egocentric human videos capture rich manipulation skills without robot hardware, yet policies deployed on a single static camera suffer from arm self-occlusion and depth ambiguity. Recording humans with calibrated external cameras resolves occlusion but sacrifices wearable portability. We present Ego2Multi, a robot-data-free framework that bridges single-view human capture and multi-view robot deployment via lightweight simulation replay. By anchoring 3D hand--object trajectories in a shared tabletop marker frame, Ego2Multi replays each demonstration in an agent-built MuJoCo scen...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Ego2Multi: Zero-Shot Transfer from Human Egocentric Demonstrations to Multi-View Robot Manipulation
+
+Single-camera egocentric human videos capture rich manipulation skills without robot hardware, yet policies deployed on a single static camera suffer from arm self-occlusion and depth ambiguity.
+
+arXiv: https://arxiv.org/abs/2612.09895
+Code: https://github.com/LogSSim/Ego2Multi
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention](https://arxiv.org/abs/2612.10741)
+
+**Authors:** Liang Heng, Boqian Li, Weiduo Yuan, Hongyi Jing, Songlin Wei et al. (13 authors)
+
+**Published:** 2026-12-07 | **Categories:** cs.RO | **Relevance:** ★★★★☆
+
+**Why surfaced:** "egocentric video" in abstract; project page; code repo; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.10741) | [PDF](https://arxiv.org/pdf/2612.10741) | [Project Page](https://yuewangwe.github.io/WE-Dream/) | [Code](https://github.com/YueWangWE/WE-Dream)
+
+<details>
+<summary>Abstract</summary>
+
+We introduce WE-Dream, a 16B-parameter humanoid world-action foundation model that transfers experience from up to 10k hours of human egocentric video to whole-body control through latent-action pretraining. We equip WE-Dream with routed attention to enable efficient action-only inference without generating future video. To evaluate both task acquisition and generalization, we introduce a room-scale real-robot benchmark built around nine long-horizon household tasks. We jointly post-train WE-Dream on these tasks to obtain a single generalist policy for Unitree G1, and evaluate its in-distribut...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention
+
+We introduce WE-Dream, a 16B-parameter humanoid world-action foundation model that transfers experience from up to 10k hours of human egocentric video to whole-body control through latent-action pretraining.
+
+arXiv: https://arxiv.org/abs/2612.10741
+Project page: https://yuewangwe.github.io/WE-Dream/
+Code: https://github.com/YueWangWE/WE-Dream
+
+#egocentric #robotlearning
+```
+
+</details>
 
 ---
 
@@ -179,6 +250,40 @@ Egocentric video is valuable for training embodied agents, but collecting it at 
 
 arXiv: https://arxiv.org/abs/2612.05088
 Project page: https://egoweargen.github.io/
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [EMBODY: From Egocentric Human Demonstrations to Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.10702)
+
+**Authors:** Ilyass Taouil, Jim Yun-Jin Li, Tuba Girgin, Angela Schoellig, Angela Dai et al. (6 authors)
+
+**Published:** 2026-12-07 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "egocentric human" in title; 2 distinct keyword hits; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.10702) | [PDF](https://arxiv.org/pdf/2612.10702)
+
+<details>
+<summary>Abstract</summary>
+
+Egocentric videos are a scalable source of everyday loco-manipulation demonstrations that anyone can record during daily life. Learning from them, however, requires reconstructing partially observed human-object interactions and adapting human motion to the robot's physical constraints. We present EMBODY, to our knowledge the first method to produce physically plausible, dexterous whole-body loco-manipulation of both rigid and articulated objects for a humanoid, learned from egocentric videos alone. From a single video, EMBODY reconstructs the person's motion, the objects, and their interactio...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+EMBODY: From Egocentric Human Demonstrations to Whole-Body Humanoid Loco-Manipulation
+
+Egocentric videos are a scalable source of everyday loco-manipulation demonstrations that anyone can record during daily life.
+
+arXiv: https://arxiv.org/abs/2612.10702
 
 #egocentric #robotlearning
 ```
@@ -434,6 +539,40 @@ Project page: https://jiayi-wu-leo.github.io/robotzero/
 
 ---
 
+### [EgoWAVE: Eye and Head Motion Decide When and Where to Encode for Efficient Egocentric Video Understanding on AR Glasses](https://arxiv.org/abs/2612.10018)
+
+**Authors:** Shubham Ojha, Satyapragnya Kar, Julia Gontijo Lopes, Xintong He, Sai Qian Zhang
+
+**Published:** 2026-12-06 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric video" in title; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.10018) | [PDF](https://arxiv.org/pdf/2612.10018)
+
+<details>
+<summary>Abstract</summary>
+
+AR glasses are emerging as always-on personal assistants that see the world from their wearer's eyes and answer questions about everyday life. Answering such questions requires a vision-language model (VLM) to reason over long egocentric videos, but encoding every frame at full resolution produces more visual tokens than an always-on headset can process within its memory, latency and power budget. Most existing methods compress visual tokens only after the vision encoder has processed every frame. As a result, an always-on AR headset still pays the full cost of encoding its video stream. To ad...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+EgoWAVE: Eye and Head Motion Decide When and Where to Encode for Efficient Egocentric Video Understanding on AR Glasses
+
+AR glasses are emerging as always-on personal assistants that see the world from their wearer's eyes and answer questions about everyday life.
+
+arXiv: https://arxiv.org/abs/2612.10018
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
 ### [EgoNavFlow: Generative Egocentric Forecasting for Indoor Wayfinding](https://arxiv.org/abs/2612.07645)
 
 **Authors:** Lin Che, Ming Yan, Elina Scheiring, Yiwei Wang, Konrad Schindler et al. (8 authors)
@@ -566,6 +705,40 @@ Agricultural decision making requires workers to combine fine-grained visual obs
 
 arXiv: https://arxiv.org/abs/2612.00853
 Project page: https://dahlian00.github.io/GROWPage/
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [Control-centric Representation Learning using Action-free Datasets with Distinct Policies](https://arxiv.org/abs/2612.09957)
+
+**Authors:** Max Rudolph, Rohan Patel, Alexander Levine, Peter Stone, Amy Zhang
+
+**Published:** 2026-12-06 | **Categories:** cs.LG | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric video" in abstract; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.09957) | [PDF](https://arxiv.org/pdf/2612.09957)
+
+<details>
+<summary>Abstract</summary>
+
+Action- and reward-free data are available in settings such as robot manipulation, video game play, and human egocentric recordings. Prior work uses these data to learn visual representations for downstream control with limited action-labeled data. However, time-correlated visual distractions can degrade the representations learned by these methods. Critically, in many common visual control tasks, a naive encoder cannot distinguish noise from controllable features, leading to poor generalization. In this work, we consider action-free trajectories grouped by known data-collection policy within...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Control-centric Representation Learning using Action-free Datasets with Distinct Policies
+
+Action- and reward-free data are available in settings such as robot manipulation, video game play, and human egocentric recordings.
+
+arXiv: https://arxiv.org/abs/2612.09957
 
 #egocentric #robotlearning
 ```
