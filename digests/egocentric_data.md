@@ -2,46 +2,11 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-12-08 07:20 UTC
+**Last updated:** 2026-12-09 01:40 UTC
 
-**Papers shown:** 41 (relevance ≥ 2, last 7 days)
+**Papers shown:** 34 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
-
----
-
-### [Ego2Multi: Zero-Shot Transfer from Human Egocentric Demonstrations to Multi-View Robot Manipulation](https://arxiv.org/abs/2612.09895)
-
-**Authors:** Juyi Sheng, Jinquan Zhang, Lihao Lin, Yue Mo, Jinglei Liang et al. (8 authors)
-
-**Published:** 2026-12-06 | **Categories:** cs.RO | **Relevance:** ★★★★☆
-
-**Why surfaced:** "egocentric demonstration" in title; 3 distinct keyword hits; code repo; posted in last 2 days
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.09895) | [PDF](https://arxiv.org/pdf/2612.09895) | [Code](https://github.com/LogSSim/Ego2Multi)
-
-<details>
-<summary>Abstract</summary>
-
-Single-camera egocentric human videos capture rich manipulation skills without robot hardware, yet policies deployed on a single static camera suffer from arm self-occlusion and depth ambiguity. Recording humans with calibrated external cameras resolves occlusion but sacrifices wearable portability. We present Ego2Multi, a robot-data-free framework that bridges single-view human capture and multi-view robot deployment via lightweight simulation replay. By anchoring 3D hand--object trajectories in a shared tabletop marker frame, Ego2Multi replays each demonstration in an agent-built MuJoCo scen...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Ego2Multi: Zero-Shot Transfer from Human Egocentric Demonstrations to Multi-View Robot Manipulation
-
-Single-camera egocentric human videos capture rich manipulation skills without robot hardware, yet policies deployed on a single static camera suffer from arm self-occlusion and depth ambiguity.
-
-arXiv: https://arxiv.org/abs/2612.09895
-Code: https://github.com/LogSSim/Ego2Multi
-
-#egocentric #robotlearning
-```
-
-</details>
 
 ---
 
@@ -81,20 +46,20 @@ Code: https://github.com/YueWangWE/WE-Dream
 
 ---
 
-### [RETAIN: Online Visual Query Localisation with Bounded Object-Level Memory](https://arxiv.org/abs/2612.00920)
+### [Ego2Multi: Zero-Shot Transfer from Human Egocentric Demonstrations to Multi-View Robot Manipulation](https://arxiv.org/abs/2612.09895)
 
-**Authors:** Sparsh Rastogi, Toan Nguyen, Chinmaya Panigrahy, Jatin Bedi, Flora D. Salim
+**Authors:** Juyi Sheng, Jinquan Zhang, Lihao Lin, Yue Mo, Jinglei Liang et al. (8 authors)
 
-**Published:** 2026-12-01 | **Categories:** cs.CV, cs.AI, cs.ET | **Relevance:** ★★★★☆
+**Published:** 2026-12-06 | **Categories:** cs.RO | **Relevance:** ★★★★☆
 
-**Why surfaced:** "egocentric video" in abstract; 2 distinct keyword hits; project page; code repo
+**Why surfaced:** "egocentric demonstration" in title; 3 distinct keyword hits; code repo
 
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.00920) | [PDF](https://arxiv.org/pdf/2612.00920) | [Project Page](https://sparshrastogi.github.io/RETAIN) | [Code](https://github.com/SparshRastogi/RETAIN)
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.09895) | [PDF](https://arxiv.org/pdf/2612.09895) | [Code](https://github.com/LogSSim/Ego2Multi)
 
 <details>
 <summary>Abstract</summary>
 
-With the growing adoption of smart glasses, wearable cameras and embodied agents such as autonomous robots, an increasing amount of egocentric video is becoming available, powering applications such as lost-object retrieval, personalised assistance and robot navigation. Many of these applications rely on visual query localisation (VQL), which involves localising the most recent occurrence of a given object in previously observed video. However, existing VQL methods mostly operate offline, storing the entire recording and searching it for every query, which causes storage and latency to grow wi...
+Single-camera egocentric human videos capture rich manipulation skills without robot hardware, yet policies deployed on a single static camera suffer from arm self-occlusion and depth ambiguity. Recording humans with calibrated external cameras resolves occlusion but sacrifices wearable portability. We present Ego2Multi, a robot-data-free framework that bridges single-view human capture and multi-view robot deployment via lightweight simulation replay. By anchoring 3D hand--object trajectories in a shared tabletop marker frame, Ego2Multi replays each demonstration in an agent-built MuJoCo scen...
 
 </details>
 
@@ -102,48 +67,12 @@ With the growing adoption of smart glasses, wearable cameras and embodied agents
 <summary>Share</summary>
 
 ```
-RETAIN: Online Visual Query Localisation with Bounded Object-Level Memory
+Ego2Multi: Zero-Shot Transfer from Human Egocentric Demonstrations to Multi-View Robot Manipulation
 
-With the growing adoption of smart glasses, wearable cameras and embodied agents such as autonomous robots, an increasing amount of egocentric video is becoming available, powering applications such as lost-object ret...
+Single-camera egocentric human videos capture rich manipulation skills without robot hardware, yet policies deployed on a single static camera suffer from arm self-occlusion and depth ambiguity.
 
-arXiv: https://arxiv.org/abs/2612.00920
-Project page: https://sparshrastogi.github.io/RETAIN
-Code: https://github.com/SparshRastogi/RETAIN
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data](https://arxiv.org/abs/2612.09718)
-
-**Authors:** Ruowen Zhao, Rongxu Cui, Jingrui Pang, Zuyan Liu, Jiangfeng Liu et al. (12 authors)
-
-**Published:** 2026-12-06 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "egocentric human" in title; project page; posted in last 2 days
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.09718) | [PDF](https://arxiv.org/pdf/2612.09718) | [Project Page](https://zhaorw02.github.io/DexWAM)
-
-<details>
-<summary>Abstract</summary>
-
-Learning generalist dexterous policies requires large and diverse manipulation data, yet collecting real-robot demonstrations at scale remains expensive and difficult. In contrast, egocentric human demonstrations offer a scalable source of supervision, but are often noisy and suboptimal for dexterous robot learning. To address this issue, we develop an efficient data curation pipeline that transforms raw human data into high-quality dexterous manipulation demonstrations through filtering, retargeting, alignment and hierarchical language annotation. Building on this dataset, we present \textbf{...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data
-
-Learning generalist dexterous policies requires large and diverse manipulation data, yet collecting real-robot demonstrations at scale remains expensive and difficult.
-
-arXiv: https://arxiv.org/abs/2612.09718
-Project page: https://zhaorw02.github.io/DexWAM
+arXiv: https://arxiv.org/abs/2612.09895
+Code: https://github.com/LogSSim/Ego2Multi
 
 #egocentric #robotlearning
 ```
@@ -292,6 +221,41 @@ arXiv: https://arxiv.org/abs/2612.10702
 
 ---
 
+### [DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data](https://arxiv.org/abs/2612.09718)
+
+**Authors:** Ruowen Zhao, Rongxu Cui, Jingrui Pang, Zuyan Liu, Jiangfeng Liu et al. (12 authors)
+
+**Published:** 2026-12-06 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "egocentric human" in title; project page
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.09718) | [PDF](https://arxiv.org/pdf/2612.09718) | [Project Page](https://zhaorw02.github.io/DexWAM)
+
+<details>
+<summary>Abstract</summary>
+
+Learning generalist dexterous policies requires large and diverse manipulation data, yet collecting real-robot demonstrations at scale remains expensive and difficult. In contrast, egocentric human demonstrations offer a scalable source of supervision, but are often noisy and suboptimal for dexterous robot learning. To address this issue, we develop an efficient data curation pipeline that transforms raw human data into high-quality dexterous manipulation demonstrations through filtering, retargeting, alignment and hierarchical language annotation. Building on this dataset, we present \textbf{...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data
+
+Learning generalist dexterous policies requires large and diverse manipulation data, yet collecting real-robot demonstrations at scale remains expensive and difficult.
+
+arXiv: https://arxiv.org/abs/2612.09718
+Project page: https://zhaorw02.github.io/DexWAM
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
 ### [EgoCo: From Egocentric Perception to Object-Centric Collaborative Carrying](https://arxiv.org/abs/2612.04361)
 
 **Authors:** Qixin Xiao, Zhengjie Xu, Ye Li, Haochen Liu, Stella X. Yu
@@ -327,6 +291,40 @@ Project page: https://chloeqxq.github.io/egoco/
 
 ---
 
+### [EgoIDK: Benchmarking Abstention under Missing Visual Evidence in Egocentric Videos](https://arxiv.org/abs/2612.11598)
+
+**Authors:** Davide Berasi, Luca Zanella, Yongqin Xian, Alessio Tonioni, Elisa Ricci et al. (6 authors)
+
+**Published:** 2026-12-07 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric video" in title; 2 distinct keyword hits; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.11598) | [PDF](https://arxiv.org/pdf/2612.11598)
+
+<details>
+<summary>Abstract</summary>
+
+Video question answering typically assumes that every question can be answered. However, egocentric videos often violate this assumption: wearable cameras leave relevant details out of frame, occluded, or blurred, so a reliable assistant must abstain rather than guess. Yet existing benchmarks ignore such naturally unanswerable cases, and instead construct unanswerability through false premises or synthetic manipulations. We identify an overlooked source of naturally missing evidence in the #unsure tags that Ego4D narrators used to mark visual details they could not identify. Using this signal,...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+EgoIDK: Benchmarking Abstention under Missing Visual Evidence in Egocentric Videos
+
+Video question answering typically assumes that every question can be answered.
+
+arXiv: https://arxiv.org/abs/2612.11598
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
 ### [More Than One Way to Crack an Egg: Manner-Conditioned Egocentric Video Generation of Everyday Actions](https://arxiv.org/abs/2612.05906)
 
 **Authors:** Prajwal Gatti, Simon Jenni, Fabian Caba Heilbron, Dima Damen
@@ -354,77 +352,6 @@ Two people rarely perform the same action the same way.
 
 arXiv: https://arxiv.org/abs/2612.05906
 Project page: https://prajwalgatti.github.io/manners/
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [RePin: Benchmarking Interaction-Grounded Object Memory in Egocentric Video](https://arxiv.org/abs/2612.01173)
-
-**Authors:** Wenqi Jia, Junho Kim, James Matthew Rehg
-
-**Published:** 2026-12-01 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "egocentric video" in title; project page
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.01173) | [PDF](https://arxiv.org/pdf/2612.01173) | [Project Page](https://vjwq.github.io/RePin)
-
-<details>
-<summary>Abstract</summary>
-
-We introduce RePin, a benchmark for interaction-grounded object memory in egocentric video. Its three connected tasks (Instance Identification, Place Tracking, and Direction Estimation) link a past use event to a specific instance among similar objects, its latest resting place, and that place's direction from the current view. The target object is out of view for place and direction queries. Matched questions about the same object support controlled reference and evidence comparisons, measure joint correctness across tasks, and test whether answers update after the object moves. Built on HD-E...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-RePin: Benchmarking Interaction-Grounded Object Memory in Egocentric Video
-
-We introduce RePin, a benchmark for interaction-grounded object memory in egocentric video.
-
-arXiv: https://arxiv.org/abs/2612.01173
-Project page: https://vjwq.github.io/RePin
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models](https://arxiv.org/abs/2612.09653)
-
-**Authors:** Jianyi Zhou, Yunhao Li, Jiangbo Pei, Feiyang Hong, Maosheng Sun et al. (16 authors)
-
-**Published:** 2026-12-06 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "egocentric human" in abstract; 2 distinct keyword hits; posted in last 2 days
-
-**Also relevant to:** Vision-Language-Action Models
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.09653) | [PDF](https://arxiv.org/pdf/2612.09653)
-
-<details>
-<summary>Abstract</summary>
-
-Large language and multimodal foundation models have achieved broad generalization by scaling on abundant internet data in unified formats, motivating similar efforts in robotic manipulation. Scaling tactile dexterous manipulation, however, faces a compounded bottleneck: real-robot dexterous and tactile data are costly and scarce, while existing datasets are fragmented across robot embodiments, multi-fingered hands and incompatible tactile sensors. We introduce TouchWAM, a predictive-and-reactive tactile dexterous world action model built on unified cross-embodiment protocols and visual tactil...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models
-
-Large language and multimodal foundation models have achieved broad generalization by scaling on abundant internet data in unified formats, motivating similar efforts in robotic manipulation.
-
-arXiv: https://arxiv.org/abs/2612.09653
 
 #egocentric #robotlearning
 ```
@@ -539,40 +466,6 @@ Project page: https://jiayi-wu-leo.github.io/robotzero/
 
 ---
 
-### [EgoWAVE: Eye and Head Motion Decide When and Where to Encode for Efficient Egocentric Video Understanding on AR Glasses](https://arxiv.org/abs/2612.10018)
-
-**Authors:** Shubham Ojha, Satyapragnya Kar, Julia Gontijo Lopes, Xintong He, Sai Qian Zhang
-
-**Published:** 2026-12-06 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "egocentric video" in title; posted in last 2 days
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.10018) | [PDF](https://arxiv.org/pdf/2612.10018)
-
-<details>
-<summary>Abstract</summary>
-
-AR glasses are emerging as always-on personal assistants that see the world from their wearer's eyes and answer questions about everyday life. Answering such questions requires a vision-language model (VLM) to reason over long egocentric videos, but encoding every frame at full resolution produces more visual tokens than an always-on headset can process within its memory, latency and power budget. Most existing methods compress visual tokens only after the vision encoder has processed every frame. As a result, an always-on AR headset still pays the full cost of encoding its video stream. To ad...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-EgoWAVE: Eye and Head Motion Decide When and Where to Encode for Efficient Egocentric Video Understanding on AR Glasses
-
-AR glasses are emerging as always-on personal assistants that see the world from their wearer's eyes and answer questions about everyday life.
-
-arXiv: https://arxiv.org/abs/2612.10018
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
 ### [EgoNavFlow: Generative Egocentric Forecasting for Indoor Wayfinding](https://arxiv.org/abs/2612.07645)
 
 **Authors:** Lin Che, Ming Yan, Elina Scheiring, Yiwei Wang, Konrad Schindler et al. (8 authors)
@@ -643,20 +536,22 @@ Code: https://github.com/Gaoxing-art/SayCan-Plus-Release
 
 ---
 
-### [FoundationFlow: Simple, Direct, and Zero-Shot Scene Flow Estimation](https://arxiv.org/abs/2612.02196)
+### [TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models](https://arxiv.org/abs/2612.09653)
 
-**Authors:** Tianwei Shen, Aleksandr Efitorov, Zixi Liu, Daniel Zou, Soha Pouya et al. (8 authors)
+**Authors:** Jianyi Zhou, Yunhao Li, Jiangbo Pei, Feiyang Hong, Maosheng Sun et al. (16 authors)
 
-**Published:** 2026-12-01 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-06 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "egocentric video" in abstract; project page
+**Why surfaced:** "egocentric human" in abstract; 2 distinct keyword hits
 
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.02196) | [PDF](https://arxiv.org/pdf/2612.02196) | [Project Page](https://nvidia-isaac.github.io/FoundationFlow/)
+**Also relevant to:** Vision-Language-Action Models
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.09653) | [PDF](https://arxiv.org/pdf/2612.09653)
 
 <details>
 <summary>Abstract</summary>
 
-Scene flow for embodied systems has to be precise, metric, and generalizable. Currently, no method achieves all three. We present FoundationFlow, a scene-flow model that, trained only on simulated data, performs strongly on out-of-distribution (OOD) benchmarks it was never trained on. To achieve this, we build the recurrent coarse-to-fine refinement over correlation volumes on top of frozen vision foundation models. To close the data gap in the missing regimes, we create the FoundationFlow Synthetic Dataset (FFSD), which covers robot manipulation and moving people. Together, this model and dat...
+Large language and multimodal foundation models have achieved broad generalization by scaling on abundant internet data in unified formats, motivating similar efforts in robotic manipulation. Scaling tactile dexterous manipulation, however, faces a compounded bottleneck: real-robot dexterous and tactile data are costly and scarce, while existing datasets are fragmented across robot embodiments, multi-fingered hands and incompatible tactile sensors. We introduce TouchWAM, a predictive-and-reactive tactile dexterous world action model built on unified cross-embodiment protocols and visual tactil...
 
 </details>
 
@@ -664,12 +559,11 @@ Scene flow for embodied systems has to be precise, metric, and generalizable. Cu
 <summary>Share</summary>
 
 ```
-FoundationFlow: Simple, Direct, and Zero-Shot Scene Flow Estimation
+TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models
 
-Scene flow for embodied systems has to be precise, metric, and generalizable.
+Large language and multimodal foundation models have achieved broad generalization by scaling on abundant internet data in unified formats, motivating similar efforts in robotic manipulation.
 
-arXiv: https://arxiv.org/abs/2612.02196
-Project page: https://nvidia-isaac.github.io/FoundationFlow/
+arXiv: https://arxiv.org/abs/2612.09653
 
 #egocentric #robotlearning
 ```
@@ -678,89 +572,20 @@ Project page: https://nvidia-isaac.github.io/FoundationFlow/
 
 ---
 
-### [GROW: A Diagnostic Egocentric VideoQA Benchmark for Orchard Decision Reasoning](https://arxiv.org/abs/2612.00853)
+### [EgoWAVE: Eye and Head Motion Decide When and Where to Encode for Efficient Egocentric Video Understanding on AR Glasses](https://arxiv.org/abs/2612.10018)
 
-**Authors:** Risa Shinoda, Wei Guo, Masashi Hatano, Kuniaki Saito, Siyao Chen et al. (8 authors)
-
-**Published:** 2026-12-01 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "egocentric video" in abstract; project page
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.00853) | [PDF](https://arxiv.org/pdf/2612.00853) | [Project Page](https://dahlian00.github.io/GROWPage/)
-
-<details>
-<summary>Abstract</summary>
-
-Agricultural decision making requires workers to combine fine-grained visual observations with specialized cultivation knowledge. Understanding the reasoning behind such decisions is essential for developing intelligent agricultural systems, yet remains largely unexplored in real-world agricultural operations. In this work, we introduce GROW (Grounded Reasoning in Orchard Work), a diagnostic egocentric VideoQA benchmark for understanding agricultural decisions in real-world orchard operations and, to our knowledge, the first agricultural video QA dataset. Our dataset comprises three question t...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-GROW: A Diagnostic Egocentric VideoQA Benchmark for Orchard Decision Reasoning
-
-Agricultural decision making requires workers to combine fine-grained visual observations with specialized cultivation knowledge.
-
-arXiv: https://arxiv.org/abs/2612.00853
-Project page: https://dahlian00.github.io/GROWPage/
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [Control-centric Representation Learning using Action-free Datasets with Distinct Policies](https://arxiv.org/abs/2612.09957)
-
-**Authors:** Max Rudolph, Rohan Patel, Alexander Levine, Peter Stone, Amy Zhang
-
-**Published:** 2026-12-06 | **Categories:** cs.LG | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "egocentric video" in abstract; posted in last 2 days
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.09957) | [PDF](https://arxiv.org/pdf/2612.09957)
-
-<details>
-<summary>Abstract</summary>
-
-Action- and reward-free data are available in settings such as robot manipulation, video game play, and human egocentric recordings. Prior work uses these data to learn visual representations for downstream control with limited action-labeled data. However, time-correlated visual distractions can degrade the representations learned by these methods. Critically, in many common visual control tasks, a naive encoder cannot distinguish noise from controllable features, leading to poor generalization. In this work, we consider action-free trajectories grouped by known data-collection policy within...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Control-centric Representation Learning using Action-free Datasets with Distinct Policies
-
-Action- and reward-free data are available in settings such as robot manipulation, video game play, and human egocentric recordings.
-
-arXiv: https://arxiv.org/abs/2612.09957
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [EgoMax3D: Evidence-Guided Correction of High-Uncertainty Joints for Egocentric Full-Body 3D Reconstruction](https://arxiv.org/abs/2612.09386)
-
-**Authors:** Lu Dong, Junwen Wang, Ling Bao, Qingya Zhao, Xiao Wang et al. (9 authors)
+**Authors:** Shubham Ojha, Satyapragnya Kar, Julia Gontijo Lopes, Xintong He, Sai Qian Zhang
 
 **Published:** 2026-12-06 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "egocentric dataset" in abstract; posted in last 2 days
+**Why surfaced:** "egocentric video" in title
 
-**Links:** [arXiv](https://arxiv.org/abs/2612.09386) | [PDF](https://arxiv.org/pdf/2612.09386)
+**Links:** [arXiv](https://arxiv.org/abs/2612.10018) | [PDF](https://arxiv.org/pdf/2612.10018)
 
 <details>
 <summary>Abstract</summary>
 
-Egocentric full-body 3D reconstruction from head-mounted multi-view fisheye cameras is key to scalable robot learning from human demonstrations, yet remains challenging due to severe self-occlusion, strong foreshortening, and existing datasets dominated by standing and walking, which leave rare postures under-represented. Prior methods either regress the pose and never revisit its errors, or release uncertain joints to a motion prior that makes them plausible but not necessarily correct. We propose EgoMax3D, a coarse-to-fine framework that repairs a regressed pose with independent evidence, co...
+AR glasses are emerging as always-on personal assistants that see the world from their wearer's eyes and answer questions about everyday life. Answering such questions requires a vision-language model (VLM) to reason over long egocentric videos, but encoding every frame at full resolution produces more visual tokens than an always-on headset can process within its memory, latency and power budget. Most existing methods compress visual tokens only after the vision encoder has processed every frame. As a result, an always-on AR headset still pays the full cost of encoding its video stream. To ad...
 
 </details>
 
@@ -768,11 +593,11 @@ Egocentric full-body 3D reconstruction from head-mounted multi-view fisheye came
 <summary>Share</summary>
 
 ```
-EgoMax3D: Evidence-Guided Correction of High-Uncertainty Joints for Egocentric Full-Body 3D Reconstruction
+EgoWAVE: Eye and Head Motion Decide When and Where to Encode for Efficient Egocentric Video Understanding on AR Glasses
 
-Egocentric full-body 3D reconstruction from head-mounted multi-view fisheye cameras is key to scalable robot learning from human demonstrations, yet remains challenging due to severe self-occlusion, strong foreshorten...
+AR glasses are emerging as always-on personal assistants that see the world from their wearer's eyes and answer questions about everyday life.
 
-arXiv: https://arxiv.org/abs/2612.09386
+arXiv: https://arxiv.org/abs/2612.10018
 
 #egocentric #robotlearning
 ```
@@ -1123,20 +948,20 @@ arXiv: https://arxiv.org/abs/2612.04906
 
 ---
 
-### [RIVEN: Reaction Intent Vector and Evidence Network for Egocentric Reaction Motion Generation](https://arxiv.org/abs/2612.02003)
+### [Control-centric Representation Learning using Action-free Datasets with Distinct Policies](https://arxiv.org/abs/2612.09957)
 
-**Authors:** Wenshuo Chen, Kan Cheng, Zhenhao Wang, Junze Zhu, Shaofeng Liang et al. (9 authors)
+**Authors:** Max Rudolph, Rohan Patel, Alexander Levine, Peter Stone, Amy Zhang
 
-**Published:** 2026-12-01 | **Categories:** cs.CV, cs.RO | **Relevance:** ★☆☆☆☆
+**Published:** 2026-12-06 | **Categories:** cs.LG | **Relevance:** ★☆☆☆☆
 
-**Why surfaced:** "first-person video" in abstract
+**Why surfaced:** "egocentric video" in abstract
 
-**Links:** [arXiv](https://arxiv.org/abs/2612.02003) | [PDF](https://arxiv.org/pdf/2612.02003)
+**Links:** [arXiv](https://arxiv.org/abs/2612.09957) | [PDF](https://arxiv.org/pdf/2612.09957)
 
 <details>
 <summary>Abstract</summary>
 
-Egocentric reaction motion generation requires predicting how a camera wearer may physically respond to an observed event, rather than recognizing the event or synthesizing motion from an explicit action description. We study this task with real first-person videos that end before the reaction begins. Given such a clip and a fixed, sample-independent instruction, the goal is to generate a plausible 3D whole-body reaction for the wearer. Existing datasets provide incomplete supervision: egocentric benchmarks focus on action labels, text-to-motion assumes the action is given, and reaction datase...
+Action- and reward-free data are available in settings such as robot manipulation, video game play, and human egocentric recordings. Prior work uses these data to learn visual representations for downstream control with limited action-labeled data. However, time-correlated visual distractions can degrade the representations learned by these methods. Critically, in many common visual control tasks, a naive encoder cannot distinguish noise from controllable features, leading to poor generalization. In this work, we consider action-free trajectories grouped by known data-collection policy within...
 
 </details>
 
@@ -1144,11 +969,45 @@ Egocentric reaction motion generation requires predicting how a camera wearer ma
 <summary>Share</summary>
 
 ```
-RIVEN: Reaction Intent Vector and Evidence Network for Egocentric Reaction Motion Generation
+Control-centric Representation Learning using Action-free Datasets with Distinct Policies
 
-Egocentric reaction motion generation requires predicting how a camera wearer may physically respond to an observed event, rather than recognizing the event or synthesizing motion from an explicit action description.
+Action- and reward-free data are available in settings such as robot manipulation, video game play, and human egocentric recordings.
 
-arXiv: https://arxiv.org/abs/2612.02003
+arXiv: https://arxiv.org/abs/2612.09957
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [EgoMax3D: Evidence-Guided Correction of High-Uncertainty Joints for Egocentric Full-Body 3D Reconstruction](https://arxiv.org/abs/2612.09386)
+
+**Authors:** Lu Dong, Junwen Wang, Ling Bao, Qingya Zhao, Xiao Wang et al. (9 authors)
+
+**Published:** 2026-12-06 | **Categories:** cs.CV | **Relevance:** ★☆☆☆☆
+
+**Why surfaced:** "egocentric dataset" in abstract
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.09386) | [PDF](https://arxiv.org/pdf/2612.09386)
+
+<details>
+<summary>Abstract</summary>
+
+Egocentric full-body 3D reconstruction from head-mounted multi-view fisheye cameras is key to scalable robot learning from human demonstrations, yet remains challenging due to severe self-occlusion, strong foreshortening, and existing datasets dominated by standing and walking, which leave rare postures under-represented. Prior methods either regress the pose and never revisit its errors, or release uncertain joints to a motion prior that makes them plausible but not necessarily correct. We propose EgoMax3D, a coarse-to-fine framework that repairs a regressed pose with independent evidence, co...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+EgoMax3D: Evidence-Guided Correction of High-Uncertainty Joints for Egocentric Full-Body 3D Reconstruction
+
+Egocentric full-body 3D reconstruction from head-mounted multi-view fisheye cameras is key to scalable robot learning from human demonstrations, yet remains challenging due to severe self-occlusion, strong foreshorten...
+
+arXiv: https://arxiv.org/abs/2612.09386
 
 #egocentric #robotlearning
 ```
@@ -1319,108 +1178,6 @@ GazeAhead: Future Gaze Anticipation in Driving Scenes
 Driver gaze models can provide cues about which parts of a driving scene are relevant to the ongoing task by estimating where drivers direct their visual attention.
 
 arXiv: https://arxiv.org/abs/2612.04146
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [EgoSOS: Benchmarking Streaming Off-Screen Sound Understanding for Proactive Egocentric Assistants](https://arxiv.org/abs/2612.01461)
-
-**Authors:** Chaeyoung Jung, Juil Koo, Kim Jun-Seong, Teja Gollapudi, Siddhant Arora et al. (15 authors)
-
-**Published:** 2026-12-01 | **Categories:** cs.CV | **Relevance:** ★☆☆☆☆
-
-**Why surfaced:** "Ego4D" in abstract
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.01461) | [PDF](https://arxiv.org/pdf/2612.01461)
-
-<details>
-<summary>Abstract</summary>
-
-Omni-modal LLMs perceive streaming video and audio, making them natural candidates for proactive egocentric assistants that speak up without being asked. In egocentric streams, the sounds of objects outside the wearer's view often change, such as a microwave beeping once heating is done, and a wearer busy with another task may miss these changes. To alert the wearer to such changes, an assistant must perceive off-screen sounds and use this perception to decide when to speak up, staying silent for changes the wearer likely already knows about, such as those in view or made by the wearer. Howeve...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-EgoSOS: Benchmarking Streaming Off-Screen Sound Understanding for Proactive Egocentric Assistants
-
-Omni-modal LLMs perceive streaming video and audio, making them natural candidates for proactive egocentric assistants that speak up without being asked.
-
-arXiv: https://arxiv.org/abs/2612.01461
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [Fit-o3: Spatio-Temporally Grounded Action Quality Assessment in Fitness Videos](https://arxiv.org/abs/2612.01826)
-
-**Authors:** Ruxiang Duan, Yi Sun, Xiaoye Liang, Yiming Huang, Yiheng Zhu et al. (6 authors)
-
-**Published:** 2026-12-01 | **Categories:** cs.CV | **Relevance:** ★☆☆☆☆
-
-**Why surfaced:** "EgoExo" in abstract
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.01826) | [PDF](https://arxiv.org/pdf/2612.01826)
-
-<details>
-<summary>Abstract</summary>
-
-Execution errors in fitness videos often involve subtle deviations in posture or joint coordination at specific phases of a movement. Existing action quality assessment (AQA) methods mainly provide holistic scores or textual feedback, with limited visual evidence of when and where errors occur. Linking corrections to this evidence helps learners review the affected movement and make targeted adjustments on their next attempt. Conventional video grounding uses a language query to specify the event to localize. We therefore introduce Spatio-Temporal Grounded Action Quality Assessment (STG-AQA),...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Fit-o3: Spatio-Temporally Grounded Action Quality Assessment in Fitness Videos
-
-Execution errors in fitness videos often involve subtle deviations in posture or joint coordination at specific phases of a movement.
-
-arXiv: https://arxiv.org/abs/2612.01826
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [MEANDER: Diagnosing and Bridging the Motion-Geometry Gap in Vision-Language Models](https://arxiv.org/abs/2612.02737)
-
-**Authors:** Raphi Kang, Junhwa Hur, Maks Ovsjanikov, Pietro Perona, Deqing Sun et al. (7 authors)
-
-**Published:** 2026-12-01 | **Categories:** cs.CV, cs.AI | **Relevance:** ★☆☆☆☆
-
-**Why surfaced:** "Ego-Exo" in abstract
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.02737) | [PDF](https://arxiv.org/pdf/2612.02737)
-
-<details>
-<summary>Abstract</summary>
-
-Can vision-language models (VLMs) reason about 3D motion trajectories across viewpoints, or do they mainly rely on 2D image-plane cues and appearance shortcuts? To investigate this motion-geometry gap, we introduce MEANDER (Motion Equivalence under Appearance, Novel-view, Domain, Ego/exo, and Rendering shifts), a scalable pipeline rendering human trajectories from synchronized third-person, egocentric, and moving cameras across distinct environments. We construct MEANDER-bench (12K QA pairs across synthetic videos and real Ego-Exo4D videos) and MEANDER-data (120K labeled videos). Evaluating 19...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-MEANDER: Diagnosing and Bridging the Motion-Geometry Gap in Vision-Language Models
-
-Can vision-language models (VLMs) reason about 3D motion trajectories across viewpoints, or do they mainly rely on 2D image-plane cues and appearance shortcuts?
-
-arXiv: https://arxiv.org/abs/2612.02737
 
 #egocentric #robotlearning
 ```

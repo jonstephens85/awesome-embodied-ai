@@ -17597,5 +17597,48 @@
       "egocentric_data",
       "vla"
     ]
+  },
+  "2612.11598": {
+    "first_seen": "2026-12-09",
+    "title": "EgoIDK: Benchmarking Abstention under Missing Visual Evidence in Egocentric Videos",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.11604": {
+    "first_seen": "2026-12-09",
+    "title": "AnyContrast: Representing Anything with General-Purpose Contrastive Supervision",
+    "topics": [
+      "vla",
+      "world_models"
+    ]
+  },
+  "2612.11606": {
+    "first_seen": "2026-12-09",
+    "title": "Short Hops, Long Plans: Training-Free Long-Horizon Planning with JEPA World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.11628": {
+    "first_seen": "2026-12-09",
+    "title": "SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.11705": {
+    "first_seen": "2026-12-09",
+    "title": "ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.11706": {
+    "first_seen": "2026-12-09",
+    "title": "Physics First, Aesthetics Later: Efficient Inference-Time Reward Alignment for Video Generation",
+    "topics": [
+      "world_models"
+    ]
   }
 }
