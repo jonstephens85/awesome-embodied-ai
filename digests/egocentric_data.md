@@ -2,9 +2,9 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-12-09 01:40 UTC
+**Last updated:** 2026-12-09 06:15 UTC
 
-**Papers shown:** 34 (relevance ≥ 2, last 7 days)
+**Papers shown:** 37 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
 
@@ -73,6 +73,43 @@ Single-camera egocentric human videos capture rich manipulation skills without r
 
 arXiv: https://arxiv.org/abs/2612.09895
 Code: https://github.com/LogSSim/Ego2Multi
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [ExoRoute: Activity-Aware Exocentric Conditioning for Exocentric-to-Egocentric Video Generation](https://arxiv.org/abs/2612.13049)
+
+**Authors:** Xingyue Wang, Jiun Tian Hoe, Ping Hu, Yap-Peng Tan
+
+**Published:** 2026-12-08 | **Categories:** cs.CV, cs.MM | **Relevance:** ★★★★☆
+
+**Why surfaced:** "egocentric video" in title; 2 distinct keyword hits; code repo; posted in last 2 days
+
+**Also relevant to:** World Models
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.13049) | [PDF](https://arxiv.org/pdf/2612.13049) | [Code](https://github.com/xywang000/ExoRoute)
+
+<details>
+<summary>Abstract</summary>
+
+Exocentric-to-egocentric video generation aims to synthesize first-person videos from corresponding third-person videos, potentially supporting world models and robotics that require first-person perception. This task remains challenging because the two views differ drastically in visual perspective and interaction focus, resulting in weak spatial correspondence. Existing methods commonly build an explicit spatial bridge to the target view: some rely on direct target-view cues (e.g., camera pose or seed frames) that are often unavailable in practical settings; others estimate structural proxie...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+ExoRoute: Activity-Aware Exocentric Conditioning for Exocentric-to-Egocentric Video Generation
+
+Exocentric-to-egocentric video generation aims to synthesize first-person videos from corresponding third-person videos, potentially supporting world models and robotics that require first-person perception.
+
+arXiv: https://arxiv.org/abs/2612.13049
+Code: https://github.com/xywang000/ExoRoute
 
 #egocentric #robotlearning
 ```
@@ -536,6 +573,40 @@ Code: https://github.com/Gaoxing-art/SayCan-Plus-Release
 
 ---
 
+### [Scale2Act: Exploring Efficient Embodied Pretraining Recipe with Egocentric and Robot Experience](https://arxiv.org/abs/2612.13357)
+
+**Authors:** Tinghao Wang, Yang Ding, Xiaobao Wei
+
+**Published:** 2026-12-08 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric human" in abstract; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.13357) | [PDF](https://arxiv.org/pdf/2612.13357)
+
+<details>
+<summary>Abstract</summary>
+
+Egocentric human data offers a scalable source of manipulation experience for robot learning, yet how to integrate human experience with robot demonstrations for scalable embodied pretraining remains insufficiently explored. In Scale2Act, we conduct a series of experiments, collectively termed Scale2Act-Study, to systematically investigate data characteristics, the use of human experience, and pretraining strategies for efficient and scalable embodied learning. Building on these findings, we develop Scale2Act-Forge, a unified data curation pipeline that transforms human and robot experience in...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Scale2Act: Exploring Efficient Embodied Pretraining Recipe with Egocentric and Robot Experience
+
+Egocentric human data offers a scalable source of manipulation experience for robot learning, yet how to integrate human experience with robot demonstrations for scalable embodied pretraining remains insufficiently ex...
+
+arXiv: https://arxiv.org/abs/2612.13357
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
 ### [TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models](https://arxiv.org/abs/2612.09653)
 
 **Authors:** Jianyi Zhou, Yunhao Li, Jiangbo Pei, Feiyang Hong, Maosheng Sun et al. (16 authors)
@@ -564,6 +635,42 @@ TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models
 Large language and multimodal foundation models have achieved broad generalization by scaling on abundant internet data in unified formats, motivating similar efforts in robotic manipulation.
 
 arXiv: https://arxiv.org/abs/2612.09653
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [Journey Dataset: Connecting Scenes and Motion Along a 400km Walk](https://arxiv.org/abs/2612.12714)
+
+**Authors:** Nedko Savov, Sombit Dey, Lorenzo Venturoli, Danda Pani Paudel, Xi Wang et al. (6 authors)
+
+**Published:** 2026-12-08 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in abstract; posted in last 2 days
+
+**Also relevant to:** World Models
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.12714) | [PDF](https://arxiv.org/pdf/2612.12714)
+
+<details>
+<summary>Abstract</summary>
+
+Understanding and modeling the real world from the perspective of a moving observer is a key aspect of spatial intelligence. These capabilities enable intelligent systems to locate themselves, navigate their surroundings, and predict the consequences of actions. Three dataset properties are particularly important in this setting: diversity in scenes and motion supports generalization, scale in spatial and temporal coverage supports learning and testing over extended environments and trajectories, and spatiotemporal alignment connects the observer's view and motion to the surrounding scene. Yet...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Journey Dataset: Connecting Scenes and Motion Along a 400km Walk
+
+Understanding and modeling the real world from the perspective of a moving observer is a key aspect of spatial intelligence.
+
+arXiv: https://arxiv.org/abs/2612.12714
 
 #egocentric #robotlearning
 ```
