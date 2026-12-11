@@ -18264,5 +18264,251 @@
     "topics": [
       "vla"
     ]
+  },
+  "2612.15740": {
+    "first_seen": "2026-12-11",
+    "title": "SuBitKV: Sub-Bit KV Cache Compression for Autoregressive Video Generation",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.15791": {
+    "first_seen": "2026-12-11",
+    "title": "EgoStage: Scene-Grounded Egocentric Video and 3D Hand Motion Generation",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.15836": {
+    "first_seen": "2026-12-11",
+    "title": "FoosBench: A Real-Robot Adversarial Benchmark",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.15873": {
+    "first_seen": "2026-12-11",
+    "title": "Showing Its Hand: Gradient Inversion Attacks Against Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.15943": {
+    "first_seen": "2026-12-11",
+    "title": "Look Ahead, Speak Once: Latent Reasoning Distilled from Privileged Solver Plans for Long-Horizon Visual Puzzles",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.15996": {
+    "first_seen": "2026-12-11",
+    "title": "Edge-Expert VLA: Efficient Multi-View Integration for Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.16033": {
+    "first_seen": "2026-12-11",
+    "title": "The Answer Lies Within: Inferring Hidden Physics from a World Model's Own Jacobian",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.16041": {
+    "first_seen": "2026-12-11",
+    "title": "BodyHarness: An Efficient Path Toward General-Purpose Humanoid Autonomy",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.16079": {
+    "first_seen": "2026-12-11",
+    "title": "ExFlow: Learning Executable Control Plans through Rollout-Grounded Training across Diverse World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.16123": {
+    "first_seen": "2026-12-11",
+    "title": "How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.16143": {
+    "first_seen": "2026-12-11",
+    "title": "Visual State-Attention Stagnation for Detecting and Escaping VLA Failures",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.16244": {
+    "first_seen": "2026-12-11",
+    "title": "Learning Latent Skills for Hierarchical World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.16278": {
+    "first_seen": "2026-12-11",
+    "title": "SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.16392": {
+    "first_seen": "2026-12-11",
+    "title": "TrackBack: Improving Humanoid Motion Executability via Closed-Loop Execution Feedback",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.16424": {
+    "first_seen": "2026-12-11",
+    "title": "Casual Exo2Ego: From Third-Person Recordings to First-Person Videos",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.16438": {
+    "first_seen": "2026-12-11",
+    "title": "GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.16444": {
+    "first_seen": "2026-12-11",
+    "title": "FocalRoute: Where to Focus, What to Preserve for Visual Token Compression in Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.16461": {
+    "first_seen": "2026-12-11",
+    "title": "Brain-VPA: A Unified Eight-Part Cortico-Cerebellar Architecture for Multi-Rate Embodied Control",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.16464": {
+    "first_seen": "2026-12-11",
+    "title": "AssetWeave: Closing the Asset-to-Data Loop for Contact-Rich Robot Learning",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.16579": {
+    "first_seen": "2026-12-11",
+    "title": "REUSE: REgrasping for USE in Task-Conditioned In-Hand Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.16633": {
+    "first_seen": "2026-12-11",
+    "title": "PhAIL: Real-Robot Policy Benchmarking from First Principles",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.16706": {
+    "first_seen": "2026-12-11",
+    "title": "Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.16738": {
+    "first_seen": "2026-12-11",
+    "title": "When Good Plans Rank Low: A Geometry-Guided Planner for Visual World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.16918": {
+    "first_seen": "2026-12-11",
+    "title": "MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.16972": {
+    "first_seen": "2026-12-11",
+    "title": "Think Like Doctor Strange: Marginalizing over Imagined Futures in Latent World-Action Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.16990": {
+    "first_seen": "2026-12-11",
+    "title": "PersistentMem: Continual 3D Memory for Long-Horizon Video World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.17024": {
+    "first_seen": "2026-12-11",
+    "title": "DoS-VLA: Distilling Optimized Safety Policies into Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.17071": {
+    "first_seen": "2026-12-11",
+    "title": "DriveVerse: Agentic Driving World Modeling for Generation, Simulation and Evaluation",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.17072": {
+    "first_seen": "2026-12-11",
+    "title": "From My Robot to Yours: Turning Local Experience into Transferable Robot Skills",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.17126": {
+    "first_seen": "2026-12-11",
+    "title": "Boosting Driving World Models with LiDAR Supervision",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.17132": {
+    "first_seen": "2026-12-11",
+    "title": "Real-Time VLAs with World Model Foresight",
+    "topics": [
+      "vla",
+      "world_models"
+    ]
+  },
+  "2612.17162": {
+    "first_seen": "2026-12-11",
+    "title": "DONK: Multiplayer World Models with Generative World State",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.17172": {
+    "first_seen": "2026-12-11",
+    "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.17206": {
+    "first_seen": "2026-12-11",
+    "title": "Warp Your View, Rethink Your Action: Geometry-Predictive VLA for Fine-Grained UAV Navigation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.17317": {
+    "first_seen": "2026-12-11",
+    "title": "CanonMimic: A Canonical Interface for Zero-Shot Motion Tracking on Unseen Humanoids",
+    "topics": [
+      "world_models"
+    ]
   }
 }
