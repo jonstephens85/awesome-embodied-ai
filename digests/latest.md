@@ -1,6 +1,6 @@
 # What's New
 
-Papers discovered in the run at **2026-12-12 11:35 UTC**.
+Papers discovered in the run at **2026-12-13 06:14 UTC**.
 
 **New this run:** 0
 

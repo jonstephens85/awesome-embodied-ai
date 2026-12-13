@@ -2,9 +2,9 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-12-12 11:35 UTC
+**Last updated:** 2026-12-13 06:14 UTC
 
-**Papers shown:** 19 (relevance ≥ 2, last 7 days)
+**Papers shown:** 18 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
 
@@ -188,40 +188,6 @@ Project page: https://zhaorw02.github.io/DexWAM
 
 ---
 
-### [Casual Exo2Ego: From Third-Person Recordings to First-Person Videos](https://arxiv.org/abs/2612.16424)
-
-**Authors:** Meng-Li Shih, Yu-Hsuan Yeh, Yu-Lun Liu, Brian Curless
-
-**Published:** 2026-12-10 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "first-person video" in title; 2 distinct keyword hits; posted in last 2 days
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.16424) | [PDF](https://arxiv.org/pdf/2612.16424)
-
-<details>
-<summary>Abstract</summary>
-
-Generating a first-person video from a casual third-person recording requires showing the same activity from a very different viewpoint. This task becomes especially challenging when the recording camera moves. To address this challenge, we introduce Casual Exo2Ego, a framework that generates egocentric video from a single monocular exocentric video. Our method combines reconstructed scene geometry, human motion, and camera cues to guide a pretrained video generator. To support diverse activities and camera motion, we train the model on real and synthetic data covering recordings from both sta...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Casual Exo2Ego: From Third-Person Recordings to First-Person Videos
-
-Generating a first-person video from a casual third-person recording requires showing the same activity from a very different viewpoint.
-
-arXiv: https://arxiv.org/abs/2612.16424
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
 ### [EMBODY: From Egocentric Human Demonstrations to Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.10702)
 
 **Authors:** Ilyass Taouil, Jim Yun-Jin Li, Tuba Girgin, Angela Schoellig, Angela Dai et al. (6 authors)
@@ -248,6 +214,40 @@ EMBODY: From Egocentric Human Demonstrations to Whole-Body Humanoid Loco-Manipul
 Egocentric videos are a scalable source of everyday loco-manipulation demonstrations that anyone can record during daily life.
 
 arXiv: https://arxiv.org/abs/2612.10702
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [Casual Exo2Ego: From Third-Person Recordings to First-Person Videos](https://arxiv.org/abs/2612.16424)
+
+**Authors:** Meng-Li Shih, Yu-Hsuan Yeh, Yu-Lun Liu, Brian Curless
+
+**Published:** 2026-12-10 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "first-person video" in title; 2 distinct keyword hits
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.16424) | [PDF](https://arxiv.org/pdf/2612.16424)
+
+<details>
+<summary>Abstract</summary>
+
+Generating a first-person video from a casual third-person recording requires showing the same activity from a very different viewpoint. This task becomes especially challenging when the recording camera moves. To address this challenge, we introduce Casual Exo2Ego, a framework that generates egocentric video from a single monocular exocentric video. Our method combines reconstructed scene geometry, human motion, and camera cues to guide a pretrained video generator. To support diverse activities and camera motion, we train the model on real and synthetic data covering recordings from both sta...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Casual Exo2Ego: From Third-Person Recordings to First-Person Videos
+
+Generating a first-person video from a casual third-person recording requires showing the same activity from a very different viewpoint.
+
+arXiv: https://arxiv.org/abs/2612.16424
 
 #egocentric #robotlearning
 ```
@@ -488,42 +488,6 @@ Scale2Act: Exploring Efficient Embodied Pretraining Recipe with Egocentric and R
 Egocentric human data offers a scalable source of manipulation experience for robot learning, yet how to integrate human experience with robot demonstrations for scalable embodied pretraining remains insufficiently ex...
 
 arXiv: https://arxiv.org/abs/2612.13357
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [TeamEgoWAM: A Joint World-Action Model for Egocentric Teams](https://arxiv.org/abs/2612.08637)
-
-**Authors:** Junjue Liao, Jiuming Liu, Myron Mo, Yuhu Guo, Lu Chen et al. (7 authors)
-
-**Published:** 2026-12-05 | **Categories:** cs.CV, cs.AI, cs.RO | **Relevance:** ★☆☆☆☆
-
-**Why surfaced:** "world model" in abstract
-
-**Also relevant to:** World Models
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.08637) | [PDF](https://arxiv.org/pdf/2612.08637)
-
-<details>
-<summary>Abstract</summary>
-
-Humans achieve coordinated group behavior by anticipating mutual movements and visual changes. However, developing a shared world action model with multi-agent perception and interaction remains an open problem. To this end, we propose TeamEgoWAM, a multi-agent egocentric world action model which jointly forecasts the 3D action of a variable number of people and corresponding future egocentric representations. A unified predictor is shared across all views, where each view reads its own observations together with the action histories of all agents to forecast the future world states and action...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-TeamEgoWAM: A Joint World-Action Model for Egocentric Teams
-
-Humans achieve coordinated group behavior by anticipating mutual movements and visual changes.
-
-arXiv: https://arxiv.org/abs/2612.08637
 
 #egocentric #robotlearning
 ```
