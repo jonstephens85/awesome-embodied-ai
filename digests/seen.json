@@ -18510,5 +18510,166 @@
     "topics": [
       "world_models"
     ]
+  },
+  "2612.17667": {
+    "first_seen": "2026-12-14",
+    "title": "EgoREACH: A Real-World Egocentric Dataset of Actions, Camera Trajectories, and 3D Hand Poses at Work",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.17692": {
+    "first_seen": "2026-12-14",
+    "title": "Fast-MOSAIC: Parallel Skill-Centric Manipulation Planning via Non-Sequential Search",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.17733": {
+    "first_seen": "2026-12-14",
+    "title": "BodyFutures: Predictive Interoception for Preserving Future Action Capacity Under Self-Induced Degradation",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.17748": {
+    "first_seen": "2026-12-14",
+    "title": "NetVLA: Networked Vision-Language-Action Models for Coordinated Multi-Robot Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.17766": {
+    "first_seen": "2026-12-14",
+    "title": "Rethinking Exploration in Online RL with Diffusion-Based Robot Policies",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.17870": {
+    "first_seen": "2026-12-14",
+    "title": "Gesture-in-the-Loop: Continuous and Compositional Human-Robot Interaction with Vision-Language-Action Policies",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.17885": {
+    "first_seen": "2026-12-14",
+    "title": "DashWorld: Benchmarking Visual World Modeling on Dashboards",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.17896": {
+    "first_seen": "2026-12-14",
+    "title": "MCL-VLA: Multiple Choice Driving with Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.17955": {
+    "first_seen": "2026-12-14",
+    "title": "Learning from Expert Takeovers: Adaptive Single-Stage Post-Training for Closed-Loop Autonomous Driving",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.17963": {
+    "first_seen": "2026-12-14",
+    "title": "Man in the Middle of the Robot: Action-in-Transit Attacks on Chunked Remote Vision-Language-Action Inference",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.18079": {
+    "first_seen": "2026-12-14",
+    "title": "A Generalist via Latent Actions for Real-World Robot Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.18169": {
+    "first_seen": "2026-12-14",
+    "title": "Beyond Task Success in Language-Conditioned Robotics",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.18243": {
+    "first_seen": "2026-12-14",
+    "title": "Imagine Beyond, Plan the Next: Future-Context Planning with Latent World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.18259": {
+    "first_seen": "2026-12-14",
+    "title": "ProtWorld: An Action-Conditioned World Model of Protein Molecular Dynamics",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.18383": {
+    "first_seen": "2026-12-14",
+    "title": "Residual Velocity Steering: Adapting Frozen Flow VLAs Beyond Demonstrations",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.18505": {
+    "first_seen": "2026-12-14",
+    "title": "SHADOW: Steering Generalist Humanoid Control through Terrain and Contact Gradients",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.18615": {
+    "first_seen": "2026-12-14",
+    "title": "DECODE: Decoupling Unpredictable Content from Drift in Self-Distillation for Long Autoregressive Video Generation",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.18668": {
+    "first_seen": "2026-12-14",
+    "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.18975": {
+    "first_seen": "2026-12-14",
+    "title": "Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.18985": {
+    "first_seen": "2026-12-14",
+    "title": "Action-Conditioned Video World Model as a Generalist Robotic Data Platform",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.19032": {
+    "first_seen": "2026-12-14",
+    "title": "Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.19034": {
+    "first_seen": "2026-12-14",
+    "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.19038": {
+    "first_seen": "2026-12-14",
+    "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
+    "topics": [
+      "vla"
+    ]
   }
 }
