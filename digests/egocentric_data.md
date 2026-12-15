@@ -2,11 +2,81 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-12-14 09:44 UTC
+**Last updated:** 2026-12-15 12:27 UTC
 
-**Papers shown:** 13 (relevance ≥ 2, last 7 days)
+**Papers shown:** 16 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
+
+---
+
+### [SuperDexGen: Generating Dexterous Manipulation Demonstrations from Egocentric Human Videos via Hand-Object Tracking and Contact-Guided Curriculum Learning](https://arxiv.org/abs/2612.22349)
+
+**Authors:** Yixuan Li, Huangrui Li, Yongxin Liang, Yuhui Chen, Shengqian Chen et al. (9 authors)
+
+**Published:** 2026-12-14 | **Categories:** cs.RO | **Relevance:** ★★★★☆
+
+**Why surfaced:** "egocentric human" in title; 3 distinct keyword hits; project page; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.22349) | [PDF](https://arxiv.org/pdf/2612.22349) | [Project Page](https://superdexgen-project.pages.dev/)
+
+<details>
+<summary>Abstract</summary>
+
+Egocentric videos of human manipulation offer an accessible and diverse source of data for robot learning. However, unreliable hand-object references and the computational cost of physics-based optimization hinder efficient robot demonstration generation from human motions. To address these challenges, we propose SuperDexGen, a demonstration-generation framework for dexterous manipulation with two components: occlusion-robust hand-object tracking refinement and efficient contact-guided dynamics optimization. The tracking refinement combines geometric alignment and occlusion-aware temporal comp...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+SuperDexGen: Generating Dexterous Manipulation Demonstrations from Egocentric Human Videos via Hand-Object Tracking and Contact-Guided Curriculum Learning
+
+Egocentric videos of human manipulation offer an accessible and diverse source of data for robot learning.
+
+arXiv: https://arxiv.org/abs/2612.22349
+Project page: https://superdexgen-project.pages.dev/
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [TATE: Teleoperation-Anchored Transformation of Egocentric Data for Robot Learning](https://arxiv.org/abs/2612.21340)
+
+**Authors:** Le Xu, Mingqi Yuan, Jiayu Chen
+
+**Published:** 2026-12-14 | **Categories:** cs.RO | **Relevance:** ★★★★☆
+
+**Why surfaced:** "egocentric data" in title; 4 distinct keyword hits; code repo; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.21340) | [PDF](https://arxiv.org/pdf/2612.21340) | [Code](https://github.com/Agentic-Intelligence-Lab/TATE)
+
+<details>
+<summary>Abstract</summary>
+
+Egocentric human videos offer a scalable source of manipulation demonstrations, providing rich visual observations and embodiment-agnostic action supervision at low collection costs. Pioneering efforts have applied large-scale egocentric data to pre-training and functional retargeting, yet they often rely on specialized capture or tracking equipment, whereas low-cost monocular RGB recordings suffer from reconstruction errors and embodiment or workspace mismatches. Meanwhile, leveraging egocentric data for embodiment-specific policy post-training remains largely underexplored. To address these...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+TATE: Teleoperation-Anchored Transformation of Egocentric Data for Robot Learning
+
+Egocentric human videos offer a scalable source of manipulation demonstrations, providing rich visual observations and embodiment-agnostic action supervision at low collection costs.
+
+arXiv: https://arxiv.org/abs/2612.21340
+Code: https://github.com/Agentic-Intelligence-Lab/TATE
+
+#egocentric #robotlearning
+```
+
+</details>
 
 ---
 
@@ -45,20 +115,20 @@ Project page: https://kevin2000a.github.io/lend_me_your_hands/
 
 ---
 
-### [WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention](https://arxiv.org/abs/2612.10741)
+### [EgoHOIR: A Benchmark for Hand-Object Interaction Recovery from Egocentric Video](https://arxiv.org/abs/2612.20864)
 
-**Authors:** Liang Heng, Boqian Li, Weiduo Yuan, Hongyi Jing, Songlin Wei et al. (13 authors)
+**Authors:** Junzhe Wu, Mingrui Yu, Tiao Tan, Zheng Li, Jiaqi Sun et al. (9 authors)
 
-**Published:** 2026-12-07 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
+**Published:** 2026-12-13 | **Categories:** cs.CV, cs.AI | **Relevance:** ★★★☆☆
 
-**Why surfaced:** "egocentric video" in abstract; project page; code repo
+**Why surfaced:** "egocentric video" in title; 3 distinct keyword hits; posted in last 2 days
 
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.10741) | [PDF](https://arxiv.org/pdf/2612.10741) | [Project Page](https://yuewangwe.github.io/WE-Dream/) | [Code](https://github.com/YueWangWE/WE-Dream)
+**Links:** [arXiv](https://arxiv.org/abs/2612.20864) | [PDF](https://arxiv.org/pdf/2612.20864)
 
 <details>
 <summary>Abstract</summary>
 
-We introduce WE-Dream, a 16B-parameter humanoid world-action foundation model that transfers experience from up to 10k hours of human egocentric video to whole-body control through latent-action pretraining. We equip WE-Dream with routed attention to enable efficient action-only inference without generating future video. To evaluate both task acquisition and generalization, we introduce a room-scale real-robot benchmark built around nine long-horizon household tasks. We jointly post-train WE-Dream on these tasks to obtain a single generalist policy for Unitree G1, and evaluate its in-distribut...
+Egocentric human videos offer a scalable source of demonstrations for dexterous robot learning. Turning these videos into 3D interaction data, however, requires recovering hands, objects, and how they move relative to each other. Although multi-stage recovery pipelines are increasingly used, existing benchmarks mainly test individual components or assume that object annotations are provided. It remains unclear whether complete pipelines work reliably across diverse videos. We introduce EgoHOIR, a system-level benchmark for complete hand-object interaction recovery from egocentric RGB video. Gi...
 
 </details>
 
@@ -66,13 +136,11 @@ We introduce WE-Dream, a 16B-parameter humanoid world-action foundation model th
 <summary>Share</summary>
 
 ```
-WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention
+EgoHOIR: A Benchmark for Hand-Object Interaction Recovery from Egocentric Video
 
-We introduce WE-Dream, a 16B-parameter humanoid world-action foundation model that transfers experience from up to 10k hours of human egocentric video to whole-body control through latent-action pretraining.
+Egocentric human videos offer a scalable source of demonstrations for dexterous robot learning.
 
-arXiv: https://arxiv.org/abs/2612.10741
-Project page: https://yuewangwe.github.io/WE-Dream/
-Code: https://github.com/YueWangWE/WE-Dream
+arXiv: https://arxiv.org/abs/2612.20864
 
 #egocentric #robotlearning
 ```
@@ -153,20 +221,20 @@ Project page: https://irvlutd.github.io/EgoREACH/
 
 ---
 
-### [EMBODY: From Egocentric Human Demonstrations to Whole-Body Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.10702)
+### [EgoWrist: Reconstructing World-Space Hand Interaction from Head and Wrist Videos](https://arxiv.org/abs/2612.22525)
 
-**Authors:** Ilyass Taouil, Jim Yun-Jin Li, Tuba Girgin, Angela Schoellig, Angela Dai et al. (6 authors)
+**Authors:** Naru Suzuki, Takehiko Ohkawa, Satoshi Ikehata, Yoichi Sato, Shuhei Kurita
 
-**Published:** 2026-12-07 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-14 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "egocentric human" in title; 2 distinct keyword hits
+**Why surfaced:** "egocentric video" in abstract; project page; posted in last 2 days
 
-**Links:** [arXiv](https://arxiv.org/abs/2612.10702) | [PDF](https://arxiv.org/pdf/2612.10702)
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.22525) | [PDF](https://arxiv.org/pdf/2612.22525) | [Project Page](https://narusuzuki.github.io/projects/egowrist/)
 
 <details>
 <summary>Abstract</summary>
 
-Egocentric videos are a scalable source of everyday loco-manipulation demonstrations that anyone can record during daily life. Learning from them, however, requires reconstructing partially observed human-object interactions and adapting human motion to the robot's physical constraints. We present EMBODY, to our knowledge the first method to produce physically plausible, dexterous whole-body loco-manipulation of both rigid and articulated objects for a humanoid, learned from egocentric videos alone. From a single video, EMBODY reconstructs the person's motion, the objects, and their interactio...
+Reconstructing hand motion and contact from egocentric video is important for AR/VR and robot learning. Egocentric hand reconstruction has largely focused on head-mounted video, while human demonstrations for robotics are increasingly recorded with head and wrist cameras. Head views alone often miss fingers and contact regions due to occlusion or a limited field of view; wrist views provide complementary observations. We present EgoWrist, a framework for reconstructing world-space hand motion and estimating dense hand-object contact from synchronized head and dual-wrist RGB videos. EgoWristSyn...
 
 </details>
 
@@ -174,11 +242,12 @@ Egocentric videos are a scalable source of everyday loco-manipulation demonstrat
 <summary>Share</summary>
 
 ```
-EMBODY: From Egocentric Human Demonstrations to Whole-Body Humanoid Loco-Manipulation
+EgoWrist: Reconstructing World-Space Hand Interaction from Head and Wrist Videos
 
-Egocentric videos are a scalable source of everyday loco-manipulation demonstrations that anyone can record during daily life.
+Reconstructing hand motion and contact from egocentric video is important for AR/VR and robot learning.
 
-arXiv: https://arxiv.org/abs/2612.10702
+arXiv: https://arxiv.org/abs/2612.22525
+Project page: https://narusuzuki.github.io/projects/egowrist/
 
 #egocentric #robotlearning
 ```
@@ -221,20 +290,20 @@ arXiv: https://arxiv.org/abs/2612.16424
 
 ---
 
-### [EgoIDK: Benchmarking Abstention under Missing Visual Evidence in Egocentric Videos](https://arxiv.org/abs/2612.11598)
+### [CoMaR: Collecting Contact Map Representation for Cross-Embodiment Dexterous Manipulation](https://arxiv.org/abs/2612.22294)
 
-**Authors:** Davide Berasi, Luca Zanella, Yongqin Xian, Alessio Tonioni, Elisa Ricci et al. (6 authors)
+**Authors:** Jia Zuo, Tianhao Long, Yuyang Cai, Shiqi Pan, Junyi Chen et al. (15 authors)
 
-**Published:** 2026-12-07 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-14 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "egocentric video" in title; 2 distinct keyword hits
+**Why surfaced:** "egocentric video" in abstract; posted in last 2 days
 
-**Links:** [arXiv](https://arxiv.org/abs/2612.11598) | [PDF](https://arxiv.org/pdf/2612.11598)
+**Links:** [arXiv](https://arxiv.org/abs/2612.22294) | [PDF](https://arxiv.org/pdf/2612.22294)
 
 <details>
 <summary>Abstract</summary>
 
-Video question answering typically assumes that every question can be answered. However, egocentric videos often violate this assumption: wearable cameras leave relevant details out of frame, occluded, or blurred, so a reliable assistant must abstain rather than guess. Yet existing benchmarks ignore such naturally unanswerable cases, and instead construct unanswerability through false premises or synthetic manipulations. We identify an overlooked source of naturally missing evidence in the #unsure tags that Ego4D narrators used to mark visual details they could not identify. Using this signal,...
+Morphological differences across human and robot hands break motion-centric transfer of dexterous demonstrations: copying joint angles misplaces contacts, while matching fingertips ignores the rest of the hand. Since hands act on objects only through surface contact, we introduce CoMaR (Contact Map Representation), a morphology-agnostic interface encoding timed 3D contact positions, normals, and forces (t, p, n, f) in the head-camera frame. To capture CoMaR with high fidelity, broad capability, and high efficiency simultaneously, we build a wearable system rigidly mounting 241 full-finger taxe...
 
 </details>
 
@@ -242,11 +311,11 @@ Video question answering typically assumes that every question can be answered. 
 <summary>Share</summary>
 
 ```
-EgoIDK: Benchmarking Abstention under Missing Visual Evidence in Egocentric Videos
+CoMaR: Collecting Contact Map Representation for Cross-Embodiment Dexterous Manipulation
 
-Video question answering typically assumes that every question can be answered.
+Morphological differences across human and robot hands break motion-centric transfer of dexterous demonstrations: copying joint angles misplaces contacts, while matching fingertips ignores the rest of the hand.
 
-arXiv: https://arxiv.org/abs/2612.11598
+arXiv: https://arxiv.org/abs/2612.22294
 
 #egocentric #robotlearning
 ```
@@ -315,6 +384,40 @@ GazeMem: Gaze-Guided Object Memory for Long Egocentric Video Question Answering
 A wearable assistant could help users recall details from past activities, such as where they left a water bottle, which requires locating relevant object observations within hours or days of video.
 
 arXiv: https://arxiv.org/abs/2612.14510
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [MTC 2.0: An Immersive Data Collection System for Humanoid Tasks in Cluttered Spaces](https://arxiv.org/abs/2612.19352)
+
+**Authors:** Beichen Wang, Malek Swilam, Xuesu Xiao
+
+**Published:** 2026-12-11 | **Categories:** cs.RO | **Relevance:** ★☆☆☆☆
+
+**Why surfaced:** "egocentric video" in abstract
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.19352) | [PDF](https://arxiv.org/pdf/2612.19352)
+
+<details>
+<summary>Abstract</summary>
+
+For humanoid robots to be deployed in cluttered real-world environments, they must tightly coordinate their whole-body movements with hand-object interactions---for example, crawling on the floor to reach an object under a sofa. Learning to perform such tasks from humans requires demonstrations that pair accurate environment geometry with whole-body motions, including articulated hand movements. Existing data collection systems struggle to acquire such data at scale: in-the-wild capture relies on egocentric video or wearable trackers, which suffer from noisy geometry estimation and sparse pose...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+MTC 2.0: An Immersive Data Collection System for Humanoid Tasks in Cluttered Spaces
+
+For humanoid robots to be deployed in cluttered real-world environments, they must tightly coordinate their whole-body movements with hand-object interactions---for example, crawling on the floor to reach an object un...
+
+arXiv: https://arxiv.org/abs/2612.19352
 
 #egocentric #robotlearning
 ```
@@ -429,7 +532,7 @@ arXiv: https://arxiv.org/abs/2612.14691
 
 **Authors:** Nedko Savov, Sombit Dey, Lorenzo Venturoli, Danda Pani Paudel, Xi Wang et al. (6 authors)
 
-**Published:** 2026-12-08 | **Categories:** cs.CV | **Relevance:** ★☆☆☆☆
+**Published:** 2026-12-08 (updated 2026-12-13) | **Categories:** cs.CV | **Relevance:** ★☆☆☆☆
 
 **Why surfaced:** "world model" in abstract
 

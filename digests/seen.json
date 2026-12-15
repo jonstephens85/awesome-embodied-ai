@@ -17915,7 +17915,7 @@
   },
   "2612.13580": {
     "first_seen": "2026-12-09",
-    "title": "FlashRUA: Slow-Early, Fast-Late Robot-Use Agents via Amortized Action Queues and Quick Preemption",
+    "title": "FlashRUA: Slow-Early, Fast-Late Robot-Use Agents via Amortized Action Queues, Quick Preemption, and Queue-Level RL",
     "topics": [
       "vla"
     ]
@@ -18470,7 +18470,7 @@
   },
   "2612.17126": {
     "first_seen": "2026-12-11",
-    "title": "Boosting Driving World Models with LiDAR Supervision",
+    "title": "JoLI: Boosting Driving World Models with LiDAR Supervision",
     "topics": [
       "world_models"
     ]
@@ -18670,6 +18670,449 @@
     "title": "ArcheOne-3D: Grounding Any 3D Object in the Wild",
     "topics": [
       "vla"
+    ]
+  },
+  "2612.19163": {
+    "first_seen": "2026-12-15",
+    "title": "JEPAGeneralist: Generalizing Action-Conditioned Latent World Models with Video Model Rewards",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.19224": {
+    "first_seen": "2026-12-15",
+    "title": "Forward Proposals, Backward Anchors: Bidirectional Planning in Hierarchical World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.19314": {
+    "first_seen": "2026-12-15",
+    "title": "Robotic Reward-R1: RL-Based Reward Model Training for World-Model-Driven VLA Policy",
+    "topics": [
+      "vla",
+      "world_models"
+    ]
+  },
+  "2612.19352": {
+    "first_seen": "2026-12-15",
+    "title": "MTC 2.0: An Immersive Data Collection System for Humanoid Tasks in Cluttered Spaces",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.19374": {
+    "first_seen": "2026-12-15",
+    "title": "From Representation Learning to Reshaping Latent Geometry in World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.19468": {
+    "first_seen": "2026-12-15",
+    "title": "Phoenix: Cooperative CPU-GPU Scheduling with Automatic Deadline Discovery for Reliable Physical AI Pipelines",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.19475": {
+    "first_seen": "2026-12-15",
+    "title": "Bri4Dge: Bridging Agent Reasoning with World Model Prediction through 4D Point Steering",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.19612": {
+    "first_seen": "2026-12-15",
+    "title": "Learning Where to Look: Privileged Observation-Goal Distillation for Active VLA Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.19715": {
+    "first_seen": "2026-12-15",
+    "title": "EASE: Guiding Vision-Language-Action Model Quantization with Execution-Aware Sensitivity",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.19717": {
+    "first_seen": "2026-12-15",
+    "title": "KeyTree: Efficient RL Post-Training for Interactive Robot World Models with Adaptive Prefix Trees",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.19747": {
+    "first_seen": "2026-12-15",
+    "title": "ForensicWorld: A Residual World Model of Authentic Imaging for Generalizable Image Manipulation Localization",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.19749": {
+    "first_seen": "2026-12-15",
+    "title": "LRTI: Latent Real-Time Iteration for Per-Step Feedback in World-Model Planning",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.19798": {
+    "first_seen": "2026-12-15",
+    "title": "Reshaping Action Flow: Behavior Correction for Flow-Matching Vision-Language-Action Policies",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.19892": {
+    "first_seen": "2026-12-15",
+    "title": "Ego-MINT: Learning Generalist Manipulation Policies from Ego-Centric Human and Robot Data",
+    "topics": [
+      "egocentric_data",
+      "vla"
+    ]
+  },
+  "2612.19947": {
+    "first_seen": "2026-12-15",
+    "title": "Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.20084": {
+    "first_seen": "2026-12-15",
+    "title": "IndoorUAV-v2: Benchmarking Indoor Vision-Language UAV Navigation at Larger Scale and Higher Fidelity",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.20098": {
+    "first_seen": "2026-12-15",
+    "title": "RingMo-World: A World Modeling Framework for Dynamic Remote Sensing Perception, Understanding, Prediction, and Generation",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.20149": {
+    "first_seen": "2026-12-15",
+    "title": "Planning Far by Imagining Near: Long-Horizon Control with Short-Horizon World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.20225": {
+    "first_seen": "2026-12-15",
+    "title": "Deletion Tuning for JEPA World Models: Subtractive Adaptation for Robot Control",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.20272": {
+    "first_seen": "2026-12-15",
+    "title": "Hierarchical Reinforcement Learning with Temporally-extended Latent Action World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.20552": {
+    "first_seen": "2026-12-15",
+    "title": "Stage-Wise Deterministic Inference for Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.20788": {
+    "first_seen": "2026-12-15",
+    "title": "APXInf-RACE: An Efficient Robot-Use Agent System via Cloud-Edge Collaboration from Routing Policy Search to Execution",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.20857": {
+    "first_seen": "2026-12-15",
+    "title": "AVATAR: Accelerating Flow-Based Action Policies via Adaptive Velocity Allocation across Trajectory and Refinement",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.20864": {
+    "first_seen": "2026-12-15",
+    "title": "EgoHOIR: A Benchmark for Hand-Object Interaction Recovery from Egocentric Video",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.20875": {
+    "first_seen": "2026-12-15",
+    "title": "Fast World Models Without Losing Sight of Objects",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.21000": {
+    "first_seen": "2026-12-15",
+    "title": "I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.21026": {
+    "first_seen": "2026-12-15",
+    "title": "One Set, Every Step: Horizon-Resolved Token Pruning for Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.21044": {
+    "first_seen": "2026-12-15",
+    "title": "SemAct-VLA: Causal Mask-to-Action Tuning for Online Target Rebinding",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.21161": {
+    "first_seen": "2026-12-15",
+    "title": "Which VLAs Learn a Grasp That Transfers to New Object Positions?",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.21260": {
+    "first_seen": "2026-12-15",
+    "title": "Don't Shoot from One End: A Preplay Planner for Frozen JEPA World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.21340": {
+    "first_seen": "2026-12-15",
+    "title": "TATE: Teleoperation-Anchored Transformation of Egocentric Data for Robot Learning",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.21380": {
+    "first_seen": "2026-12-15",
+    "title": "DriveDistill: A Unified Distillation Framework for Real-Time Autonomous Driving with Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.21396": {
+    "first_seen": "2026-12-15",
+    "title": "Beyond Force History: Coupled Force-Displacement Encoding and Active Probing for Contact-Rich VLAs",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.21440": {
+    "first_seen": "2026-12-15",
+    "title": "WorldEdit: Agents Edit the Weights, a Differentiable World Model Checks and Refines Them",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.21441": {
+    "first_seen": "2026-12-15",
+    "title": "Cross-Terrain VLA: Vision-Language-Action Learning for Coordinated Quadrupedal Mobile Manipulation across Terrains",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.21448": {
+    "first_seen": "2026-12-15",
+    "title": "Reasoning, Planning, Action: Physical-structured reasoning and dynamic planning for Articulated Object Manipulation Policy Learning",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.21472": {
+    "first_seen": "2026-12-15",
+    "title": "Physics-Aware World Model and Grouped MPPI Control for Product Firing Quality in a Roller Kiln Physics Twin",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.21649": {
+    "first_seen": "2026-12-15",
+    "title": "Turning Actions Against Policies: Adversarial 3D Objects for Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.21666": {
+    "first_seen": "2026-12-15",
+    "title": "CAPE-VLA: Correntropy-Based Progressive Robust Learning for Continuous-Action VLA Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.21677": {
+    "first_seen": "2026-12-15",
+    "title": "ActAlign: Action-Aware Representation Alignment for Generalizable Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.21757": {
+    "first_seen": "2026-12-15",
+    "title": "GET-VLA: Grounded Execution Tokens for Compact Vision-Language-Action Policies",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.21781": {
+    "first_seen": "2026-12-15",
+    "title": "Vision-Grounded Metric Primitives for Precise and Compositional Robotic Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.21809": {
+    "first_seen": "2026-12-15",
+    "title": "Policy-Conditioned Agentic Teaching: LLMs as Teachers that Improve VLA Performance at the Competence Frontier",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.21930": {
+    "first_seen": "2026-12-15",
+    "title": "InSpatio-R2S2R: An Open-Source Real-to-Sim-to-Real System for Learning Robot Manipulation from Simulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.22083": {
+    "first_seen": "2026-12-15",
+    "title": "Can an Optimizer Agent Replace a Learning-Rate Sweep? A Diagnostic Study of Agent-in-the-Loop Optimization for VLA Post-Training",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.22178": {
+    "first_seen": "2026-12-15",
+    "title": "Emerge-Harness: Harnessing Skill-Specialized VLA for Robot Use Agent System",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.22199": {
+    "first_seen": "2026-12-15",
+    "title": "Emerge-ICL: A Unified Interaction Context for Robot Use Agent System",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.22208": {
+    "first_seen": "2026-12-15",
+    "title": "KA-VLA: A Kinematics-Aware Vision-Language-Action Model for Cross-Embodiment Transfer",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.22290": {
+    "first_seen": "2026-12-15",
+    "title": "Progress-aware Visual Token Pruning for Efficient Vision-Language-Action Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.22294": {
+    "first_seen": "2026-12-15",
+    "title": "CoMaR: Collecting Contact Map Representation for Cross-Embodiment Dexterous Manipulation",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.22322": {
+    "first_seen": "2026-12-15",
+    "title": "Planning from Imitation: Slow Features and On-Policy Data for JEPA World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.22331": {
+    "first_seen": "2026-12-15",
+    "title": "Drift-JEPA: Drift-Aware Joint-Embedding Predictive World Models for Long-Horizon Visual Planning",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.22349": {
+    "first_seen": "2026-12-15",
+    "title": "SuperDexGen: Generating Dexterous Manipulation Demonstrations from Egocentric Human Videos via Hand-Object Tracking and Contact-Guided Curriculum Learning",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.22363": {
+    "first_seen": "2026-12-15",
+    "title": "CP-VLA: Coding Prior-Guided Visual Token Pruning for Efficient Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.22525": {
+    "first_seen": "2026-12-15",
+    "title": "EgoWrist: Reconstructing World-Space Hand Interaction from Head and Wrist Videos",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.22529": {
+    "first_seen": "2026-12-15",
+    "title": "I-HWM: Identifiable Phase Space for Hamiltonian World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.22644": {
+    "first_seen": "2026-12-15",
+    "title": "Collective Robot Learning through Shared Motor Experience",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.22746": {
+    "first_seen": "2026-12-15",
+    "title": "ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.22772": {
+    "first_seen": "2026-12-15",
+    "title": "Direct Text-Driven Humanoid Control as Motion Diffusion",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.22806": {
+    "first_seen": "2026-12-15",
+    "title": "Operator Language Model: a world model of PDEs with the precision of numerical solvers",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.22954": {
+    "first_seen": "2026-12-15",
+    "title": "Don't Retrain, Re-Frame: Kinematic Re-Anchoring as a Geometric Interface for Spatial Generalization of Frozen VLAs",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.22959": {
+    "first_seen": "2026-12-15",
+    "title": "AtomHarness: Atomic-Level Harnessing for Efficient Agentic Robots",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.22962": {
+    "first_seen": "2026-12-15",
+    "title": "SuperSafe: Safe Humanoid Whole-Body Control via Constrained Reinforcement Learning",
+    "topics": [
+      "world_models"
     ]
   }
 }
