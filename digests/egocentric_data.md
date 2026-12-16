@@ -2,7 +2,7 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-12-15 15:50 UTC
+**Last updated:** 2026-12-16 07:37 UTC
 
 **Papers shown:** 16 (relevance ≥ 2, last 7 days)
 
@@ -115,77 +115,6 @@ Project page: https://kevin2000a.github.io/lend_me_your_hands/
 
 ---
 
-### [EgoHOIR: A Benchmark for Hand-Object Interaction Recovery from Egocentric Video](https://arxiv.org/abs/2612.20864)
-
-**Authors:** Junzhe Wu, Mingrui Yu, Tiao Tan, Zheng Li, Jiaqi Sun et al. (9 authors)
-
-**Published:** 2026-12-13 | **Categories:** cs.CV, cs.AI | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "egocentric video" in title; 3 distinct keyword hits; posted in last 2 days
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.20864) | [PDF](https://arxiv.org/pdf/2612.20864)
-
-<details>
-<summary>Abstract</summary>
-
-Egocentric human videos offer a scalable source of demonstrations for dexterous robot learning. Turning these videos into 3D interaction data, however, requires recovering hands, objects, and how they move relative to each other. Although multi-stage recovery pipelines are increasingly used, existing benchmarks mainly test individual components or assume that object annotations are provided. It remains unclear whether complete pipelines work reliably across diverse videos. We introduce EgoHOIR, a system-level benchmark for complete hand-object interaction recovery from egocentric RGB video. Gi...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-EgoHOIR: A Benchmark for Hand-Object Interaction Recovery from Egocentric Video
-
-Egocentric human videos offer a scalable source of demonstrations for dexterous robot learning.
-
-arXiv: https://arxiv.org/abs/2612.20864
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [ExoRoute: Activity-Aware Exocentric Conditioning for Exocentric-to-Egocentric Video Generation](https://arxiv.org/abs/2612.13049)
-
-**Authors:** Xingyue Wang, Jiun Tian Hoe, Ping Hu, Yap-Peng Tan
-
-**Published:** 2026-12-08 | **Categories:** cs.CV, cs.MM | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "egocentric video" in title; 2 distinct keyword hits; code repo
-
-**Also relevant to:** World Models
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.13049) | [PDF](https://arxiv.org/pdf/2612.13049) | [Code](https://github.com/xywang000/ExoRoute)
-
-<details>
-<summary>Abstract</summary>
-
-Exocentric-to-egocentric video generation aims to synthesize first-person videos from corresponding third-person videos, potentially supporting world models and robotics that require first-person perception. This task remains challenging because the two views differ drastically in visual perspective and interaction focus, resulting in weak spatial correspondence. Existing methods commonly build an explicit spatial bridge to the target view: some rely on direct target-view cues (e.g., camera pose or seed frames) that are often unavailable in practical settings; others estimate structural proxie...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-ExoRoute: Activity-Aware Exocentric Conditioning for Exocentric-to-Egocentric Video Generation
-
-Exocentric-to-egocentric video generation aims to synthesize first-person videos from corresponding third-person videos, potentially supporting world models and robotics that require first-person perception.
-
-arXiv: https://arxiv.org/abs/2612.13049
-Code: https://github.com/xywang000/ExoRoute
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
 ### [EgoREACH: A Real-World Egocentric Dataset of Actions, Camera Trajectories, and 3D Hand Poses at Work](https://arxiv.org/abs/2612.17667)
 
 **Authors:** Jikai Wang, Tianrui Wang, Justin Yue, Bowen Wen, Ziqian Wang et al. (9 authors)
@@ -256,6 +185,108 @@ Project page: https://narusuzuki.github.io/projects/egowrist/
 
 ---
 
+### [EgoHOIR: A Benchmark for Hand-Object Interaction Recovery from Egocentric Video](https://arxiv.org/abs/2612.20864)
+
+**Authors:** Junzhe Wu, Mingrui Yu, Tiao Tan, Zheng Li, Jiaqi Sun et al. (9 authors)
+
+**Published:** 2026-12-13 | **Categories:** cs.CV, cs.AI | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric video" in title; 3 distinct keyword hits
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.20864) | [PDF](https://arxiv.org/pdf/2612.20864)
+
+<details>
+<summary>Abstract</summary>
+
+Egocentric human videos offer a scalable source of demonstrations for dexterous robot learning. Turning these videos into 3D interaction data, however, requires recovering hands, objects, and how they move relative to each other. Although multi-stage recovery pipelines are increasingly used, existing benchmarks mainly test individual components or assume that object annotations are provided. It remains unclear whether complete pipelines work reliably across diverse videos. We introduce EgoHOIR, a system-level benchmark for complete hand-object interaction recovery from egocentric RGB video. Gi...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+EgoHOIR: A Benchmark for Hand-Object Interaction Recovery from Egocentric Video
+
+Egocentric human videos offer a scalable source of demonstrations for dexterous robot learning.
+
+arXiv: https://arxiv.org/abs/2612.20864
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [StepGauss: Reconstructing Evolving 3D Scenes from Egocentric Videos](https://arxiv.org/abs/2612.24275)
+
+**Authors:** Zitong Huang, Ziwei Chen, Jinbao Wang, Feng Zheng
+
+**Published:** 2026-12-15 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric video" in title; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.24275) | [PDF](https://arxiv.org/pdf/2612.24275)
+
+<details>
+<summary>Abstract</summary>
+
+Reconstructing evolving 3D scenes from egocentric videos remains challenging, as frequent human-object interactions under rapid camera motion not only introduce transient dynamics, but also continuously alter the surrounding environment. Foreground-background decomposition methods tackle unannotated monocular videos by decoupling transient motion into a deformable foreground and assigning persistent geometry to a 3D background, enabling both distractor-free scene reconstruction and coherent dynamic modeling. However, existing decomposition methods assume a single time-invariant background shar...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+StepGauss: Reconstructing Evolving 3D Scenes from Egocentric Videos
+
+Reconstructing evolving 3D scenes from egocentric videos remains challenging, as frequent human-object interactions under rapid camera motion not only introduce transient dynamics, but also continuously alter the surr...
+
+arXiv: https://arxiv.org/abs/2612.24275
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [EgoAhead: Egocentric Human Motion Understanding with Joint Video-Motion Prediction](https://arxiv.org/abs/2612.24441)
+
+**Authors:** Jingyang Ke, You Zhang, Weihan Li, Yule Wang, Anqi Wu et al. (6 authors)
+
+**Published:** 2026-12-15 | **Categories:** cs.CV, cs.LG | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric human" in title; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.24441) | [PDF](https://arxiv.org/pdf/2612.24441)
+
+<details>
+<summary>Abstract</summary>
+
+Understanding and anticipating human motion from egocentric observations is a key task for proactive AR/XR and embodied assistants. Existing egocentric behavior understanding models are typically trained only to describe the current motion, while methods that narrate the wearer's future motion rely on precomputed 3D environment scene features, limiting their applicability in real-world settings. To address this gap, we introduce EgoAhead, a unified multimodal model trained jointly for motion narration and future video and pose prediction. EgoAhead extends a unified multimodal backbone with wea...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+EgoAhead: Egocentric Human Motion Understanding with Joint Video-Motion Prediction
+
+Understanding and anticipating human motion from egocentric observations is a key task for proactive AR/XR and embodied assistants.
+
+arXiv: https://arxiv.org/abs/2612.24441
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
 ### [Casual Exo2Ego: From Third-Person Recordings to First-Person Videos](https://arxiv.org/abs/2612.16424)
 
 **Authors:** Meng-Li Shih, Yu-Hsuan Yeh, Yu-Lun Liu, Brian Curless
@@ -282,6 +313,42 @@ Casual Exo2Ego: From Third-Person Recordings to First-Person Videos
 Generating a first-person video from a casual third-person recording requires showing the same activity from a very different viewpoint.
 
 arXiv: https://arxiv.org/abs/2612.16424
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [$Σ_0$: From Human Interaction and Motion to Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.23701)
+
+**Authors:** Zerong Guan, Xuhua Song, Duo Liu, Erxin Guo, Jiaxu Kang et al. (8 authors)
+
+**Published:** 2026-12-15 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "vision-language-action" in abstract; posted in last 2 days
+
+**Also relevant to:** Vision-Language-Action Models
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.23701) | [PDF](https://arxiv.org/pdf/2612.23701)
+
+<details>
+<summary>Abstract</summary>
+
+Humanoid loco-manipulation requires a robot to preserve a hand-object interaction while adapting its whole-body motion across varying initial states. Collecting synchronized whole-body teleoperation demonstrations is costly, yet egocentric videos offer scalable supervision at different action granularities: fine-grained wrist and fingertip trajectories capture object interaction, whereas sparse skeletal motion describes whole-body coordination. This supervision-execution asymmetry motivates learning the two priors separately and coupling them during robot control. We present $Σ_0$, a vision-la...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+$Σ_0$: From Human Interaction and Motion to Humanoid Loco-Manipulation
+
+Humanoid loco-manipulation requires a robot to preserve a hand-object interaction while adapting its whole-body motion across varying initial states.
+
+arXiv: https://arxiv.org/abs/2612.23701
 
 #egocentric #robotlearning
 ```
@@ -460,40 +527,6 @@ arXiv: https://arxiv.org/abs/2612.15177
 
 ---
 
-### [Scale2Act: Exploring Efficient Embodied Pretraining Recipe with Egocentric and Robot Experience](https://arxiv.org/abs/2612.13357)
-
-**Authors:** Tinghao Wang, Yang Ding, Xiaobao Wei
-
-**Published:** 2026-12-08 | **Categories:** cs.RO | **Relevance:** ★☆☆☆☆
-
-**Why surfaced:** "egocentric human" in abstract
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.13357) | [PDF](https://arxiv.org/pdf/2612.13357)
-
-<details>
-<summary>Abstract</summary>
-
-Egocentric human data offers a scalable source of manipulation experience for robot learning, yet how to integrate human experience with robot demonstrations for scalable embodied pretraining remains insufficiently explored. In Scale2Act, we conduct a series of experiments, collectively termed Scale2Act-Study, to systematically investigate data characteristics, the use of human experience, and pretraining strategies for efficient and scalable embodied learning. Building on these findings, we develop Scale2Act-Forge, a unified data curation pipeline that transforms human and robot experience in...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Scale2Act: Exploring Efficient Embodied Pretraining Recipe with Egocentric and Robot Experience
-
-Egocentric human data offers a scalable source of manipulation experience for robot learning, yet how to integrate human experience with robot demonstrations for scalable embodied pretraining remains insufficiently ex...
-
-arXiv: https://arxiv.org/abs/2612.13357
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
 ### [PROVE: Parsing Cross-View Steps, Relating Correspondence and Correctness, and Order-Aware Verification for Ego-to-Exo Imitation Error Detection](https://arxiv.org/abs/2612.14691)
 
 **Authors:** Xiang Li, Heqian Qiu, Zhaofeng Shi, Lanxiao Wang, Linfeng Xu et al. (6 authors)
@@ -520,42 +553,6 @@ PROVE: Parsing Cross-View Steps, Relating Correspondence and Correctness, and Or
 Imitation error detection asks whether an egocentric execution correctly reproduces a standard exocentric demonstration.
 
 arXiv: https://arxiv.org/abs/2612.14691
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [Journey Dataset: Connecting Scenes and Motion Along a 400km Walk](https://arxiv.org/abs/2612.12714)
-
-**Authors:** Nedko Savov, Sombit Dey, Lorenzo Venturoli, Danda Pani Paudel, Xi Wang et al. (6 authors)
-
-**Published:** 2026-12-08 (updated 2026-12-13) | **Categories:** cs.CV | **Relevance:** ★☆☆☆☆
-
-**Why surfaced:** "world model" in abstract
-
-**Also relevant to:** World Models
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.12714) | [PDF](https://arxiv.org/pdf/2612.12714)
-
-<details>
-<summary>Abstract</summary>
-
-Understanding and modeling the real world from the perspective of a moving observer is a key aspect of spatial intelligence. These capabilities enable intelligent systems to locate themselves, navigate their surroundings, and predict the consequences of actions. Three dataset properties are particularly important in this setting: diversity in scenes and motion supports generalization, scale in spatial and temporal coverage supports learning and testing over extended environments and trajectories, and spatiotemporal alignment connects the observer's view and motion to the surrounding scene. Yet...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Journey Dataset: Connecting Scenes and Motion Along a 400km Walk
-
-Understanding and modeling the real world from the perspective of a moving observer is a key aspect of spatial intelligence.
-
-arXiv: https://arxiv.org/abs/2612.12714
 
 #egocentric #robotlearning
 ```

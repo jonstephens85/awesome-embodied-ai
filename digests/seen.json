@@ -19114,5 +19114,316 @@
     "topics": [
       "world_models"
     ]
+  },
+  "2612.23083": {
+    "first_seen": "2026-12-16",
+    "title": "FleetAlign: Aligning Embodied Multi-Agent Systems against Compounding Gray Failure",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.23092": {
+    "first_seen": "2026-12-16",
+    "title": "BitVLA on an Edge FPGA: Ternary Vision-Language-Action Inference End to End",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.23105": {
+    "first_seen": "2026-12-16",
+    "title": "What Should a Planner Tell an Action Model? An Empirical Study of Context Conditioning in Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.23185": {
+    "first_seen": "2026-12-16",
+    "title": "Human, Meta-Human, Humanoid: One Small Step Toward Scaling Whole-Body Dexterous Humanoid Data from Third-Person Videos",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.23210": {
+    "first_seen": "2026-12-16",
+    "title": "RoboWorld4D: A Coherent 4D World Model Toward Real-Time Scene Forecasting for Robotic Manipulation",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.23371": {
+    "first_seen": "2026-12-16",
+    "title": "Rollout or Routine? A Frozen V-JEPA Predictor versus Workflow Priors for Surgical Step Anticipation",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.23479": {
+    "first_seen": "2026-12-16",
+    "title": "GazeSafe: A Multi-Arm Simulation Benchmark for Gaze-Guided Heavy-Load Assistance",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.23524": {
+    "first_seen": "2026-12-16",
+    "title": "A Few Minutes of Robot Motion Make Location Words Usable for a VLA",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.23596": {
+    "first_seen": "2026-12-16",
+    "title": "Super Visual Mimic: Learning Perceptive Humanoid Control in Hours",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.23627": {
+    "first_seen": "2026-12-16",
+    "title": "Knowing How Far Is Not Knowing Which Way: Robotics Progress Ranking Model for Test-Time Steering",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.23701": {
+    "first_seen": "2026-12-16",
+    "title": "$Σ_0$: From Human Interaction and Motion to Humanoid Loco-Manipulation",
+    "topics": [
+      "egocentric_data",
+      "vla"
+    ]
+  },
+  "2612.23741": {
+    "first_seen": "2026-12-16",
+    "title": "Lumo-2-PT: Post-Training Lumo-2 for Fine-Grained Language Control",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.23828": {
+    "first_seen": "2026-12-16",
+    "title": "Worlds Teach, Actions Execute: Decoupled World-to-Action Distillation for Robot Manipulation",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.23869": {
+    "first_seen": "2026-12-16",
+    "title": "A trainable world-model environment platform for embodied animal simulation",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.23894": {
+    "first_seen": "2026-12-16",
+    "title": "SIFT-VLA: Attention-Map-Free Relevance-Diversity Pruning for FlashAttention-Compatible Vision-Language-Action Inference",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.23913": {
+    "first_seen": "2026-12-16",
+    "title": "Cosmos-Latent-Policy: Video Foundation Model is Action Policy Learner in Latent Space",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.23995": {
+    "first_seen": "2026-12-16",
+    "title": "STAR: Stratified Invariance and Action Refinement Empower Tiny Policies to Rival Billion-Parameter VLAs",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.24082": {
+    "first_seen": "2026-12-16",
+    "title": "From Visual Priors to Actions: Vision-First Language-Conditioned Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.24127": {
+    "first_seen": "2026-12-16",
+    "title": "Realtime-VLA TURBO: Unlocking Faster-than-Demonstration Execution Without Retraining",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.24176": {
+    "first_seen": "2026-12-16",
+    "title": "Learning What Not to See: Saliency-Guided Counterfactual Recomposition for Robust Vision-Language-Action Policies",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.24257": {
+    "first_seen": "2026-12-16",
+    "title": "Internalizing Sensorimotor Foresight Without Goal Images: Brain-Inspired Goal-Free Predictive JEPA Approaches Calibrated Visual Subgoal Ceilings",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.24275": {
+    "first_seen": "2026-12-16",
+    "title": "StepGauss: Reconstructing Evolving 3D Scenes from Egocentric Videos",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.24279": {
+    "first_seen": "2026-12-16",
+    "title": "Agent-Guided Ensemble Planning: nuReasoning Challenge 2026 1st Place Solution",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.24283": {
+    "first_seen": "2026-12-16",
+    "title": "Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems",
+    "topics": [
+      "vla",
+      "world_models"
+    ]
+  },
+  "2612.24422": {
+    "first_seen": "2026-12-16",
+    "title": "CoFa-Plan: Compact Factorized World Models for Generative Visual Planning",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.24441": {
+    "first_seen": "2026-12-16",
+    "title": "EgoAhead: Egocentric Human Motion Understanding with Joint Video-Motion Prediction",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.24470": {
+    "first_seen": "2026-12-16",
+    "title": "Knowing Where to Go: Generalizing Mobile Manipulation to Unseen Environments from a Single Video",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.24488": {
+    "first_seen": "2026-12-16",
+    "title": "Film World Model: Films as Observations of Executable Worlds",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.24579": {
+    "first_seen": "2026-12-16",
+    "title": "PHASE: History-Aware Perception for Memory-Dependent Robot Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.24587": {
+    "first_seen": "2026-12-16",
+    "title": "World Models for Visual Fusion: Persistent Scene Estimation under Sensor Degradation",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.24612": {
+    "first_seen": "2026-12-16",
+    "title": "CHIMERA: Compact Hybrid Intelligence for Precise Long-Horizon Robotic Assembly",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.24638": {
+    "first_seen": "2026-12-16",
+    "title": "Learning Motion Priors for Robust Human-Like Path-Conditioned Humanoid Whole-Body Control",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.24678": {
+    "first_seen": "2026-12-16",
+    "title": "WeaveVLA: Should Long-Horizon Robot Policies Keep Their Weights Fixed?",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.24688": {
+    "first_seen": "2026-12-16",
+    "title": "Think, SteerACT, and Verify: Orchestrating Intent-Driven Robot Systems in Real Time",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.24777": {
+    "first_seen": "2026-12-16",
+    "title": "Predicting Semantic Latents for Robust and Efficient World-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.24820": {
+    "first_seen": "2026-12-16",
+    "title": "Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.24835": {
+    "first_seen": "2026-12-16",
+    "title": "Anneal: Hand Pose, Camera Trajectory, and Action Language from a Single World Model for Egocentric Video",
+    "topics": [
+      "egocentric_data",
+      "world_models"
+    ]
+  },
+  "2612.24864": {
+    "first_seen": "2026-12-16",
+    "title": "Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.24874": {
+    "first_seen": "2026-12-16",
+    "title": "Resolving Rotational Ambiguity in JEPA World Models with Anisotropic Predictors",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.24933": {
+    "first_seen": "2026-12-16",
+    "title": "HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.24998": {
+    "first_seen": "2026-12-16",
+    "title": "Grounding Dexterous World Action Models in Physical Representations",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.24999": {
+    "first_seen": "2026-12-16",
+    "title": "Hierarchical Policy Learning for Dexterous Manipulation: Status and Future",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.25010": {
+    "first_seen": "2026-12-16",
+    "title": "CSVR: Code as a World Simulator, Video Models as Real-Time Renderers",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.25011": {
+    "first_seen": "2026-12-16",
+    "title": "BADAS-3-Edge: A Driving World Model That Runs on the Dashcam",
+    "topics": [
+      "world_models"
+    ]
   }
 }
