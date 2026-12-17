@@ -2,9 +2,9 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-12-16 22:54 UTC
+**Last updated:** 2026-12-17 01:58 UTC
 
-**Papers shown:** 16 (relevance ≥ 2, last 7 days)
+**Papers shown:** 11 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
 
@@ -16,7 +16,7 @@ Papers on egocentric / first-person video datasets and learning robot or embodie
 
 **Published:** 2026-12-14 | **Categories:** cs.RO | **Relevance:** ★★★★☆
 
-**Why surfaced:** "egocentric human" in title; 3 distinct keyword hits; project page; posted in last 2 days
+**Why surfaced:** "egocentric human" in title; 3 distinct keyword hits; project page
 
 **Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.22349) | [PDF](https://arxiv.org/pdf/2612.22349) | [Project Page](https://superdexgen-project.pages.dev/)
 
@@ -51,7 +51,7 @@ Project page: https://superdexgen-project.pages.dev/
 
 **Published:** 2026-12-14 | **Categories:** cs.RO | **Relevance:** ★★★★☆
 
-**Why surfaced:** "egocentric data" in title; 4 distinct keyword hits; code repo; posted in last 2 days
+**Why surfaced:** "egocentric data" in title; 4 distinct keyword hits; code repo
 
 **Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.21340) | [PDF](https://arxiv.org/pdf/2612.21340) | [Code](https://github.com/Agentic-Intelligence-Lab/TATE)
 
@@ -72,41 +72,6 @@ Egocentric human videos offer a scalable source of manipulation demonstrations, 
 
 arXiv: https://arxiv.org/abs/2612.21340
 Code: https://github.com/Agentic-Intelligence-Lab/TATE
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models](https://arxiv.org/abs/2612.15069)
-
-**Authors:** Kaiwen Song, Tenghui Wang, Kerui Ren, Yuping He, Jinkai Cui et al. (11 authors)
-
-**Published:** 2026-12-09 (updated 2026-12-10) | **Categories:** cs.RO | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "egocentric video" in abstract; 4 distinct keyword hits; project page
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.15069) | [PDF](https://arxiv.org/pdf/2612.15069) | [Project Page](https://kevin2000a.github.io/lend_me_your_hands/)
-
-<details>
-<summary>Abstract</summary>
-
-Egocentric human video is becoming an increasingly abundant source of manipulation data, yet its value for robot learning remains poorly understood. Existing studies establish that egocentric pretraining benefits robot policies and that the benefit grows with scale, but they differ in how the data is used, which makes it difficult to determine what drives the benefit and how it compares with that of robot data. We therefore first determine how egocentric data should be used, through a controlled study of egocentric pretraining for world action models that varies one design choice at a time und...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Lend Me Your Hands: Exploring Egocentric-Only Pretraining of World Action Models
-
-Egocentric human video is becoming an increasingly abundant source of manipulation data, yet its value for robot learning remains poorly understood.
-
-arXiv: https://arxiv.org/abs/2612.15069
-Project page: https://kevin2000a.github.io/lend_me_your_hands/
 
 #egocentric #robotlearning
 ```
@@ -142,41 +107,6 @@ Capturing diverse human manipulation skills in real-world environments is essent
 
 arXiv: https://arxiv.org/abs/2612.17667
 Project page: https://irvlutd.github.io/EgoREACH/
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [EgoWrist: Reconstructing World-Space Hand Interaction from Head and Wrist Videos](https://arxiv.org/abs/2612.22525)
-
-**Authors:** Naru Suzuki, Takehiko Ohkawa, Satoshi Ikehata, Yoichi Sato, Shuhei Kurita
-
-**Published:** 2026-12-14 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "egocentric video" in abstract; project page; posted in last 2 days
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.22525) | [PDF](https://arxiv.org/pdf/2612.22525) | [Project Page](https://narusuzuki.github.io/projects/egowrist/)
-
-<details>
-<summary>Abstract</summary>
-
-Reconstructing hand motion and contact from egocentric video is important for AR/VR and robot learning. Egocentric hand reconstruction has largely focused on head-mounted video, while human demonstrations for robotics are increasingly recorded with head and wrist cameras. Head views alone often miss fingers and contact regions due to occlusion or a limited field of view; wrist views provide complementary observations. We present EgoWrist, a framework for reconstructing world-space hand motion and estimating dense hand-object contact from synchronized head and dual-wrist RGB videos. EgoWristSyn...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-EgoWrist: Reconstructing World-Space Hand Interaction from Head and Wrist Videos
-
-Reconstructing hand motion and contact from egocentric video is important for AR/VR and robot learning.
-
-arXiv: https://arxiv.org/abs/2612.22525
-Project page: https://narusuzuki.github.io/projects/egowrist/
 
 #egocentric #robotlearning
 ```
@@ -287,6 +217,41 @@ arXiv: https://arxiv.org/abs/2612.24441
 
 ---
 
+### [EgoWrist: Reconstructing World-Space Hand Interaction from Head and Wrist Videos](https://arxiv.org/abs/2612.22525)
+
+**Authors:** Naru Suzuki, Takehiko Ohkawa, Satoshi Ikehata, Yoichi Sato, Shuhei Kurita
+
+**Published:** 2026-12-14 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric video" in abstract; project page
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.22525) | [PDF](https://arxiv.org/pdf/2612.22525) | [Project Page](https://narusuzuki.github.io/projects/egowrist/)
+
+<details>
+<summary>Abstract</summary>
+
+Reconstructing hand motion and contact from egocentric video is important for AR/VR and robot learning. Egocentric hand reconstruction has largely focused on head-mounted video, while human demonstrations for robotics are increasingly recorded with head and wrist cameras. Head views alone often miss fingers and contact regions due to occlusion or a limited field of view; wrist views provide complementary observations. We present EgoWrist, a framework for reconstructing world-space hand motion and estimating dense hand-object contact from synchronized head and dual-wrist RGB videos. EgoWristSyn...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+EgoWrist: Reconstructing World-Space Hand Interaction from Head and Wrist Videos
+
+Reconstructing hand motion and contact from egocentric video is important for AR/VR and robot learning.
+
+arXiv: https://arxiv.org/abs/2612.22525
+Project page: https://narusuzuki.github.io/projects/egowrist/
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
 ### [Casual Exo2Ego: From Third-Person Recordings to First-Person Videos](https://arxiv.org/abs/2612.16424)
 
 **Authors:** Meng-Li Shih, Yu-Hsuan Yeh, Yu-Lun Liu, Brian Curless
@@ -361,9 +326,9 @@ arXiv: https://arxiv.org/abs/2612.23701
 
 **Authors:** Jia Zuo, Tianhao Long, Yuyang Cai, Shiqi Pan, Junyi Chen et al. (15 authors)
 
-**Published:** 2026-12-14 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-14 | **Categories:** cs.RO | **Relevance:** ★☆☆☆☆
 
-**Why surfaced:** "egocentric video" in abstract; posted in last 2 days
+**Why surfaced:** "egocentric video" in abstract
 
 **Links:** [arXiv](https://arxiv.org/abs/2612.22294) | [PDF](https://arxiv.org/pdf/2612.22294)
 
@@ -383,74 +348,6 @@ CoMaR: Collecting Contact Map Representation for Cross-Embodiment Dexterous Mani
 Morphological differences across human and robot hands break motion-centric transfer of dexterous demonstrations: copying joint angles misplaces contacts, while matching fingertips ignores the rest of the hand.
 
 arXiv: https://arxiv.org/abs/2612.22294
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [EgoStage: Scene-Grounded Egocentric Video and 3D Hand Motion Generation](https://arxiv.org/abs/2612.15791)
-
-**Authors:** Bikram Boote, Ozgur Kara, Junho Kim, James M Rehg
-
-**Published:** 2026-12-09 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "egocentric video" in title
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.15791) | [PDF](https://arxiv.org/pdf/2612.15791)
-
-<details>
-<summary>Abstract</summary>
-
-Everyday procedural activities require humans to move between multiple fixtures while manipulating objects, posing two challenges for egocentric video generation: maintaining spatial consistency under camera motion and modeling interactions that alter the environment. Existing scene-grounded HOI simulators rely on prescribed hand trajectories and rendered scene observations, while joint hand--video generators lack explicit grounding in the surrounding 3D environment. To bridge this gap, we introduce EgoStage, a unified diffusion framework that jointly generates egocentric video and 3D bimanual...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-EgoStage: Scene-Grounded Egocentric Video and 3D Hand Motion Generation
-
-Everyday procedural activities require humans to move between multiple fixtures while manipulating objects, posing two challenges for egocentric video generation: maintaining spatial consistency under camera motion an...
-
-arXiv: https://arxiv.org/abs/2612.15791
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [GazeMem: Gaze-Guided Object Memory for Long Egocentric Video Question Answering](https://arxiv.org/abs/2612.14510)
-
-**Authors:** Seungjoo Lee, Ashee B. Bansaal, Mayank Goel, Justin Chan
-
-**Published:** 2026-12-09 | **Categories:** cs.CV, cs.AI, cs.CL | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "egocentric video" in title
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.14510) | [PDF](https://arxiv.org/pdf/2612.14510)
-
-<details>
-<summary>Abstract</summary>
-
-A wearable assistant could help users recall details from past activities, such as where they left a water bottle, which requires locating relevant object observations within hours or days of video. Existing long-video question answering (QA) systems often rely on clip-level scene descriptions for retrieval, but these can omit individual objects and their details. Tracking and describing every detected object is costly, while the objects relevant to future questions are unknown. We introduce GazeMem, a gaze-guided object memory that augments existing QA systems with detailed object evidence. T...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-GazeMem: Gaze-Guided Object Memory for Long Egocentric Video Question Answering
-
-A wearable assistant could help users recall details from past activities, such as where they left a water bottle, which requires locating relevant object observations within hours or days of video.
-
-arXiv: https://arxiv.org/abs/2612.14510
 
 #egocentric #robotlearning
 ```
@@ -485,74 +382,6 @@ MTC 2.0: An Immersive Data Collection System for Humanoid Tasks in Cluttered Spa
 For humanoid robots to be deployed in cluttered real-world environments, they must tightly coordinate their whole-body movements with hand-object interactions---for example, crawling on the floor to reach an object un...
 
 arXiv: https://arxiv.org/abs/2612.19352
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data](https://arxiv.org/abs/2612.15177)
-
-**Authors:** Xiaoquan Sun, Dongchen Zheng, Junyang Zheng, Xinyu Tong, Can Chen et al. (6 authors)
-
-**Published:** 2026-12-09 | **Categories:** cs.RO | **Relevance:** ★☆☆☆☆
-
-**Why surfaced:** "egocentric video" in abstract
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.15177) | [PDF](https://arxiv.org/pdf/2612.15177)
-
-<details>
-<summary>Abstract</summary>
-
-World action models jointly learn visual dynamics and robot actions, providing a foundation for robotic manipulation. As human and robot datasets expand, incorporating new interaction experience requires addressing differences in data quality and supervision. We present Atom-0.5, a world action model developed through two stages of continual pretraining on human and robot data. Our Atom-Cur pipeline screens visual quality, motion consistency across modalities, and videoand instruction alignment. The two stages use approximately 6,100 hours of data in total from 14 datasets spanning human egoce...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Atom-0.5: Continual Pretraining of World Action Models from Human Egocentric and Robot Data
-
-World action models jointly learn visual dynamics and robot actions, providing a foundation for robotic manipulation.
-
-arXiv: https://arxiv.org/abs/2612.15177
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [PROVE: Parsing Cross-View Steps, Relating Correspondence and Correctness, and Order-Aware Verification for Ego-to-Exo Imitation Error Detection](https://arxiv.org/abs/2612.14691)
-
-**Authors:** Xiang Li, Heqian Qiu, Zhaofeng Shi, Lanxiao Wang, Linfeng Xu et al. (6 authors)
-
-**Published:** 2026-12-09 | **Categories:** cs.CV | **Relevance:** ★☆☆☆☆
-
-**Why surfaced:** "Ego-Exo" in abstract
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.14691) | [PDF](https://arxiv.org/pdf/2612.14691)
-
-<details>
-<summary>Abstract</summary>
-
-Imitation error detection asks whether an egocentric execution correctly reproduces a standard exocentric demonstration. Existing fusion-based methods directly classify ego steps from aligned cross-view features, leaving the supporting reference relation implicit, while a single similarity score cannot distinguish step correspondence from execution correctness. We introduce PROVE, a structured Parse--Relate--Verify framework. Parse produces localized ego and exo step queries using view-specific encoders, progressive exo-to-ego reference injection, and a shared decoder. Relate separately predic...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-PROVE: Parsing Cross-View Steps, Relating Correspondence and Correctness, and Order-Aware Verification for Ego-to-Exo Imitation Error Detection
-
-Imitation error detection asks whether an egocentric execution correctly reproduces a standard exocentric demonstration.
-
-arXiv: https://arxiv.org/abs/2612.14691
 
 #egocentric #robotlearning
 ```
