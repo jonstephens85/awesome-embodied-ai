@@ -19425,5 +19425,211 @@
     "topics": [
       "world_models"
     ]
+  },
+  "2612.25410": {
+    "first_seen": "2026-12-17",
+    "title": "EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.25656": {
+    "first_seen": "2026-12-17",
+    "title": "Comet: Growing Full-Body Motion from Egocentric Observations",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.25700": {
+    "first_seen": "2026-12-17",
+    "title": "World-Model-Based System Identification and Adaptive Humanoid Control",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.25726": {
+    "first_seen": "2026-12-17",
+    "title": "Quorum: A Multi-Reference Benchmark for Egocentric Video Captioning",
+    "topics": [
+      "egocentric_data",
+      "world_models"
+    ]
+  },
+  "2612.25728": {
+    "first_seen": "2026-12-17",
+    "title": "ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.25745": {
+    "first_seen": "2026-12-17",
+    "title": "Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos",
+    "topics": [
+      "egocentric_data",
+      "vla"
+    ]
+  },
+  "2612.25782": {
+    "first_seen": "2026-12-17",
+    "title": "Where Does Cluttered Manipulation Stand? A Six-Paradigm SOTA Audit on FetchBench++",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.25794": {
+    "first_seen": "2026-12-17",
+    "title": "Emergent Effective Physics Inside Frozen Neural World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.25825": {
+    "first_seen": "2026-12-17",
+    "title": "Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.25931": {
+    "first_seen": "2026-12-17",
+    "title": "Characterizing Responsiveness in Interactive World Model Serving",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.25945": {
+    "first_seen": "2026-12-17",
+    "title": "LIBERO-Belt: Benchmarking Vision-Language-Action Models When the World Keeps Moving",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.25949": {
+    "first_seen": "2026-12-17",
+    "title": "Demonstration-Free VLA Adaptation by Inferring Actions from Task-Agnostic Probing",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.25979": {
+    "first_seen": "2026-12-17",
+    "title": "SeamPrune: One Visual-Token Pruner for Any Driving VLA",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.25986": {
+    "first_seen": "2026-12-17",
+    "title": "EffectVLA: Grounding Action Representations through Effect Prediction",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.26008": {
+    "first_seen": "2026-12-17",
+    "title": "LARO: Look-Ahead and Roll-Out with a Dual-Mode World-Action Model for Visual Navigation",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.26213": {
+    "first_seen": "2026-12-17",
+    "title": "Digital World Models: Foresight on Cloud by Learning the Physics of Infrastructure",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.26362": {
+    "first_seen": "2026-12-17",
+    "title": "EventGate: Hand-Object Interaction-Weighted Event Gating for Proactive Robotic Assistance",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.26425": {
+    "first_seen": "2026-12-17",
+    "title": "Correlation Is Not Agreement: Rethinking World Models as Robot Policy Evaluators",
+    "topics": [
+      "egocentric_data",
+      "world_models"
+    ]
+  },
+  "2612.26459": {
+    "first_seen": "2026-12-17",
+    "title": "Kernel-Guided Optimal Transport for Visual Token Compression in Vision-Language-Action Policies",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.26477": {
+    "first_seen": "2026-12-17",
+    "title": "Inertial-JEPA: Efficient Object-Centric World Modeling Based on Inertial Residuals",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.26540": {
+    "first_seen": "2026-12-17",
+    "title": "EgoReal: Scaling Egocentric 3D Human Pose Estimation in the Wild",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.26579": {
+    "first_seen": "2026-12-17",
+    "title": "Sampling-based Model Predictive Control over Latent World Models for Interaction-Aware Planning",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.26675": {
+    "first_seen": "2026-12-17",
+    "title": "Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.26681": {
+    "first_seen": "2026-12-17",
+    "title": "Context as Action: Composable Language Interventions for Time-Series World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.26742": {
+    "first_seen": "2026-12-17",
+    "title": "Can Astra Guide a VLA to Solve RoboMME? A Self-Evolving Harness for Memory-Dependent Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.26856": {
+    "first_seen": "2026-12-17",
+    "title": "GigaBrain-R0: Recursive Self-Improvement-Empowered Online RL for Precise Robotic Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.26920": {
+    "first_seen": "2026-12-17",
+    "title": "TrustIntervene: Certified Interventions via World Modeling for Real-Robot Agentic Reinforcement Learning",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.26977": {
+    "first_seen": "2026-12-17",
+    "title": "PAWM+: A Policy-Agnostic Plug-in World Model for Generalist Production Scheduling via Latent Action Imagination",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.27022": {
+    "first_seen": "2026-12-17",
+    "title": "HandLoop: A Vision-in-the-Loop Trajectory World Model for 3D Hand Motion Reconstruction",
+    "topics": [
+      "world_models"
+    ]
   }
 }

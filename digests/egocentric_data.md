@@ -2,9 +2,9 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-12-17 01:58 UTC
+**Last updated:** 2026-12-17 20:18 UTC
 
-**Papers shown:** 11 (relevance ≥ 2, last 7 days)
+**Papers shown:** 15 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
 
@@ -80,6 +80,75 @@ Code: https://github.com/Agentic-Intelligence-Lab/TATE
 
 ---
 
+### [Comet: Growing Full-Body Motion from Egocentric Observations](https://arxiv.org/abs/2612.25656)
+
+**Authors:** Chaitanya Patel, Mathis Petrovich, Davis Rempe, Yufei Ye, Kevin Xie et al. (8 authors)
+
+**Published:** 2026-12-16 | **Categories:** cs.CV, cs.GR, cs.RO | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "egocentric video" in abstract; project page; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.25656) | [PDF](https://arxiv.org/pdf/2612.25656) | [Project Page](https://research.nvidia.com/labs/dair/comet/)
+
+<details>
+<summary>Abstract</summary>
+
+Recovering full-body motion from head-mounted sensors is severely underconstrained: the camera trajectory is available, but the wearer's hands and body are observed only intermittently. Image-based detections introduce additional uncertainty, as errors like jitter can propagate into the reconstructed motion. We present Comet, a motion diffusion model that formulates egocentric full-body reconstruction as generative motion inpainting. Our camera-rooted motion representation includes joint ray-depth features, allowing heterogeneous observations to directly overwrite subsets of the motion feature...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Comet: Growing Full-Body Motion from Egocentric Observations
+
+Recovering full-body motion from head-mounted sensors is severely underconstrained: the camera trajectory is available, but the wearer's hands and body are observed only intermittently.
+
+arXiv: https://arxiv.org/abs/2612.25656
+Project page: https://research.nvidia.com/labs/dair/comet/
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations](https://arxiv.org/abs/2612.25410)
+
+**Authors:** Bin Wang, Zenghao Tang, Pingrui Zhang, ZiRui Wang, Zhangrui Chen et al. (14 authors)
+
+**Published:** 2026-12-15 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "egocentric demonstration" in title; 2 distinct keyword hits; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.25410) | [PDF](https://arxiv.org/pdf/2612.25410)
+
+<details>
+<summary>Abstract</summary>
+
+We present EgoTrack, a two-stage framework for learning humanoid loco-manipulation from egocentric human demonstrations with limited teleoperation. A shared whole-body action space connects public videos, task demonstrations recorded without a robot, and teleoperated episodes. In public videos, we preserve the recorded viewpoint and replace the demonstrator's arms with robot arms that follow the retargeted motion. We use the resulting 308K rendered episodes to pretrain a 6B-parameter world action model that jointly predicts future video and motion. When a humanoid follows a demonstration, trac...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations
+
+We present EgoTrack, a two-stage framework for learning humanoid loco-manipulation from egocentric human demonstrations with limited teleoperation.
+
+arXiv: https://arxiv.org/abs/2612.25410
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
 ### [EgoREACH: A Real-World Egocentric Dataset of Actions, Camera Trajectories, and 3D Hand Poses at Work](https://arxiv.org/abs/2612.17667)
 
 **Authors:** Jikai Wang, Tianrui Wang, Justin Yue, Bowen Wen, Ziqian Wang et al. (9 authors)
@@ -141,6 +210,42 @@ EgoHOIR: A Benchmark for Hand-Object Interaction Recovery from Egocentric Video
 Egocentric human videos offer a scalable source of demonstrations for dexterous robot learning.
 
 arXiv: https://arxiv.org/abs/2612.20864
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [Quorum: A Multi-Reference Benchmark for Egocentric Video Captioning](https://arxiv.org/abs/2612.25726)
+
+**Authors:** Daniel Zhao, Jennifer Chen, Ziyu Li, Karim El-Refai, Sunho Kevin Chung et al. (12 authors)
+
+**Published:** 2026-12-16 | **Categories:** cs.CV, cs.CL, cs.RO | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric video" in title; posted in last 2 days
+
+**Also relevant to:** World Models
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.25726) | [PDF](https://arxiv.org/pdf/2612.25726)
+
+<details>
+<summary>Abstract</summary>
+
+Captioned egocentric video has become a major source of training data for robot policies and world models. These captions are now produced by models at scale, so measuring their quality is essential. There is no single correct way to segment or caption a video since event boundaries can be ambiguous, and descriptions can vary in detail. Existing benchmarks typically score against one reference annotation, treating legitimate variation as error. We introduce Quorum, 25 hours of in-the-wild egocentric video from 19 different environments. Ten annotators independently segment and caption each cli...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Quorum: A Multi-Reference Benchmark for Egocentric Video Captioning
+
+Captioned egocentric video has become a major source of training data for robot policies and world models.
+
+arXiv: https://arxiv.org/abs/2612.25726
 
 #egocentric #robotlearning
 ```
@@ -278,6 +383,40 @@ Casual Exo2Ego: From Third-Person Recordings to First-Person Videos
 Generating a first-person video from a casual third-person recording requires showing the same activity from a very different viewpoint.
 
 arXiv: https://arxiv.org/abs/2612.16424
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [EgoReal: Scaling Egocentric 3D Human Pose Estimation in the Wild](https://arxiv.org/abs/2612.26540)
+
+**Authors:** Hairong Qu, Hongyu Ma, Shiqi Zhao, Kai Shi, Hai Zhang et al. (6 authors)
+
+**Published:** 2026-12-16 | **Categories:** cs.CV, cs.RO | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric video" in abstract; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.26540) | [PDF](https://arxiv.org/pdf/2612.26540)
+
+<details>
+<summary>Abstract</summary>
+
+Recovering the wearer's 3D body from everyday egocentric video requires supervision that is difficult to acquire outside capture studios. Short stereo baselines and severe occlusion make 2D observations incomplete and unstable. We present EgoReal, combining a supervision pipeline, a dataset and a model for 3D human pose recovery from one fisheye stereo pair. The pipeline starts with approximately 30k manually annotated images to initialise a 2D extractor. Joint multiview SMPL fitting and human review of continuous clips produce accepted coordinates and 3D pseudo-labels, which iteratively impro...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+EgoReal: Scaling Egocentric 3D Human Pose Estimation in the Wild
+
+Recovering the wearer's 3D body from everyday egocentric video requires supervision that is difficult to acquire outside capture studios.
+
+arXiv: https://arxiv.org/abs/2612.26540
 
 #egocentric #robotlearning
 ```
