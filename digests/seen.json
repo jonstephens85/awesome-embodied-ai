@@ -18821,6 +18821,13 @@
       "vla"
     ]
   },
+  "2612.20742": {
+    "first_seen": "2026-12-18",
+    "title": "\"Subtask Is All You Need\" (and some more): A Subtask-Conditioned Control DiT for Robot Manipulation on VLABench",
+    "topics": [
+      "vla"
+    ]
+  },
   "2612.20788": {
     "first_seen": "2026-12-15",
     "title": "APXInf-RACE: An Efficient Robot-Use Agent System via Cloud-Edge Collaboration from Routing Policy Search to Execution",
@@ -19628,6 +19635,360 @@
   "2612.27022": {
     "first_seen": "2026-12-17",
     "title": "HandLoop: A Vision-in-the-Loop Trajectory World Model for 3D Hand Motion Reconstruction",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.27264": {
+    "first_seen": "2026-12-18",
+    "title": "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.27309": {
+    "first_seen": "2026-12-18",
+    "title": "LeShell: Planning on the Gaussian Shell of LeWorldModel",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.27334": {
+    "first_seen": "2026-12-18",
+    "title": "ToyBlocks: A Simulation Framework for Scalable, Controlled Experiments in Robot Manipulation",
+    "topics": [
+      "vla",
+      "world_models"
+    ]
+  },
+  "2612.27404": {
+    "first_seen": "2026-12-18",
+    "title": "COOK-E: Beyond Solo Tasks, Towards Human-Robot Collaboration in Long-Horizon Kitchen Tasks",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.27445": {
+    "first_seen": "2026-12-18",
+    "title": "Improving Generalist Policies via Contrastive Flow at Test-Time",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.27717": {
+    "first_seen": "2026-12-18",
+    "title": "TICK: Self-Grounding from Unlabeled Videos for Open-World Activity Recognition",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.27759": {
+    "first_seen": "2026-12-18",
+    "title": "Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.27869": {
+    "first_seen": "2026-12-18",
+    "title": "Pose-JEPA: Learning Pose-Grounded Representation for Latent World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.27870": {
+    "first_seen": "2026-12-18",
+    "title": "Inside the Maze: Explicit Planning Costs for Navigation Latent World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.27871": {
+    "first_seen": "2026-12-18",
+    "title": "Outcome or Process? Rethinking Supervision for Flow-Matching VLA Policies",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.27954": {
+    "first_seen": "2026-12-18",
+    "title": "Multiple Shooting for Gradient-Based Planning with World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.28003": {
+    "first_seen": "2026-12-18",
+    "title": "KART: Key-Value Adapter for Rig Transfer to Generalize a Driving VLA Across Vehicle Platforms",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.28024": {
+    "first_seen": "2026-12-18",
+    "title": "See as I Move, Move as I See: World Modeling with Human Motion",
+    "topics": [
+      "egocentric_data",
+      "world_models"
+    ]
+  },
+  "2612.28074": {
+    "first_seen": "2026-12-18",
+    "title": "UniPLM: Unified Physical Language Model for Autonomous Driving",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.28082": {
+    "first_seen": "2026-12-18",
+    "title": "Dependency-guided Partitioning and Scheduling for Accelerating Vision-Language-Action Inference",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.28093": {
+    "first_seen": "2026-12-18",
+    "title": "End-to-End Driving via Decoupled Camera-LiDAR World Modeling",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.28251": {
+    "first_seen": "2026-12-18",
+    "title": "Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.28310": {
+    "first_seen": "2026-12-18",
+    "title": "PianoDream: Sample-Efficient Dexterous Piano Playing through Differentiable World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.28314": {
+    "first_seen": "2026-12-18",
+    "title": "Nambu World Model with Volume Preservation",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.28335": {
+    "first_seen": "2026-12-18",
+    "title": "Control-Aware Tokenization for Video World Models of Physical Interaction",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.28344": {
+    "first_seen": "2026-12-18",
+    "title": "GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manipulation?",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.28413": {
+    "first_seen": "2026-12-18",
+    "title": "MetHoR: Metric Hand Motion Reconstruction from Egocentric Videos",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.28459": {
+    "first_seen": "2026-12-18",
+    "title": "One Space, Dynamically Many Detectors: OOD and Few-Shot Detection of Adversarial Inputs to VLA Policies, Toward Self-Evolving Robot Defenses",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.28519": {
+    "first_seen": "2026-12-18",
+    "title": "CoWM: Budget-Adaptive Latent Planning with Action-Coherent World Model",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.28528": {
+    "first_seen": "2026-12-18",
+    "title": "A$^2$-JEPA: From Continuation to Consequences, Learning Action Dynamics in JEPA World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.28582": {
+    "first_seen": "2026-12-18",
+    "title": "Decoupled Latent Dynamics for Reconstruction-Free World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.28590": {
+    "first_seen": "2026-12-18",
+    "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
+    "topics": [
+      "egocentric_data",
+      "world_models"
+    ]
+  },
+  "2612.28606": {
+    "first_seen": "2026-12-18",
+    "title": "Graph2Act-VLA: Enhancing Long-Horizon Manipulation with Object-Centric Graph Representations of Stage Goals",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.28667": {
+    "first_seen": "2026-12-18",
+    "title": "SOFT-VLA: Vision-Language-Action Policy for Proprioception-free Soft Robot Control and Continual Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.28750": {
+    "first_seen": "2026-12-18",
+    "title": "When Do Pathwise Policy Gradients Beat REINFORCE? Smoothing and Support in World Models and Simulators",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.28804": {
+    "first_seen": "2026-12-18",
+    "title": "SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.28870": {
+    "first_seen": "2026-12-18",
+    "title": "PhyState: From RGB to Physics-Grounded 4D Latent World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.28879": {
+    "first_seen": "2026-12-18",
+    "title": "Native-RUA: Learning to Use Robots Beyond Action Policies",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.28897": {
+    "first_seen": "2026-12-18",
+    "title": "UX-JEPA: Dense Features and World Modeling for Variable-Rate User Web Sessions",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.28941": {
+    "first_seen": "2026-12-18",
+    "title": "LotusTea-Bench: Benchmarking Interaction-Induced State Memory in Video World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.28978": {
+    "first_seen": "2026-12-18",
+    "title": "ForceLab: A Benchmark for Exploring Force Integration in Contact-Rich Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.28983": {
+    "first_seen": "2026-12-18",
+    "title": "Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.29037": {
+    "first_seen": "2026-12-18",
+    "title": "DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.29055": {
+    "first_seen": "2026-12-18",
+    "title": "URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.29131": {
+    "first_seen": "2026-12-18",
+    "title": "EvoSynth: Self-Evolving Data Synthesis for Tool-Use Agents via Capability Diagnosis",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.29191": {
+    "first_seen": "2026-12-18",
+    "title": "DualWM: Feature-Space Planning and Video Generation from a Single Diffusion Network",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.29238": {
+    "first_seen": "2026-12-18",
+    "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.29249": {
+    "first_seen": "2026-12-18",
+    "title": "Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.29261": {
+    "first_seen": "2026-12-18",
+    "title": "Imitative Autonomous Play for Robotic World Model Data Collection",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.29267": {
+    "first_seen": "2026-12-18",
+    "title": "MA-BPTT: Scaling Multi-Agent Reinforcement Learning with Differentiable World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.29342": {
+    "first_seen": "2026-12-18",
+    "title": "SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.29351": {
+    "first_seen": "2026-12-18",
+    "title": "EgoCraft: A Recipe for Turning Human Experience into Robot Skills",
+    "topics": [
+      "egocentric_data",
+      "vla"
+    ]
+  },
+  "2612.29367": {
+    "first_seen": "2026-12-18",
+    "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.29441": {
+    "first_seen": "2026-12-18",
+    "title": "MEO-WM: Multi-view Efficiency-Oriented World Model for Better Zero-Shot Robotic Planning",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.29444": {
+    "first_seen": "2026-12-18",
+    "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
     "topics": [
       "world_models"
     ]

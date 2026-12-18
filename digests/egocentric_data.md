@@ -2,11 +2,47 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-12-18 01:04 UTC
+**Last updated:** 2026-12-18 20:19 UTC
 
-**Papers shown:** 13 (relevance ≥ 2, last 7 days)
+**Papers shown:** 19 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
+
+---
+
+### [EgoHOIR: A Benchmark for Hand-Object Interaction Recovery from Egocentric Video](https://arxiv.org/abs/2612.20864)
+
+**Authors:** Junzhe Wu, Mingrui Yu, Tiao Tan, Zheng Li, Jiaqi Sun et al. (9 authors)
+
+**Published:** 2026-12-13 (updated 2026-12-17) | **Categories:** cs.CV, cs.AI | **Relevance:** ★★★★☆
+
+**Why surfaced:** "egocentric video" in title; 3 distinct keyword hits; project page; code repo
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.20864) | [PDF](https://arxiv.org/pdf/2612.20864) | [Project Page](https://egohoir.github.io/) | [Code](https://github.com/EgoHOIR/EgoHOIR)
+
+<details>
+<summary>Abstract</summary>
+
+Egocentric human videos offer a scalable source of demonstrations for dexterous robot learning. Turning these videos into 3D interaction data, however, requires recovering hands, objects, and how they move relative to each other. Although multi-stage recovery pipelines are increasingly used, existing benchmarks mainly test individual components or assume that object annotations are provided. It remains unclear whether complete pipelines work reliably across diverse videos. We introduce EgoHOIR, a system-level benchmark for complete hand-object interaction recovery from egocentric RGB video. Gi...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+EgoHOIR: A Benchmark for Hand-Object Interaction Recovery from Egocentric Video
+
+Egocentric human videos offer a scalable source of demonstrations for dexterous robot learning.
+
+arXiv: https://arxiv.org/abs/2612.20864
+Project page: https://egohoir.github.io/
+Code: https://github.com/EgoHOIR/EgoHOIR
+
+#egocentric #robotlearning
+```
+
+</details>
 
 ---
 
@@ -80,6 +116,77 @@ Code: https://github.com/Agentic-Intelligence-Lab/TATE
 
 ---
 
+### [MetHoR: Metric Hand Motion Reconstruction from Egocentric Videos](https://arxiv.org/abs/2612.28413)
+
+**Authors:** Yiqing Wang, Congsheng Xu, Dongping Chen, Yi Yang, Ziheng Xi et al. (15 authors)
+
+**Published:** 2026-12-17 | **Categories:** cs.CV, cs.AI | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "egocentric video" in title; project page; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.28413) | [PDF](https://arxiv.org/pdf/2612.28413) | [Project Page](https://yeezie6.github.io/MetHoR/)
+
+<details>
+<summary>Abstract</summary>
+
+Egocentric video provides human demonstrations for learning dexterous manipulation at scale. As hands enter or leave the frame, partial visibility can bias 3D hand position estimates. Across seven splits, an average of 27% of annotated hand-frames have at least one joint outside the image, and within HOT3D tracks, median wrist depth error for two leading methods roughly doubles as visibility drops from all joints to fewer than half. We introduce MetHoR to recover metric hand motion through these transitions. To counter the Box Illusion, where changing the crop shifts the estimated wrist depth,...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+MetHoR: Metric Hand Motion Reconstruction from Egocentric Videos
+
+Egocentric video provides human demonstrations for learning dexterous manipulation at scale.
+
+arXiv: https://arxiv.org/abs/2612.28413
+Project page: https://yeezie6.github.io/MetHoR/
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [EgoCraft: A Recipe for Turning Human Experience into Robot Skills](https://arxiv.org/abs/2612.29351)
+
+**Authors:** Yan Huang, Linqing Zhong, Yang Zhao, Yingqiao Wang, Xinyue Zhang et al. (22 authors)
+
+**Published:** 2026-12-17 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "egocentric data" in abstract; 3 distinct keyword hits; posted in last 2 days
+
+**Also relevant to:** Vision-Language-Action Models
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.29351) | [PDF](https://arxiv.org/pdf/2612.29351)
+
+<details>
+<summary>Abstract</summary>
+
+Egocentric human videos capture everyday manipulation at scale, providing diverse interactions and environmental contexts for robot policy learning. However, unlike robot teleoperation data, they lack reliable action labels and differ in visual perspective and end-effector kinematics. Hence, careful design is required to harness the full potential of egocentric data. In this work, we investigate how to comprehensively incorporate egocentric data to effectively transfer human experience into robot skills. To begin with, we devise an automated data processing pipeline, which transforms raw recor...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+EgoCraft: A Recipe for Turning Human Experience into Robot Skills
+
+Egocentric human videos capture everyday manipulation at scale, providing diverse interactions and environmental contexts for robot policy learning.
+
+arXiv: https://arxiv.org/abs/2612.29351
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
 ### [Comet: Growing Full-Body Motion from Egocentric Observations](https://arxiv.org/abs/2612.25656)
 
 **Authors:** Chaitanya Patel, Mathis Petrovich, Davis Rempe, Yufei Ye, Kevin Xie et al. (8 authors)
@@ -115,20 +222,22 @@ Project page: https://research.nvidia.com/labs/dair/comet/
 
 ---
 
-### [EgoHOIR: A Benchmark for Hand-Object Interaction Recovery from Egocentric Video](https://arxiv.org/abs/2612.20864)
+### [See as I Move, Move as I See: World Modeling with Human Motion](https://arxiv.org/abs/2612.28024)
 
-**Authors:** Junzhe Wu, Mingrui Yu, Tiao Tan, Zheng Li, Jiaqi Sun et al. (9 authors)
+**Authors:** Jungbin Cho, Minsu Kim, Yiming Huang, Jiho Park, Sihaeng Lee et al. (8 authors)
 
-**Published:** 2026-12-13 | **Categories:** cs.CV, cs.AI | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-17 | **Categories:** cs.CV, cs.AI | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "egocentric video" in title; 3 distinct keyword hits
+**Why surfaced:** "world model" in abstract; project page; posted in last 2 days
 
-**Links:** [arXiv](https://arxiv.org/abs/2612.20864) | [PDF](https://arxiv.org/pdf/2612.20864)
+**Also relevant to:** World Models
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.28024) | [PDF](https://arxiv.org/pdf/2612.28024) | [Project Page](https://lgai-research.github.io/SeeMo)
 
 <details>
 <summary>Abstract</summary>
 
-Egocentric human videos offer a scalable source of demonstrations for dexterous robot learning. Turning these videos into 3D interaction data, however, requires recovering hands, objects, and how they move relative to each other. Although multi-stage recovery pipelines are increasingly used, existing benchmarks mainly test individual components or assume that object annotations are provided. It remains unclear whether complete pipelines work reliably across diverse videos. We introduce EgoHOIR, a system-level benchmark for complete hand-object interaction recovery from egocentric RGB video. Gi...
+Human motion and egocentric vision are inherently coupled, allowing humans to anticipate what they see from how they move, and infer how they move from what they see. Yet existing approaches largely model these two directions separately, overlooking their reciprocal dependencies. In this paper, we introduce SeeMo, a human motion world model that unifies motion-conditioned future video generation (See as I Move) and 3D motion reconstruction from egocentric video (Move as I See). Our key insight is that these complementary capabilities can emerge by learning only how independently pretrained vid...
 
 </details>
 
@@ -136,11 +245,46 @@ Egocentric human videos offer a scalable source of demonstrations for dexterous 
 <summary>Share</summary>
 
 ```
-EgoHOIR: A Benchmark for Hand-Object Interaction Recovery from Egocentric Video
+See as I Move, Move as I See: World Modeling with Human Motion
 
-Egocentric human videos offer a scalable source of demonstrations for dexterous robot learning.
+Human motion and egocentric vision are inherently coupled, allowing humans to anticipate what they see from how they move, and infer how they move from what they see.
 
-arXiv: https://arxiv.org/abs/2612.20864
+arXiv: https://arxiv.org/abs/2612.28024
+Project page: https://lgai-research.github.io/SeeMo
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra](https://arxiv.org/abs/2612.28251)
+
+**Authors:** Jianli Sun, Yonglin Tian
+
+**Published:** 2026-12-17 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric video" in title; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.28251) | [PDF](https://arxiv.org/pdf/2612.28251)
+
+<details>
+<summary>Abstract</summary>
+
+Converting monocular human videos into robot demonstrations remains fragile: direct hand-retargeting breaks under camera shake, contact occlusion, and human-to-robot morphology mismatch, while full-scene 3D reconstruction fails at millimeter contact tolerances in cluttered environments. Building on the multimodal spatial reasoning and program-synthesis capabilities of GPT 6.3 Astra, we present Ego2Robot, an object-centric real-to-sim replay framework that recovers task outcomes, support surfaces, and contact constraints rather than copying human joint kinematics. Ego2Robot pairs GPT 6.3 Astra...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra
+
+Converting monocular human videos into robot demonstrations remains fragile: direct hand-retargeting breaks under camera shake, contact occlusion, and human-to-robot morphology mismatch, while full-scene 3D reconstruc...
+
+arXiv: https://arxiv.org/abs/2612.28251
 
 #egocentric #robotlearning
 ```
@@ -219,6 +363,40 @@ arXiv: https://arxiv.org/abs/2612.25410
 
 ---
 
+### [Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings](https://arxiv.org/abs/2612.27759)
+
+**Authors:** Yuho Lee, Jisu Shin, Chanjoong Kim, Minsun Yu, Hayoon Park et al. (10 authors)
+
+**Published:** 2026-12-17 | **Categories:** cs.CV, cs.AI | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "first-person video" in abstract; 2 distinct keyword hits; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.27759) | [PDF](https://arxiv.org/pdf/2612.27759)
+
+<details>
+<summary>Abstract</summary>
+
+Wearable AI glasses continuously record hours of first-person video, enabling personal memory assistants that answer questions about a wearer's past. Because users query their history from fallible memory across recurring daily routines and under limited camera field of view, their questions frequently contain false premises, referential or temporal ambiguities, or unverifiable details. Existing video QA benchmarks and memory agents focus almost exclusively on finding an answer or making a binary refusal decision, leaving untested whether agents can explain why a question cannot be answered as...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings
+
+Wearable AI glasses continuously record hours of first-person video, enabling personal memory assistants that answer questions about a wearer's past.
+
+arXiv: https://arxiv.org/abs/2612.27759
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
 ### [EgoWrist: Reconstructing World-Space Hand Interaction from Head and Wrist Videos](https://arxiv.org/abs/2612.22525)
 
 **Authors:** Naru Suzuki, Takehiko Ohkawa, Satoshi Ikehata, Yoichi Sato, Shuhei Kurita
@@ -280,6 +458,40 @@ EgoReal: Scaling Egocentric 3D Human Pose Estimation in the Wild
 Recovering the wearer's 3D body from everyday egocentric video requires supervision that is difficult to acquire outside capture studios.
 
 arXiv: https://arxiv.org/abs/2612.26540
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [TICK: Self-Grounding from Unlabeled Videos for Open-World Activity Recognition](https://arxiv.org/abs/2612.27717)
+
+**Authors:** Shanmukha Vellamcheti, Sathyanarayanan N. Aakur
+
+**Published:** 2026-12-17 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric dataset" in abstract; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.27717) | [PDF](https://arxiv.org/pdf/2612.27717)
+
+<details>
+<summary>Abstract</summary>
+
+Open-world activity recognition requires identifying actions without relying on predefined candidate vocabularies. Although vision-language models (VLMs) can generate unrestricted activity descriptions, their predictions often reflect the broader scene or temporally adjacent events rather than the observed action. We introduce TICK (Telling Instants apart by Contrasting their Kin), a label-free reinforcement learning framework that learns activity recognition from unlabeled videos. TICK contrasts the support for generated hypotheses across moments of the same video. Focusing uses conditional l...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+TICK: Self-Grounding from Unlabeled Videos for Open-World Activity Recognition
+
+Open-world activity recognition requires identifying actions without relying on predefined candidate vocabularies.
+
+arXiv: https://arxiv.org/abs/2612.27717
 
 #egocentric #robotlearning
 ```
