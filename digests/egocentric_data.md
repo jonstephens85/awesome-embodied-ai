@@ -2,9 +2,9 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-12-18 20:19 UTC
+**Last updated:** 2026-12-19 00:57 UTC
 
-**Papers shown:** 19 (relevance ≥ 2, last 7 days)
+**Papers shown:** 18 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
 
@@ -187,41 +187,6 @@ arXiv: https://arxiv.org/abs/2612.29351
 
 ---
 
-### [Comet: Growing Full-Body Motion from Egocentric Observations](https://arxiv.org/abs/2612.25656)
-
-**Authors:** Chaitanya Patel, Mathis Petrovich, Davis Rempe, Yufei Ye, Kevin Xie et al. (8 authors)
-
-**Published:** 2026-12-16 | **Categories:** cs.CV, cs.GR, cs.RO | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "egocentric video" in abstract; project page; posted in last 2 days
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.25656) | [PDF](https://arxiv.org/pdf/2612.25656) | [Project Page](https://research.nvidia.com/labs/dair/comet/)
-
-<details>
-<summary>Abstract</summary>
-
-Recovering full-body motion from head-mounted sensors is severely underconstrained: the camera trajectory is available, but the wearer's hands and body are observed only intermittently. Image-based detections introduce additional uncertainty, as errors like jitter can propagate into the reconstructed motion. We present Comet, a motion diffusion model that formulates egocentric full-body reconstruction as generative motion inpainting. Our camera-rooted motion representation includes joint ray-depth features, allowing heterogeneous observations to directly overwrite subsets of the motion feature...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Comet: Growing Full-Body Motion from Egocentric Observations
-
-Recovering full-body motion from head-mounted sensors is severely underconstrained: the camera trajectory is available, but the wearer's hands and body are observed only intermittently.
-
-arXiv: https://arxiv.org/abs/2612.25656
-Project page: https://research.nvidia.com/labs/dair/comet/
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
 ### [See as I Move, Move as I See: World Modeling with Human Motion](https://arxiv.org/abs/2612.28024)
 
 **Authors:** Jungbin Cho, Minsu Kim, Yiming Huang, Jiho Park, Sihaeng Lee et al. (8 authors)
@@ -293,22 +258,20 @@ arXiv: https://arxiv.org/abs/2612.28251
 
 ---
 
-### [Quorum: A Multi-Reference Benchmark for Egocentric Video Captioning](https://arxiv.org/abs/2612.25726)
+### [Comet: Growing Full-Body Motion from Egocentric Observations](https://arxiv.org/abs/2612.25656)
 
-**Authors:** Daniel Zhao, Jennifer Chen, Ziyu Li, Karim El-Refai, Sunho Kevin Chung et al. (12 authors)
+**Authors:** Chaitanya Patel, Mathis Petrovich, Davis Rempe, Yufei Ye, Kevin Xie et al. (8 authors)
 
-**Published:** 2026-12-16 | **Categories:** cs.CV, cs.CL, cs.RO | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-16 | **Categories:** cs.CV, cs.GR, cs.RO | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "egocentric video" in title; posted in last 2 days
+**Why surfaced:** "egocentric video" in abstract; project page
 
-**Also relevant to:** World Models
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.25726) | [PDF](https://arxiv.org/pdf/2612.25726)
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.25656) | [PDF](https://arxiv.org/pdf/2612.25656) | [Project Page](https://research.nvidia.com/labs/dair/comet/)
 
 <details>
 <summary>Abstract</summary>
 
-Captioned egocentric video has become a major source of training data for robot policies and world models. These captions are now produced by models at scale, so measuring their quality is essential. There is no single correct way to segment or caption a video since event boundaries can be ambiguous, and descriptions can vary in detail. Existing benchmarks typically score against one reference annotation, treating legitimate variation as error. We introduce Quorum, 25 hours of in-the-wild egocentric video from 19 different environments. Ten annotators independently segment and caption each cli...
+Recovering full-body motion from head-mounted sensors is severely underconstrained: the camera trajectory is available, but the wearer's hands and body are observed only intermittently. Image-based detections introduce additional uncertainty, as errors like jitter can propagate into the reconstructed motion. We present Comet, a motion diffusion model that formulates egocentric full-body reconstruction as generative motion inpainting. Our camera-rooted motion representation includes joint ray-depth features, allowing heterogeneous observations to directly overwrite subsets of the motion feature...
 
 </details>
 
@@ -316,11 +279,12 @@ Captioned egocentric video has become a major source of training data for robot 
 <summary>Share</summary>
 
 ```
-Quorum: A Multi-Reference Benchmark for Egocentric Video Captioning
+Comet: Growing Full-Body Motion from Egocentric Observations
 
-Captioned egocentric video has become a major source of training data for robot policies and world models.
+Recovering full-body motion from head-mounted sensors is severely underconstrained: the camera trajectory is available, but the wearer's hands and body are observed only intermittently.
 
-arXiv: https://arxiv.org/abs/2612.25726
+arXiv: https://arxiv.org/abs/2612.25656
+Project page: https://research.nvidia.com/labs/dair/comet/
 
 #egocentric #robotlearning
 ```
@@ -432,20 +396,22 @@ Project page: https://narusuzuki.github.io/projects/egowrist/
 
 ---
 
-### [EgoReal: Scaling Egocentric 3D Human Pose Estimation in the Wild](https://arxiv.org/abs/2612.26540)
+### [Quorum: A Multi-Reference Benchmark for Egocentric Video Captioning](https://arxiv.org/abs/2612.25726)
 
-**Authors:** Hairong Qu, Hongyu Ma, Shiqi Zhao, Kai Shi, Hai Zhang et al. (6 authors)
+**Authors:** Daniel Zhao, Jennifer Chen, Ziyu Li, Karim El-Refai, Sunho Kevin Chung et al. (12 authors)
 
-**Published:** 2026-12-16 | **Categories:** cs.CV, cs.RO | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-16 | **Categories:** cs.CV, cs.CL, cs.RO | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "egocentric video" in abstract; posted in last 2 days
+**Why surfaced:** "egocentric video" in title
 
-**Links:** [arXiv](https://arxiv.org/abs/2612.26540) | [PDF](https://arxiv.org/pdf/2612.26540)
+**Also relevant to:** World Models
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.25726) | [PDF](https://arxiv.org/pdf/2612.25726)
 
 <details>
 <summary>Abstract</summary>
 
-Recovering the wearer's 3D body from everyday egocentric video requires supervision that is difficult to acquire outside capture studios. Short stereo baselines and severe occlusion make 2D observations incomplete and unstable. We present EgoReal, combining a supervision pipeline, a dataset and a model for 3D human pose recovery from one fisheye stereo pair. The pipeline starts with approximately 30k manually annotated images to initialise a 2D extractor. Joint multiview SMPL fitting and human review of continuous clips produce accepted coordinates and 3D pseudo-labels, which iteratively impro...
+Captioned egocentric video has become a major source of training data for robot policies and world models. These captions are now produced by models at scale, so measuring their quality is essential. There is no single correct way to segment or caption a video since event boundaries can be ambiguous, and descriptions can vary in detail. Existing benchmarks typically score against one reference annotation, treating legitimate variation as error. We introduce Quorum, 25 hours of in-the-wild egocentric video from 19 different environments. Ten annotators independently segment and caption each cli...
 
 </details>
 
@@ -453,11 +419,11 @@ Recovering the wearer's 3D body from everyday egocentric video requires supervis
 <summary>Share</summary>
 
 ```
-EgoReal: Scaling Egocentric 3D Human Pose Estimation in the Wild
+Quorum: A Multi-Reference Benchmark for Egocentric Video Captioning
 
-Recovering the wearer's 3D body from everyday egocentric video requires supervision that is difficult to acquire outside capture studios.
+Captioned egocentric video has become a major source of training data for robot policies and world models.
 
-arXiv: https://arxiv.org/abs/2612.26540
+arXiv: https://arxiv.org/abs/2612.25726
 
 #egocentric #robotlearning
 ```
@@ -568,6 +534,40 @@ arXiv: https://arxiv.org/abs/2612.24441
 
 ---
 
+### [EgoReal: Scaling Egocentric 3D Human Pose Estimation in the Wild](https://arxiv.org/abs/2612.26540)
+
+**Authors:** Hairong Qu, Hongyu Ma, Shiqi Zhao, Kai Shi, Hai Zhang et al. (6 authors)
+
+**Published:** 2026-12-16 | **Categories:** cs.CV, cs.RO | **Relevance:** ★☆☆☆☆
+
+**Why surfaced:** "egocentric video" in abstract
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.26540) | [PDF](https://arxiv.org/pdf/2612.26540)
+
+<details>
+<summary>Abstract</summary>
+
+Recovering the wearer's 3D body from everyday egocentric video requires supervision that is difficult to acquire outside capture studios. Short stereo baselines and severe occlusion make 2D observations incomplete and unstable. We present EgoReal, combining a supervision pipeline, a dataset and a model for 3D human pose recovery from one fisheye stereo pair. The pipeline starts with approximately 30k manually annotated images to initialise a 2D extractor. Joint multiview SMPL fitting and human review of continuous clips produce accepted coordinates and 3D pseudo-labels, which iteratively impro...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+EgoReal: Scaling Egocentric 3D Human Pose Estimation in the Wild
+
+Recovering the wearer's 3D body from everyday egocentric video requires supervision that is difficult to acquire outside capture studios.
+
+arXiv: https://arxiv.org/abs/2612.26540
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
 ### [$Σ_0$: From Human Interaction and Motion to Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.23701)
 
 **Authors:** Zerong Guan, Xuhua Song, Duo Liu, Erxin Guo, Jiaxu Kang et al. (8 authors)
@@ -630,40 +630,6 @@ CoMaR: Collecting Contact Map Representation for Cross-Embodiment Dexterous Mani
 Morphological differences across human and robot hands break motion-centric transfer of dexterous demonstrations: copying joint angles misplaces contacts, while matching fingertips ignores the rest of the hand.
 
 arXiv: https://arxiv.org/abs/2612.22294
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [MTC 2.0: An Immersive Data Collection System for Humanoid Tasks in Cluttered Spaces](https://arxiv.org/abs/2612.19352)
-
-**Authors:** Beichen Wang, Malek Swilam, Xuesu Xiao
-
-**Published:** 2026-12-11 | **Categories:** cs.RO | **Relevance:** ★☆☆☆☆
-
-**Why surfaced:** "egocentric video" in abstract
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.19352) | [PDF](https://arxiv.org/pdf/2612.19352)
-
-<details>
-<summary>Abstract</summary>
-
-For humanoid robots to be deployed in cluttered real-world environments, they must tightly coordinate their whole-body movements with hand-object interactions---for example, crawling on the floor to reach an object under a sofa. Learning to perform such tasks from humans requires demonstrations that pair accurate environment geometry with whole-body motions, including articulated hand movements. Existing data collection systems struggle to acquire such data at scale: in-the-wild capture relies on egocentric video or wearable trackers, which suffer from noisy geometry estimation and sparse pose...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-MTC 2.0: An Immersive Data Collection System for Humanoid Tasks in Cluttered Spaces
-
-For humanoid robots to be deployed in cluttered real-world environments, they must tightly coordinate their whole-body movements with hand-object interactions---for example, crawling on the floor to reach an object un...
-
-arXiv: https://arxiv.org/abs/2612.19352
 
 #egocentric #robotlearning
 ```
