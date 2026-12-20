@@ -2,7 +2,7 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-12-19 19:31 UTC
+**Last updated:** 2026-12-20 00:16 UTC
 
 **Papers shown:** 18 (relevance ≥ 2, last 7 days)
 
@@ -120,9 +120,9 @@ Code: https://github.com/Agentic-Intelligence-Lab/TATE
 
 **Authors:** Yiqing Wang, Congsheng Xu, Dongping Chen, Yi Yang, Ziheng Xi et al. (15 authors)
 
-**Published:** 2026-12-17 | **Categories:** cs.CV, cs.AI | **Relevance:** ★★★☆☆
+**Published:** 2026-12-17 | **Categories:** cs.CV, cs.AI | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "egocentric video" in title; project page; posted in last 2 days
+**Why surfaced:** "egocentric video" in title; project page
 
 **Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.28413) | [PDF](https://arxiv.org/pdf/2612.28413) | [Project Page](https://yeezie6.github.io/MetHoR/)
 
@@ -155,9 +155,9 @@ Project page: https://yeezie6.github.io/MetHoR/
 
 **Authors:** Yan Huang, Linqing Zhong, Yang Zhao, Yingqiao Wang, Xinyue Zhang et al. (22 authors)
 
-**Published:** 2026-12-17 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
+**Published:** 2026-12-17 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "egocentric data" in abstract; 3 distinct keyword hits; posted in last 2 days
+**Why surfaced:** "egocentric data" in abstract; 3 distinct keyword hits
 
 **Also relevant to:** Vision-Language-Action Models
 
@@ -179,77 +179,6 @@ EgoCraft: A Recipe for Turning Human Experience into Robot Skills
 Egocentric human videos capture everyday manipulation at scale, providing diverse interactions and environmental contexts for robot policy learning.
 
 arXiv: https://arxiv.org/abs/2612.29351
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [See as I Move, Move as I See: World Modeling with Human Motion](https://arxiv.org/abs/2612.28024)
-
-**Authors:** Jungbin Cho, Minsu Kim, Yiming Huang, Jiho Park, Sihaeng Lee et al. (8 authors)
-
-**Published:** 2026-12-17 | **Categories:** cs.CV, cs.AI | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "world model" in abstract; project page; posted in last 2 days
-
-**Also relevant to:** World Models
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.28024) | [PDF](https://arxiv.org/pdf/2612.28024) | [Project Page](https://lgai-research.github.io/SeeMo)
-
-<details>
-<summary>Abstract</summary>
-
-Human motion and egocentric vision are inherently coupled, allowing humans to anticipate what they see from how they move, and infer how they move from what they see. Yet existing approaches largely model these two directions separately, overlooking their reciprocal dependencies. In this paper, we introduce SeeMo, a human motion world model that unifies motion-conditioned future video generation (See as I Move) and 3D motion reconstruction from egocentric video (Move as I See). Our key insight is that these complementary capabilities can emerge by learning only how independently pretrained vid...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-See as I Move, Move as I See: World Modeling with Human Motion
-
-Human motion and egocentric vision are inherently coupled, allowing humans to anticipate what they see from how they move, and infer how they move from what they see.
-
-arXiv: https://arxiv.org/abs/2612.28024
-Project page: https://lgai-research.github.io/SeeMo
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra](https://arxiv.org/abs/2612.28251)
-
-**Authors:** Jianli Sun, Yonglin Tian
-
-**Published:** 2026-12-17 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "egocentric video" in title; posted in last 2 days
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.28251) | [PDF](https://arxiv.org/pdf/2612.28251)
-
-<details>
-<summary>Abstract</summary>
-
-Converting monocular human videos into robot demonstrations remains fragile: direct hand-retargeting breaks under camera shake, contact occlusion, and human-to-robot morphology mismatch, while full-scene 3D reconstruction fails at millimeter contact tolerances in cluttered environments. Building on the multimodal spatial reasoning and program-synthesis capabilities of GPT 6.3 Astra, we present Ego2Robot, an object-centric real-to-sim replay framework that recovers task outcomes, support surfaces, and contact constraints rather than copying human joint kinematics. Ego2Robot pairs GPT 6.3 Astra...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra
-
-Converting monocular human videos into robot demonstrations remains fragile: direct hand-retargeting breaks under camera shake, contact occlusion, and human-to-robot morphology mismatch, while full-scene 3D reconstruc...
-
-arXiv: https://arxiv.org/abs/2612.28251
 
 #egocentric #robotlearning
 ```
@@ -327,20 +256,22 @@ arXiv: https://arxiv.org/abs/2612.25410
 
 ---
 
-### [Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings](https://arxiv.org/abs/2612.27759)
+### [See as I Move, Move as I See: World Modeling with Human Motion](https://arxiv.org/abs/2612.28024)
 
-**Authors:** Yuho Lee, Jisu Shin, Chanjoong Kim, Minsun Yu, Hayoon Park et al. (10 authors)
+**Authors:** Jungbin Cho, Minsu Kim, Yiming Huang, Jiho Park, Sihaeng Lee et al. (8 authors)
 
 **Published:** 2026-12-17 | **Categories:** cs.CV, cs.AI | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "first-person video" in abstract; 2 distinct keyword hits; posted in last 2 days
+**Why surfaced:** "world model" in abstract; project page
 
-**Links:** [arXiv](https://arxiv.org/abs/2612.27759) | [PDF](https://arxiv.org/pdf/2612.27759)
+**Also relevant to:** World Models
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.28024) | [PDF](https://arxiv.org/pdf/2612.28024) | [Project Page](https://lgai-research.github.io/SeeMo)
 
 <details>
 <summary>Abstract</summary>
 
-Wearable AI glasses continuously record hours of first-person video, enabling personal memory assistants that answer questions about a wearer's past. Because users query their history from fallible memory across recurring daily routines and under limited camera field of view, their questions frequently contain false premises, referential or temporal ambiguities, or unverifiable details. Existing video QA benchmarks and memory agents focus almost exclusively on finding an answer or making a binary refusal decision, leaving untested whether agents can explain why a question cannot be answered as...
+Human motion and egocentric vision are inherently coupled, allowing humans to anticipate what they see from how they move, and infer how they move from what they see. Yet existing approaches largely model these two directions separately, overlooking their reciprocal dependencies. In this paper, we introduce SeeMo, a human motion world model that unifies motion-conditioned future video generation (See as I Move) and 3D motion reconstruction from egocentric video (Move as I See). Our key insight is that these complementary capabilities can emerge by learning only how independently pretrained vid...
 
 </details>
 
@@ -348,11 +279,12 @@ Wearable AI glasses continuously record hours of first-person video, enabling pe
 <summary>Share</summary>
 
 ```
-Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings
+See as I Move, Move as I See: World Modeling with Human Motion
 
-Wearable AI glasses continuously record hours of first-person video, enabling personal memory assistants that answer questions about a wearer's past.
+Human motion and egocentric vision are inherently coupled, allowing humans to anticipate what they see from how they move, and infer how they move from what they see.
 
-arXiv: https://arxiv.org/abs/2612.27759
+arXiv: https://arxiv.org/abs/2612.28024
+Project page: https://lgai-research.github.io/SeeMo
 
 #egocentric #robotlearning
 ```
@@ -388,6 +320,40 @@ Reconstructing hand motion and contact from egocentric video is important for AR
 
 arXiv: https://arxiv.org/abs/2612.22525
 Project page: https://narusuzuki.github.io/projects/egowrist/
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra](https://arxiv.org/abs/2612.28251)
+
+**Authors:** Jianli Sun, Yonglin Tian
+
+**Published:** 2026-12-17 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric video" in title
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.28251) | [PDF](https://arxiv.org/pdf/2612.28251)
+
+<details>
+<summary>Abstract</summary>
+
+Converting monocular human videos into robot demonstrations remains fragile: direct hand-retargeting breaks under camera shake, contact occlusion, and human-to-robot morphology mismatch, while full-scene 3D reconstruction fails at millimeter contact tolerances in cluttered environments. Building on the multimodal spatial reasoning and program-synthesis capabilities of GPT 6.3 Astra, we present Ego2Robot, an object-centric real-to-sim replay framework that recovers task outcomes, support surfaces, and contact constraints rather than copying human joint kinematics. Ego2Robot pairs GPT 6.3 Astra...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Ego2Robot: Generating Object-Centric Robot Demonstrations from Egocentric Videos with Astra
+
+Converting monocular human videos into robot demonstrations remains fragile: direct hand-retargeting breaks under camera shake, contact occlusion, and human-to-robot morphology mismatch, while full-scene 3D reconstruc...
+
+arXiv: https://arxiv.org/abs/2612.28251
 
 #egocentric #robotlearning
 ```
@@ -432,20 +398,20 @@ arXiv: https://arxiv.org/abs/2612.25726
 
 ---
 
-### [TICK: Self-Grounding from Unlabeled Videos for Open-World Activity Recognition](https://arxiv.org/abs/2612.27717)
+### [Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings](https://arxiv.org/abs/2612.27759)
 
-**Authors:** Shanmukha Vellamcheti, Sathyanarayanan N. Aakur
+**Authors:** Yuho Lee, Jisu Shin, Chanjoong Kim, Minsun Yu, Hayoon Park et al. (10 authors)
 
-**Published:** 2026-12-17 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-17 | **Categories:** cs.CV, cs.AI | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "egocentric dataset" in abstract; posted in last 2 days
+**Why surfaced:** "first-person video" in abstract; 2 distinct keyword hits
 
-**Links:** [arXiv](https://arxiv.org/abs/2612.27717) | [PDF](https://arxiv.org/pdf/2612.27717)
+**Links:** [arXiv](https://arxiv.org/abs/2612.27759) | [PDF](https://arxiv.org/pdf/2612.27759)
 
 <details>
 <summary>Abstract</summary>
 
-Open-world activity recognition requires identifying actions without relying on predefined candidate vocabularies. Although vision-language models (VLMs) can generate unrestricted activity descriptions, their predictions often reflect the broader scene or temporally adjacent events rather than the observed action. We introduce TICK (Telling Instants apart by Contrasting their Kin), a label-free reinforcement learning framework that learns activity recognition from unlabeled videos. TICK contrasts the support for generated hypotheses across moments of the same video. Focusing uses conditional l...
+Wearable AI glasses continuously record hours of first-person video, enabling personal memory assistants that answer questions about a wearer's past. Because users query their history from fallible memory across recurring daily routines and under limited camera field of view, their questions frequently contain false premises, referential or temporal ambiguities, or unverifiable details. Existing video QA benchmarks and memory agents focus almost exclusively on finding an answer or making a binary refusal decision, leaving untested whether agents can explain why a question cannot be answered as...
 
 </details>
 
@@ -453,11 +419,11 @@ Open-world activity recognition requires identifying actions without relying on 
 <summary>Share</summary>
 
 ```
-TICK: Self-Grounding from Unlabeled Videos for Open-World Activity Recognition
+Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings
 
-Open-world activity recognition requires identifying actions without relying on predefined candidate vocabularies.
+Wearable AI glasses continuously record hours of first-person video, enabling personal memory assistants that answer questions about a wearer's past.
 
-arXiv: https://arxiv.org/abs/2612.27717
+arXiv: https://arxiv.org/abs/2612.27759
 
 #egocentric #robotlearning
 ```
@@ -630,6 +596,40 @@ CoMaR: Collecting Contact Map Representation for Cross-Embodiment Dexterous Mani
 Morphological differences across human and robot hands break motion-centric transfer of dexterous demonstrations: copying joint angles misplaces contacts, while matching fingertips ignores the rest of the hand.
 
 arXiv: https://arxiv.org/abs/2612.22294
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [TICK: Self-Grounding from Unlabeled Videos for Open-World Activity Recognition](https://arxiv.org/abs/2612.27717)
+
+**Authors:** Shanmukha Vellamcheti, Sathyanarayanan N. Aakur
+
+**Published:** 2026-12-17 | **Categories:** cs.CV | **Relevance:** ★☆☆☆☆
+
+**Why surfaced:** "egocentric dataset" in abstract
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.27717) | [PDF](https://arxiv.org/pdf/2612.27717)
+
+<details>
+<summary>Abstract</summary>
+
+Open-world activity recognition requires identifying actions without relying on predefined candidate vocabularies. Although vision-language models (VLMs) can generate unrestricted activity descriptions, their predictions often reflect the broader scene or temporally adjacent events rather than the observed action. We introduce TICK (Telling Instants apart by Contrasting their Kin), a label-free reinforcement learning framework that learns activity recognition from unlabeled videos. TICK contrasts the support for generated hypotheses across moments of the same video. Focusing uses conditional l...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+TICK: Self-Grounding from Unlabeled Videos for Open-World Activity Recognition
+
+Open-world activity recognition requires identifying actions without relying on predefined candidate vocabularies.
+
+arXiv: https://arxiv.org/abs/2612.27717
 
 #egocentric #robotlearning
 ```
