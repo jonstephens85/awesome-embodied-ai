@@ -1,18 +1,18 @@
 {
-  "generated": "2026-12-20 19:48 UTC",
+  "generated": "2026-12-21 00:50 UTC",
   "window_days": 7,
   "topics": {
     "egocentric_data": {
       "title": "Egocentric Data",
-      "count": 22
+      "count": 21
     },
     "vla": {
       "title": "Vision-Language-Action Models",
-      "count": 79
+      "count": 72
     },
     "world_models": {
       "title": "World Models",
-      "count": 76
+      "count": 73
     }
   },
   "papers": [
@@ -80,42 +80,6 @@
       "first_seen": "2026-12-17",
       "is_new": false,
       "share_text": "SeamPrune: One Visual-Token Pruner for Any Driving VLA\n\nDriving vision-language-action models spend their inference on thousands of visual tokens.\n\narXiv: https://arxiv.org/abs/2612.25979\nProject page: https://yanyeoo.github.io/\nCode: https://github.com/Yanyeoo/SeamPrune\n\n#VLA #robotics"
-    },
-    {
-      "id": "2612.20864",
-      "title": "EgoHOIR: A Benchmark for Hand-Object Interaction Recovery from Egocentric Video",
-      "authors": [
-        "Junzhe Wu",
-        "Mingrui Yu",
-        "Tiao Tan",
-        "Zheng Li",
-        "Jiaqi Sun",
-        "Bokui Chen",
-        "Xingxing Zuo",
-        "Hanqing Cui",
-        "Yufei Jia"
-      ],
-      "published": "2026-12-13",
-      "updated": "2026-12-17",
-      "topics": [
-        "egocentric_data"
-      ],
-      "primary_topic": "egocentric_data",
-      "score": 9.0,
-      "match_reasons": [
-        "\"egocentric video\" in title",
-        "3 distinct keyword hits",
-        "project page",
-        "code repo"
-      ],
-      "abstract": "Egocentric human videos offer a scalable source of demonstrations for dexterous robot learning. Turning these videos into 3D interaction data, however, requires recovering hands, objects, and how they move relative to each other. Although multi-stage recovery pipelines are increasingly used, existing benchmarks mainly test individual components or assume that object annotations are provided. It remains unclear whether complete pipelines work reliably across diverse videos. We introduce EgoHOIR, a system-level benchmark for complete hand-object interaction recovery from egocentric RGB video. Given only video and an object name, EgoHOIR evaluates hand pose, object geometry and motion, their spatial relationships, and the availability of valid outputs across multiple datasets. We evaluate five hand estimators, two complete pipelines, and exploratory agentic methods. The results reveal substantial limitations: even the higher-coverage end-to-end pipeline passes geometric validity checks on only 53% of clips, while large interaction errors in accepted reconstructions make it difficult to reliably recover fine-grained hand-object interactions and contact relationships. Current recovery pipelines are also too slow to support large-scale video processing. EgoHOIR establishes a unified foundation for evaluating and advancing complete HOI recovery. Our findings further motivate more reliable and efficient recovery pipelines and HOI-specific foundation models that jointly capture hands, objects, and their interactions.",
-      "arxiv_url": "https://arxiv.org/abs/2612.20864",
-      "pdf_url": "https://arxiv.org/pdf/2612.20864",
-      "project_page": "https://egohoir.github.io/",
-      "github_url": "https://github.com/EgoHOIR/EgoHOIR",
-      "first_seen": "2026-12-15",
-      "is_new": false,
-      "share_text": "EgoHOIR: A Benchmark for Hand-Object Interaction Recovery from Egocentric Video\n\nEgocentric human videos offer a scalable source of demonstrations for dexterous robot learning.\n\narXiv: https://arxiv.org/abs/2612.20864\nProject page: https://egohoir.github.io/\nCode: https://github.com/EgoHOIR/EgoHOIR\n\n#egocentric #robotlearning"
     },
     {
       "id": "2612.28983",
@@ -1750,72 +1714,6 @@
       "share_text": "Drift-JEPA: Drift-Aware Joint-Embedding Predictive World Models for Long-Horizon Visual Planning\n\nAction-conditioned latent world models enable visual planning without pixel reconstruction, but their long-horizon predictions suffer from a mismatch between training and autoregressive inference.\n\narXiv: https://arxiv.org/abs/2612.22331\n\n#worldmodels #robotics"
     },
     {
-      "id": "2612.21026",
-      "title": "One Set, Every Step: Horizon-Resolved Token Pruning for Vision-Language-Action Models",
-      "authors": [
-        "Jing Li",
-        "Hongyu Qu",
-        "Rongxing Ding",
-        "Xudong Wang",
-        "Lu Jin",
-        "Xiangbo Shu",
-        "Jinhui Tang"
-      ],
-      "published": "2026-12-13",
-      "updated": "2026-12-13",
-      "topics": [
-        "vla"
-      ],
-      "primary_topic": "vla",
-      "score": 5.5,
-      "match_reasons": [
-        "\"vision-language-action\" in title",
-        "3 distinct keyword hits"
-      ],
-      "abstract": "Action-chunk vision-language-action (VLA) models predict multiple future actions per inference, yet dense visual tokens remain costly during closed-loop control. Existing pruning methods typically select a shared token set based on global or aggregate relevance, overlooking individual future steps. Our analysis shows that visual relevance is highly similar across nearby steps but becomes less similar as the step gap grows, while global rankings miss some step-specific high-relevance tokens. To address this gap, we introduce HorizonPrune, a training-free, horizon-resolved visual token pruning framework combining future-step coverage selection with visual evidence maintenance. Specifically, Future-Action Coverage Selection (FAC) retains a globally important core and greedily selects complementary tokens to reduce step-wise coverage deficits under a fixed budget. To support this selection, Risk-Guided Candidate Refresh (RGCR) mitigates premature candidate loss through risk-triggered dense keyframe propagation while enabling earlier pruning during stable low-risk periods. Cross-Frame Evidence Revalidation (CFER) further matches historical compensation evidence to current-frame tokens, temporarily protecting matched candidates for FAC revalidation. On LIBERO, HorizonPrune incurs 5.44ms of pruning overhead while reducing LLM-and-control latency by 40.90ms. Across LIBERO and SimplerEnv, HorizonPrune improves average success rates with 1.47x and 1.45x inference speedups, respectively, while reducing Transformer-backbone FLOPs to 30% of the unpruned models. Real-world evaluation further shows a 1.62x policy inference speedup with comparable task success.",
-      "arxiv_url": "https://arxiv.org/abs/2612.21026",
-      "pdf_url": "https://arxiv.org/pdf/2612.21026",
-      "project_page": null,
-      "github_url": null,
-      "first_seen": "2026-12-15",
-      "is_new": false,
-      "share_text": "One Set, Every Step: Horizon-Resolved Token Pruning for Vision-Language-Action Models\n\nAction-chunk vision-language-action (VLA) models predict multiple future actions per inference, yet dense visual tokens remain costly during closed-loop control.\n\narXiv: https://arxiv.org/abs/2612.21026\n\n#VLA #robotics"
-    },
-    {
-      "id": "2612.20552",
-      "title": "Stage-Wise Deterministic Inference for Vision-Language-Action Models",
-      "authors": [
-        "Zhenyuan Zhou",
-        "Ao Zhou",
-        "Shiju Zhao",
-        "Yihan Xiao",
-        "Maocheng Zuo",
-        "Can Cheng",
-        "Zhe Wang",
-        "Xiaozheng Shen",
-        "Jianlei Yang"
-      ],
-      "published": "2026-12-13",
-      "updated": "2026-12-13",
-      "topics": [
-        "vla"
-      ],
-      "primary_topic": "vla",
-      "score": 5.5,
-      "match_reasons": [
-        "\"vision-language-action\" in title",
-        "3 distinct keyword hits"
-      ],
-      "abstract": "Batched inference improves the efficiency of vision-language-action (VLA) models in shared serving, parallel evaluation, and policy-learning rollouts. However, changes in batch context can affect tensor shapes and kernel selection, altering the order of floating-point accumulation. Action outputs can therefore differ even when request inputs and sampling noise remain fixed, leading to divergent robot trajectories and changes in task outcomes. To address this reproducibility issue, we propose stage-wise deterministic inference (Stage). Stage groups and pads requests at independently selected fixed widths for vision encoding, language encoding, and action generation, allowing each stage to balance batching efficiency and padding overhead. This organization supports autoregressive decoding, parallel regression, and iterative generation, and extends to dynamic batching with fixed stage widths and per-request noise. Experiments with four VLA models show that Stage maintains byte-identical action outputs across the tested batch contexts. Stage achieves 1.32 to 2.66x LLM-42 throughput at batch size 8 and 0.99 to 1.03x the throughput of the standard batched inference implementation (Native) with stage widths selected for the target batch size, while maintaining comparable task success rates in closed-loop evaluation.",
-      "arxiv_url": "https://arxiv.org/abs/2612.20552",
-      "pdf_url": "https://arxiv.org/pdf/2612.20552",
-      "project_page": null,
-      "github_url": null,
-      "first_seen": "2026-12-15",
-      "is_new": false,
-      "share_text": "Stage-Wise Deterministic Inference for Vision-Language-Action Models\n\nBatched inference improves the efficiency of vision-language-action (VLA) models in shared serving, parallel evaluation, and policy-learning rollouts.\n\narXiv: https://arxiv.org/abs/2612.20552\n\n#VLA #robotics"
-    },
-    {
       "id": "2612.28413",
       "title": "MetHoR: Metric Hand Motion Reconstruction from Egocentric Videos",
       "authors": [
@@ -3161,135 +3059,6 @@
       "share_text": "Direct Text-Driven Humanoid Control as Motion Diffusion\n\nText-driven humanoid control either pairs a kinematic motion generator with a separate tracking policy or trains a direct action-space policy via teacher imitation.\n\narXiv: https://arxiv.org/abs/2612.22772\nProject page: https://neu-3dvi.github.io/DIRECT/\n\n#worldmodels #robotics"
     },
     {
-      "id": "2612.21161",
-      "title": "Which VLAs Learn a Grasp That Transfers to New Object Positions?",
-      "authors": [
-        "Zhengcheng Shen",
-        "Florian Fleckner",
-        "Jiaming Wang",
-        "Van Minh Do",
-        "Volodymyr Shcherbyna",
-        "Huajian Zeng",
-        "Jens Lambrecht",
-        "Linh Kastner"
-      ],
-      "published": "2026-12-13",
-      "updated": "2026-12-13",
-      "topics": [
-        "vla"
-      ],
-      "primary_topic": "vla",
-      "score": 4.5,
-      "match_reasons": [
-        "\"VLA\" in title",
-        "2 distinct keyword hits"
-      ],
-      "abstract": "Vision-language-action (VLA) models are commonly evaluated end to end, where one policy must locate the target, reach it, grasp it, and complete the task. When such a policy fails under a distribution shift, the final score does not reveal which part of this chain failed. For instance, on the position swap of LIBERO-PRO, eight policies that achieve 96.8 to 100% on LIBERO-Object fall to 0 to 18%, and this collapse does not show whether their grasping ability itself fails to generalize. To isolate this ability, we introduce Sketch, a modular evaluation harness that grounds the target, moves the gripper next to it, and leaves only the grasping stage to the evaluated policy. When only the pick is delegated to the policy, final benchmark task success ranges from 21% to 87%. Moreover, six of the eight policies encode the robot's location more strongly than the target object, which suggests that position-dependent shortcuts contribute to poor transfer. Across models, stronger target-directed motion is associated with higher transfer performance in the harness. For $π_{0.5}$, the transferable grasp is acquired within about two epochs of fine-tuning and can be learned from about five demonstrations per object. A real-robot experiment shows the same pattern, since the policy grasps an object at unseen positions when initialized nearby, even when it fails to reach those positions from the ready pose. Thus, end-to-end failure does not imply failure of the learned grasp skill, and modular evaluation can reveal transferable abilities that conventional benchmarks hide.",
-      "arxiv_url": "https://arxiv.org/abs/2612.21161",
-      "pdf_url": "https://arxiv.org/pdf/2612.21161",
-      "project_page": null,
-      "github_url": null,
-      "first_seen": "2026-12-15",
-      "is_new": false,
-      "share_text": "Which VLAs Learn a Grasp That Transfers to New Object Positions?\n\nVision-language-action (VLA) models are commonly evaluated end to end, where one policy must locate the target, reach it, grasp it, and complete the task.\n\narXiv: https://arxiv.org/abs/2612.21161\n\n#VLA #robotics"
-    },
-    {
-      "id": "2612.21044",
-      "title": "SemAct-VLA: Causal Mask-to-Action Tuning for Online Target Rebinding",
-      "authors": [
-        "Haozhe Wang",
-        "Jintao Cheng",
-        "Yipu Zhang",
-        "Shiyang Chen",
-        "Bohan Guo",
-        "Jianyuan Ni",
-        "Xiaoyu Tang"
-      ],
-      "published": "2026-12-13",
-      "updated": "2026-12-13",
-      "topics": [
-        "vla"
-      ],
-      "primary_topic": "vla",
-      "score": 4.5,
-      "match_reasons": [
-        "\"VLA\" in title",
-        "2 distinct keyword hits"
-      ],
-      "abstract": "Vision-language-action (VLA) policies encode the manipulation target implicitly inside a language-conditioned action process. Consequently, updating an instruction after motion has begun may change the recognized phrase without revising the object that the policy is already acting toward. We introduce SemAct-VLA, which externalizes the active target as a mutable open-vocabulary mask binding and causally tunes the VLA Action Expert to obey this binding. Training first anchors complete manipulation skill with successful trajectories, then uses exact-state post-switch trajectories that pair updated masks with object-specific or mask-referential instructions. At runtime, a refreshed mask replaces the old binding and the policy regenerates an action chunk from the current state. We also introduce SemRef-Target, a controlled RoboCasa protocol that forks one serialized event state into Hold, ReBind, and ReMask branches, separating grounding, target commitment, and downstream manipulation. On SemRef-Target, SemAct-VLA reaches 51.9% updated-target first-grasp accuracy and 31.2% strict success. All methods share the same $π_{0.5}$ backbone, demonstrations, event states, and action re-query rule, while mask-conditioned methods additionally share the same target proposals.",
-      "arxiv_url": "https://arxiv.org/abs/2612.21044",
-      "pdf_url": "https://arxiv.org/pdf/2612.21044",
-      "project_page": null,
-      "github_url": null,
-      "first_seen": "2026-12-15",
-      "is_new": false,
-      "share_text": "SemAct-VLA: Causal Mask-to-Action Tuning for Online Target Rebinding\n\nVision-language-action (VLA) policies encode the manipulation target implicitly inside a language-conditioned action process.\n\narXiv: https://arxiv.org/abs/2612.21044\n\n#VLA #robotics"
-    },
-    {
-      "id": "2612.20857",
-      "title": "AVATAR: Accelerating Flow-Based Action Policies via Adaptive Velocity Allocation across Trajectory and Refinement",
-      "authors": [
-        "Xikang Guan",
-        "Yanqi Bao",
-        "Peiyang Wang",
-        "Zhengqing Chen",
-        "Jing Huo"
-      ],
-      "published": "2026-12-13",
-      "updated": "2026-12-13",
-      "topics": [
-        "vla"
-      ],
-      "primary_topic": "vla",
-      "score": 4.5,
-      "match_reasons": [
-        "\"VLA\" in abstract",
-        "project page"
-      ],
-      "abstract": "Dense iterative inference in flow-based action policies introduces substantial latency at each replanning cycle, posing a major challenge for responsive robotic manipulation. Prior acceleration methods mainly focus on denoising redundancy along integration time and remain limited in three aspects: dependence on task- or model-specific training data, limited explicit adaptation, and largely overlooked action-time redundancy. To address these limitations, we explicitly analyze structured redundancy along integration time and action time, and propose AVATAR, a training-free adaptive caching framework that jointly exploits such two time dimensions to accelerate flow-based action inference. Along integration time, AVATAR performs action-aware adaptive allocation of denoising computation based on online action dynamics. Along action time, AVATAR uses fine-grained caching and latent alignment to enable token-level vector-field reuse across neighboring and temporally overlapping action tokens. Experiments on two robotic manipulation benchmarks and three representative flow-based VLA/WAM policies show that AVATAR achieves 4.93-5.67x action-generation speedup while maintaining competitive task success, outperforming prior acceleration methods in both efficiency and success. Further evaluations demonstrate 2.05-2.18x end-to-end inference speedup and validate the effectiveness of AVATAR in real-world robotic manipulation. Our project page is available at https://xxkkxxx.github.io/AVATAR-Project/",
-      "arxiv_url": "https://arxiv.org/abs/2612.20857",
-      "pdf_url": "https://arxiv.org/pdf/2612.20857",
-      "project_page": "https://xxkkxxx.github.io/AVATAR-Project/",
-      "github_url": null,
-      "first_seen": "2026-12-15",
-      "is_new": false,
-      "share_text": "AVATAR: Accelerating Flow-Based Action Policies via Adaptive Velocity Allocation across Trajectory and Refinement\n\nDense iterative inference in flow-based action policies introduces substantial latency at each replanning cycle, posing a major challenge for responsive robotic manipulation.\n\narXiv: https://arxiv.org/abs/2612.20857\nProject page: https://xxkkxxx.github.io/AVATAR-Project/\n\n#VLA #robotics"
-    },
-    {
-      "id": "2612.20788",
-      "title": "APXInf-RACE: An Efficient Robot-Use Agent System via Cloud-Edge Collaboration from Routing Policy Search to Execution",
-      "authors": [
-        "Jinhao Li",
-        "Xiaotian Qiu",
-        "Shan Huang",
-        "Jinchen Han",
-        "Chenxi He",
-        "Chao Yu",
-        "Shulin Zeng",
-        "Yu Wang",
-        "Guohao Dai"
-      ],
-      "published": "2026-12-13",
-      "updated": "2026-12-13",
-      "topics": [
-        "vla"
-      ],
-      "primary_topic": "vla",
-      "score": 4.5,
-      "match_reasons": [
-        "\"VLA\" in abstract",
-        "code repo"
-      ],
-      "abstract": "Cloud-based foundation models have become a powerful reasoning backbone for robot-use agents (RUA), but repeated API calls incur substantial costs and latency. Model collaboration offers a promising alternative by delegating routine decisions to a smaller model while invoking cloud big models when needed. Existing collaboration methods follow two main strategies. (1) Generate-then-verify methods use edge models to generate candidate responses for cloud verification, incurring additional computation from sampling multiple candidates. (2) Route-then-generate methods use a dedicated router to select between edge and cloud models before generation, adding latency to each decision. These overheads introduce additional computational and latency costs under the resource constraints of edge deployment for robot-use agents. To address these issues, we present APXInf-RACE with three contributions: (1) Importance-Guided Routing Search. We organize planning, periodic invocation, and tool-error recovery into an importance-pruned configuration tree. (2) Model-Sharing Concurrent Search System. Concurrent search workers share a resident VLA instance through a request queue, overlapping inference with API and tool waits. (3) Runtime-Assisted Tool Interface Compaction. We remove redundant tool arguments and response fields through runtime binding and filtering. We evaluate RACE on Libero-Pro, RoboCasa365, and RoboTwin. Relative to cloud-only reasoning, it reduces GPT-6 Astra calls per successful episode by 4.9x, 9.7x, and 14.0$\\times$, respectively, while reducing cloud API cost per successful episode by 53.8%, 62.5\\%, and 89.3\\%. Real-world experiments on a Franka robot with Jetson Thor further demonstrate 18.3% and 49.1% lower end-to-end latency with 6x and 7x fewer cloud calls on two tasks. The source codes are available at https://github.com/RLinf/APXinf-robo",
-      "arxiv_url": "https://arxiv.org/abs/2612.20788",
-      "pdf_url": "https://arxiv.org/pdf/2612.20788",
-      "project_page": null,
-      "github_url": "https://github.com/RLinf/APXinf-robo",
-      "first_seen": "2026-12-15",
-      "is_new": false,
-      "share_text": "APXInf-RACE: An Efficient Robot-Use Agent System via Cloud-Edge Collaboration from Routing Policy Search to Execution\n\nCloud-based foundation models have become a powerful reasoning backbone for robot-use agents (RUA), but repeated API calls incur substantial costs and latency.\n\narXiv: https://arxiv.org/abs/2612.20788\nCode: https://github.com/RLinf/APXinf-robo\n\n#VLA #robotics"
-    },
-    {
       "id": "2612.28024",
       "title": "See as I Move, Move as I See: World Modeling with Human Motion",
       "authors": [
@@ -4345,33 +4114,6 @@
       "share_text": "WorldEdit: Agents Edit the Weights, a Differentiable World Model Checks and Refines Them\n\nA control policy trained on one robot usually fails on a changed one.\n\narXiv: https://arxiv.org/abs/2612.21440\n\n#worldmodels #robotics"
     },
     {
-      "id": "2612.20742",
-      "title": "\"Subtask Is All You Need\" (and some more): A Subtask-Conditioned Control DiT for Robot Manipulation on VLABench",
-      "authors": [
-        "Amrit Lal Singh",
-        "Smarak Kanjilal"
-      ],
-      "published": "2026-12-13",
-      "updated": "2026-12-17",
-      "topics": [
-        "vla"
-      ],
-      "primary_topic": "vla",
-      "score": 3.5,
-      "match_reasons": [
-        "\"vision-language-action\" in abstract",
-        "2 distinct keyword hits"
-      ],
-      "abstract": "Manipulation needs two different capabilities: knowing what objects are and what an instruction asks for, and moving a gripper precisely in a closed loop. Vision-language-action models get both from one large network fine-tuned end to end, and agentic systems keep a frontier language model inside the loop of every task. We separate the two. A frontier vision-language model, prompted with a short library of training examples, does the knowledge work once per episode: from the first image and the instruction it writes a typed plan whose subtasks each name a step kind, an object and a destination, and never a coordinate. Perception assembled from existing models (Depth Anything 3, SAM 3, LLMDet and CoTracker3) binds each name to a 3-D position. A flow-matching controller, Control DiT, does the action work from frozen C-RADIOv4 image features and SigLIP 2 text features, predicting end-effector poses rather than joint angles, which may let one controller learn from the demonstrations of other robots. It executes one subtask at a time and never sees the original instruction, while rules on the robot's state decide when each subtask ends. Nothing outside the controller is trained or fine-tuned: the controller has about 0.3 B trained parameters on its test-time path and was trained on a single GPU, next to about 4.1 B frozen parameters of encoders and perception models used as released. Because the large model is called once, planning costs about 0.015 USD per episode and never stalls the 10 Hz control loop. On all 2,460 VLABench test episodes the system succeeds in 70.3%, a new state of the art, 7.8 points (12.5% relative) above the previous best published result, reached with about 0.3 B trained parameters, and it is highest on three of the five tracks, by the widest margin on cross-category.",
-      "arxiv_url": "https://arxiv.org/abs/2612.20742",
-      "pdf_url": "https://arxiv.org/pdf/2612.20742",
-      "project_page": null,
-      "github_url": null,
-      "first_seen": "2026-12-18",
-      "is_new": false,
-      "share_text": "\"Subtask Is All You Need\" (and some more): A Subtask-Conditioned Control DiT for Robot Manipulation on VLABench\n\nManipulation needs two different capabilities: knowing what objects are and what an instruction asks for, and moving a gripper precisely in a closed loop.\n\narXiv: https://arxiv.org/abs/2612.20742\n\n#VLA #robotics"
-    },
-    {
       "id": "2612.27759",
       "title": "Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings",
       "authors": [
@@ -4909,64 +4651,6 @@
       "share_text": "Operator Language Model: a world model of PDEs with the precision of numerical solvers\n\nPartial differential equations (PDEs) express the laws of nature, which reach us in many forms: written descriptions, sparse measurements, and example solutions.\n\narXiv: https://arxiv.org/abs/2612.22806\n\n#worldmodels #robotics"
     },
     {
-      "id": "2612.23083",
-      "title": "FleetAlign: Aligning Embodied Multi-Agent Systems against Compounding Gray Failure",
-      "authors": [
-        "Wonyong Jeong",
-        "Sowon Kim",
-        "Gunhee Kim"
-      ],
-      "published": "2026-12-13",
-      "updated": "2026-12-13",
-      "topics": [
-        "world_models"
-      ],
-      "primary_topic": "world_models",
-      "score": 3.0,
-      "match_reasons": [
-        "\"world model\" in abstract",
-        "robotics / embodied focus"
-      ],
-      "abstract": "Multi-Agent Systems (MAS), widely studied with language-model agents, are increasingly extending to embodied agents that collaborate toward a shared goal. In these systems, agents hand off physical work, and each agent builds on the state left by its predecessors. Small errors in the resulting physical states can persist across handovers and compound through subsequent work, jeopardizing the shared goal. We term this error propagation across successive handovers Compounding Gray Failure (CGF), as errors can remain undetected even when an agent considers its own work complete. Preventing CGF is particularly challenging in real-world online scenarios, where unknown future inputs make downstream feasibility difficult to assess using geometric algorithms or predefined geometric checks alone. Existing approaches use vision-language models and world models to assess completed work, monitor execution, or predict immediate action outcomes; these checks can detect local errors yet overlook how seemingly acceptable outputs compromise downstream work. Moreover, practical deployments may combine agents from different vendors accessible only as black boxes, limiting approaches that require inspecting or modifying the agents' internal models. We therefore introduce FleetAlign, a method that aligns black-box agents' decisions with the shared goal by planning across handovers under uncertainty about future inputs. It estimates whether choices keep the acting role's remaining work attainable and, when needed, compares rollouts over sampled future inputs using a world model predicting next states and violation probabilities. We also introduce CGF-Bench, a benchmark for evaluating error propagation across online physical handovers among embodied agents, and demonstrate that FleetAlign achieves lower mean CGF and task failure degree than all evaluated baselines at larger handover scales.",
-      "arxiv_url": "https://arxiv.org/abs/2612.23083",
-      "pdf_url": "https://arxiv.org/pdf/2612.23083",
-      "project_page": null,
-      "github_url": null,
-      "first_seen": "2026-12-16",
-      "is_new": false,
-      "share_text": "FleetAlign: Aligning Embodied Multi-Agent Systems against Compounding Gray Failure\n\nMulti-Agent Systems (MAS), widely studied with language-model agents, are increasingly extending to embodied agents that collaborate toward a shared goal.\n\narXiv: https://arxiv.org/abs/2612.23083\n\n#worldmodels #robotics"
-    },
-    {
-      "id": "2612.20875",
-      "title": "Fast World Models Without Losing Sight of Objects",
-      "authors": [
-        "Xingdong Li",
-        "Junyu Chen",
-        "Jiaxiang Zhou",
-        "Fangming Zhao",
-        "Xiaofei Yue",
-        "Ziming Zhao"
-      ],
-      "published": "2026-12-13",
-      "updated": "2026-12-13",
-      "topics": [
-        "world_models"
-      ],
-      "primary_topic": "world_models",
-      "score": 3.0,
-      "match_reasons": [
-        "\"world model\" in title"
-      ],
-      "abstract": "Latent world models built on Joint-Embedding Predictive Architectures (JEPAs) let embodied agents plan directly in a learned feature space, but current designs trade planning speed against object-level detail. Object-centric models keep objects separate, but plan slowly and blur boundaries on coarse patch grids; holistic models plan quickly, but lose objects under occlusion. We show that this trade-off is not inherent, because the two limits arise at separate stages that require different inductive biases. Perception on continuous images needs local spatial precision and multi-scale detail to separate objects from occluders, whereas dynamics and planning over unordered objects benefit from relational attention over compact states. We introduce StreamST-WM, an object-centric world model built around this separation. A feature-pyramid tokenizer follows each object as a pixel-aligned tube and summarizes it into a compact appearance-and-geometry token; a factorized predictor forecasts the whole planning horizon in one pass and matches slots directly on the GPU. Trained offline with simulator masks or prompt-free SAM 2 pseudo-masks, the model runs from raw RGB video alone at test time. Across occluded 2D manipulation, 3D multi-object rollouts, and complex video discovery on a consumer GPU, StreamST-WM plans roughly 30 times faster than a slot-based JEPA baseline and improves closed-loop occluded control over mask-free and same-supervision baselines. Single-factor controls confirm that compact tokens and single-pass prediction drive the speed, while the pyramid tokenizer cuts occluded pose error sixfold and makes the model nine times smaller than a matched ViT control.",
-      "arxiv_url": "https://arxiv.org/abs/2612.20875",
-      "pdf_url": "https://arxiv.org/pdf/2612.20875",
-      "project_page": null,
-      "github_url": null,
-      "first_seen": "2026-12-15",
-      "is_new": false,
-      "share_text": "Fast World Models Without Losing Sight of Objects\n\nLatent world models built on Joint-Embedding Predictive Architectures (JEPAs) let embodied agents plan directly in a learned feature space, but current designs trade planning speed against object-level detail.\n\narXiv: https://arxiv.org/abs/2612.20875\n\n#worldmodels #robotics"
-    },
-    {
       "id": "2612.29249",
       "title": "Closed-Loop Post-Training of Flow-Matching Policies for Autonomous Driving",
       "authors": [
@@ -5363,38 +5047,6 @@
       "first_seen": "2026-12-15",
       "is_new": false,
       "share_text": "ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action Modeling\n\nWorld-action models (WAMs) learn future scene dynamics alongside actions for autonomous driving, yet how world representations affect planning remains unclear.\n\narXiv: https://arxiv.org/abs/2612.22746\n\n#worldmodels #robotics"
-    },
-    {
-      "id": "2612.21000",
-      "title": "I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens",
-      "authors": [
-        "Wenzhen Li",
-        "Haojian Huang",
-        "Chenxu Zhang",
-        "Xiaofang Wu",
-        "Pingrui Zhang",
-        "Yanrui Liu",
-        "Li Zhang",
-        "Dongfu Yin"
-      ],
-      "published": "2026-12-13",
-      "updated": "2026-12-13",
-      "topics": [
-        "world_models"
-      ],
-      "primary_topic": "world_models",
-      "score": 2.5,
-      "match_reasons": [
-        "\"world model\" in abstract"
-      ],
-      "abstract": "In-context robot imitation asks a policy to perform the manipulation task shown in a single human video within its own workspace, without updating weights at test time. Current world action models condition directly on raw human videos and infer the demonstrated interactions only indirectly through future-frame and action losses, which forces them to rely on large robot pretraining corpora and extensive human-robot paired datasets. We introduce I-WAM, a world action model that supervises these interactions explicitly. Given a human demonstration, I-WAM extracts structured tokens covering the interaction region (hand and object locations and appearances), interaction state (binary hand opening), and interaction relation (pairwise relative positions and their temporal changes). Each token group is trained with a dedicated auxiliary head using labels generated automatically from paired recordings, requiring no manual annotation. Conditioned on these global tokens together with progress-aligned local demonstration frames, the world model predicts robot dynamics and decodes closed-loop actions. To encourage reliance on cross-embodiment prompts, we use a progressive training schedule that transitions from robot to human prompts, masks the demonstrator's hand, up-weights contact regions, and swaps demonstrations across target locations, so deployment requires only a single human RGB video. Main training uses approximately 4.4K paired human-robot videos with no extra robot trajectories. After shared platform-specific post-training, I-WAM achieves 51.7% success on unseen RoboTwin 2.0 tasks prompted by recorded human videos; removing interaction supervision lowers success by 18.4 points, with larger drops as paired data shrinks. On a physical robot, I-WAM reaches 57.4% average success across 10 unseen manipulation tasks.",
-      "arxiv_url": "https://arxiv.org/abs/2612.21000",
-      "pdf_url": "https://arxiv.org/pdf/2612.21000",
-      "project_page": null,
-      "github_url": null,
-      "first_seen": "2026-12-15",
-      "is_new": false,
-      "share_text": "I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens\n\nIn-context robot imitation asks a policy to perform the manipulation task shown in a single human video within its own workspace, without updating weights at test time.\n\narXiv: https://arxiv.org/abs/2612.21000\n\n#worldmodels #robotics"
     },
     {
       "id": "2612.27717",

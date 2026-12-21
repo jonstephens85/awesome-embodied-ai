@@ -2,47 +2,11 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-12-20 19:48 UTC
+**Last updated:** 2026-12-21 00:50 UTC
 
-**Papers shown:** 18 (relevance ≥ 2, last 7 days)
+**Papers shown:** 17 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
-
----
-
-### [EgoHOIR: A Benchmark for Hand-Object Interaction Recovery from Egocentric Video](https://arxiv.org/abs/2612.20864)
-
-**Authors:** Junzhe Wu, Mingrui Yu, Tiao Tan, Zheng Li, Jiaqi Sun et al. (9 authors)
-
-**Published:** 2026-12-13 (updated 2026-12-17) | **Categories:** cs.CV, cs.AI | **Relevance:** ★★★★☆
-
-**Why surfaced:** "egocentric video" in title; 3 distinct keyword hits; project page; code repo
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.20864) | [PDF](https://arxiv.org/pdf/2612.20864) | [Project Page](https://egohoir.github.io/) | [Code](https://github.com/EgoHOIR/EgoHOIR)
-
-<details>
-<summary>Abstract</summary>
-
-Egocentric human videos offer a scalable source of demonstrations for dexterous robot learning. Turning these videos into 3D interaction data, however, requires recovering hands, objects, and how they move relative to each other. Although multi-stage recovery pipelines are increasingly used, existing benchmarks mainly test individual components or assume that object annotations are provided. It remains unclear whether complete pipelines work reliably across diverse videos. We introduce EgoHOIR, a system-level benchmark for complete hand-object interaction recovery from egocentric RGB video. Gi...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-EgoHOIR: A Benchmark for Hand-Object Interaction Recovery from Egocentric Video
-
-Egocentric human videos offer a scalable source of demonstrations for dexterous robot learning.
-
-arXiv: https://arxiv.org/abs/2612.20864
-Project page: https://egohoir.github.io/
-Code: https://github.com/EgoHOIR/EgoHOIR
-
-#egocentric #robotlearning
-```
-
-</details>
 
 ---
 

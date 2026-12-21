@@ -2,9 +2,9 @@
 
 Papers on world models for robotics, video prediction, interactive simulation, and planning.
 
-**Last updated:** 2026-12-20 19:48 UTC
+**Last updated:** 2026-12-21 00:50 UTC
 
-**Papers shown:** 73 (relevance ≥ 2, last 7 days)
+**Papers shown:** 70 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
 
@@ -2187,74 +2187,6 @@ arXiv: https://arxiv.org/abs/2612.22806
 
 ---
 
-### [FleetAlign: Aligning Embodied Multi-Agent Systems against Compounding Gray Failure](https://arxiv.org/abs/2612.23083)
-
-**Authors:** Wonyong Jeong, Sowon Kim, Gunhee Kim
-
-**Published:** 2026-12-13 | **Categories:** cs.MA, cs.AI | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "world model" in abstract; robotics / embodied focus
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.23083) | [PDF](https://arxiv.org/pdf/2612.23083)
-
-<details>
-<summary>Abstract</summary>
-
-Multi-Agent Systems (MAS), widely studied with language-model agents, are increasingly extending to embodied agents that collaborate toward a shared goal. In these systems, agents hand off physical work, and each agent builds on the state left by its predecessors. Small errors in the resulting physical states can persist across handovers and compound through subsequent work, jeopardizing the shared goal. We term this error propagation across successive handovers Compounding Gray Failure (CGF), as errors can remain undetected even when an agent considers its own work complete. Preventing CGF is...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-FleetAlign: Aligning Embodied Multi-Agent Systems against Compounding Gray Failure
-
-Multi-Agent Systems (MAS), widely studied with language-model agents, are increasingly extending to embodied agents that collaborate toward a shared goal.
-
-arXiv: https://arxiv.org/abs/2612.23083
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
-### [Fast World Models Without Losing Sight of Objects](https://arxiv.org/abs/2612.20875)
-
-**Authors:** Xingdong Li, Junyu Chen, Jiaxiang Zhou, Fangming Zhao, Xiaofei Yue et al. (6 authors)
-
-**Published:** 2026-12-13 | **Categories:** cs.LG | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "world model" in title
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.20875) | [PDF](https://arxiv.org/pdf/2612.20875)
-
-<details>
-<summary>Abstract</summary>
-
-Latent world models built on Joint-Embedding Predictive Architectures (JEPAs) let embodied agents plan directly in a learned feature space, but current designs trade planning speed against object-level detail. Object-centric models keep objects separate, but plan slowly and blur boundaries on coarse patch grids; holistic models plan quickly, but lose objects under occlusion. We show that this trade-off is not inherent, because the two limits arise at separate stages that require different inductive biases. Perception on continuous images needs local spatial precision and multi-scale detail to...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Fast World Models Without Losing Sight of Objects
-
-Latent world models built on Joint-Embedding Predictive Architectures (JEPAs) let embodied agents plan directly in a learned feature space, but current designs trade planning speed against object-level detail.
-
-arXiv: https://arxiv.org/abs/2612.20875
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
 ### [URA: Universal Real-World Adaptation for Humanoid Motion Tracking in Minutes](https://arxiv.org/abs/2612.29055)
 
 **Authors:** Haozhe Jia, Yufan Zhou, Chunlin Peng, Youcheng Fan, Yuan Zhang et al. (13 authors)
@@ -2417,40 +2349,6 @@ ReWAM: A Unified Framework for Representation-Centric Analysis of World-Action M
 World-action models (WAMs) learn future scene dynamics alongside actions for autonomous driving, yet how world representations affect planning remains unclear.
 
 arXiv: https://arxiv.org/abs/2612.22746
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
-### [I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens](https://arxiv.org/abs/2612.21000)
-
-**Authors:** Wenzhen Li, Haojian Huang, Chenxu Zhang, Xiaofang Wu, Pingrui Zhang et al. (8 authors)
-
-**Published:** 2026-12-13 | **Categories:** cs.RO | **Relevance:** ★☆☆☆☆
-
-**Why surfaced:** "world model" in abstract
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.21000) | [PDF](https://arxiv.org/pdf/2612.21000)
-
-<details>
-<summary>Abstract</summary>
-
-In-context robot imitation asks a policy to perform the manipulation task shown in a single human video within its own workspace, without updating weights at test time. Current world action models condition directly on raw human videos and infer the demonstrated interactions only indirectly through future-frame and action losses, which forces them to rely on large robot pretraining corpora and extensive human-robot paired datasets. We introduce I-WAM, a world action model that supervises these interactions explicitly. Given a human demonstration, I-WAM extracts structured tokens covering the i...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-I-WAM: Data-Efficient In-Context Learning from Human Videos with Supervised Interaction Tokens
-
-In-context robot imitation asks a policy to perform the manipulation task shown in a single human video within its own workspace, without updating weights at test time.
-
-arXiv: https://arxiv.org/abs/2612.21000
 
 #worldmodels #robotics
 ```
