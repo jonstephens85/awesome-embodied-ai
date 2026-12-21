@@ -19992,5 +19992,307 @@
     "topics": [
       "world_models"
     ]
+  },
+  "2612.29520": {
+    "first_seen": "2026-12-21",
+    "title": "Post-training World Models for Control",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.29536": {
+    "first_seen": "2026-12-21",
+    "title": "Hyper-Dynamic Robot Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.29539": {
+    "first_seen": "2026-12-21",
+    "title": "STAGE-WAM: Hierarchical Generative Replay for Continual Robot Learning with World Action Models",
+    "topics": [
+      "vla",
+      "world_models"
+    ]
+  },
+  "2612.29585": {
+    "first_seen": "2026-12-21",
+    "title": "Measuring the Model, Not the Drive: How Well Do Open-Loop Metrics Predict Closed-Loop Driving Robustness under Visual Degradations?",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.29589": {
+    "first_seen": "2026-12-21",
+    "title": "ShadowMimic: Frozen Proprioceptive Dynamics for Humanoid Motion Tracking and Structured Hardware Adaptation",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.29704": {
+    "first_seen": "2026-12-21",
+    "title": "SkipDreaming: Renderless Closed-Loop Training for End-to-End Driving",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.29737": {
+    "first_seen": "2026-12-21",
+    "title": "Generative World Chronology",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.29741": {
+    "first_seen": "2026-12-21",
+    "title": "A JEPA World Model at Two Bits per Weight: Leech Lattice Codes Compound Slower and Plan Better than Scalar GPTQ",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.29746": {
+    "first_seen": "2026-12-21",
+    "title": "JEPath: a world model for first-person navigation",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.29789": {
+    "first_seen": "2026-12-21",
+    "title": "DiPA-WM: Diffusion Policy Adaptation with Continual World Modeling",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.29869": {
+    "first_seen": "2026-12-21",
+    "title": "DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.29910": {
+    "first_seen": "2026-12-21",
+    "title": "EventVLA: Where Actions Meet the World",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.29959": {
+    "first_seen": "2026-12-21",
+    "title": "CoWM-Forecast: A Collaborative Occupancy World Model for Dynamic 4D Scene Forecasting",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.29975": {
+    "first_seen": "2026-12-21",
+    "title": "FIRE: Adapting Referring Video Object Segmentation to Egocentric Videos via FIlter-REfine",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.29977": {
+    "first_seen": "2026-12-21",
+    "title": "Masked Video-Action Prediction",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.29982": {
+    "first_seen": "2026-12-21",
+    "title": "Evaluating Situated Affordances in Egocentric Video",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.30000": {
+    "first_seen": "2026-12-21",
+    "title": "Learning World Dynamics from Deblurring Discrepancy for Hand Trajectory Prediction",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.30045": {
+    "first_seen": "2026-12-21",
+    "title": "TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.30051": {
+    "first_seen": "2026-12-21",
+    "title": "LociNav: Pose-Indexed Visual Caching and Retrieval for Iterative Object-Goal Navigation",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.30082": {
+    "first_seen": "2026-12-21",
+    "title": "RoLT: Robot Learning with Text",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.30083": {
+    "first_seen": "2026-12-21",
+    "title": "One Advantage, Many Denoising Steps: Credit Assignment in Flow-VLA Reinforcement Learning",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.30140": {
+    "first_seen": "2026-12-21",
+    "title": "RelVerify: Detecting VLA Execution Failures via Task-Critical Relational State Specifications",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.30158": {
+    "first_seen": "2026-12-21",
+    "title": "Harnessing Frontier Models for Closed-Loop Driving",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.30179": {
+    "first_seen": "2026-12-21",
+    "title": "CyberStudio: From GPU to PPU -- A Software and Infrastructure Architecture for Physical Intelligence",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.30211": {
+    "first_seen": "2026-12-21",
+    "title": "R$^2$-VLA: From Post-training to Representation Repair for Driving VLAs",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.30223": {
+    "first_seen": "2026-12-21",
+    "title": "LSM-VLM: Combining Long- and Short-Term Memory with a World Model for 3D Spatial Reasoning",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.30257": {
+    "first_seen": "2026-12-21",
+    "title": "STANCE: Contact-Routed World Models for Differentiable Humanoid Control",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.30271": {
+    "first_seen": "2026-12-21",
+    "title": "CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.30283": {
+    "first_seen": "2026-12-21",
+    "title": "CrossMemVLA: Anchor-Event Memory Coupling for Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.30334": {
+    "first_seen": "2026-12-21",
+    "title": "ForceWorld: A Force World Simulator with Visual and Force Feedback",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.30380": {
+    "first_seen": "2026-12-21",
+    "title": "Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.30528": {
+    "first_seen": "2026-12-21",
+    "title": "ReCo: Reactivating and Consolidating Skill Engrams for Continual Vision-Language-Action Learning",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.30564": {
+    "first_seen": "2026-12-21",
+    "title": "The Teachable Robot: Tactile process memory and structure transfer expertise via a sense of success",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.30604": {
+    "first_seen": "2026-12-21",
+    "title": "Normative Reasoning from Humans to Vision-Language Models",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.30622": {
+    "first_seen": "2026-12-21",
+    "title": "TacMimic: Tactile-Aware World Model Is All You Need for Dexterous Hand-Object Tracking Control",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.30626": {
+    "first_seen": "2026-12-21",
+    "title": "PhyRes: Retargeting Humanoid Motion for the Controller, Not the Pose",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.30630": {
+    "first_seen": "2026-12-21",
+    "title": "Solis: Streaming Unified World Models for Robotic Interaction",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.30686": {
+    "first_seen": "2026-12-21",
+    "title": "Flow-GRO: A Conditioned-Source Action Head for Flow-Matching Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.30832": {
+    "first_seen": "2026-12-21",
+    "title": "Res-JEPA: Residual Prediction for Latent World Modeling",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.30937": {
+    "first_seen": "2026-12-21",
+    "title": "Propagation-Aware Roll-in Training for Long-Horizon World Model Prediction",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.31123": {
+    "first_seen": "2026-12-21",
+    "title": "A scalable architecture for learning economic world models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.31136": {
+    "first_seen": "2026-12-21",
+    "title": "Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.31228": {
+    "first_seen": "2026-12-21",
+    "title": "Refusal Does Not Reliably Generalize When Models Are Embodied",
+    "topics": [
+      "vla"
+    ]
   }
 }

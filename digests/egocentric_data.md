@@ -2,9 +2,9 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-12-21 00:50 UTC
+**Last updated:** 2026-12-21 22:50 UTC
 
-**Papers shown:** 17 (relevance ≥ 2, last 7 days)
+**Papers shown:** 21 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
 
@@ -72,6 +72,41 @@ Egocentric human videos offer a scalable source of manipulation demonstrations, 
 
 arXiv: https://arxiv.org/abs/2612.21340
 Code: https://github.com/Agentic-Intelligence-Lab/TATE
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [Evaluating Situated Affordances in Egocentric Video](https://arxiv.org/abs/2612.29982)
+
+**Authors:** Jia Li, Abdullah Khajamohideen, Ngoc Thien Dang Nguyen, Damien Delgado, Feiyu Du et al. (10 authors)
+
+**Published:** 2026-12-18 | **Categories:** cs.CV | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "egocentric video" in title; 2 distinct keyword hits; project page
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.29982) | [PDF](https://arxiv.org/pdf/2612.29982) | [Project Page](https://jiali-home.github.io/egoaffordance/)
+
+<details>
+<summary>Abstract</summary>
+
+An egocentric assistant must identify which part of an object serves a person's goal, decide when the intended action is possible, and recognize when it has succeeded. We introduce EgoAffordance, a benchmark that evaluates these aspects of situated affordance understanding in first-person images and videos. The static track asks models to select or locate the parts of an object needed for different goals. It includes 3,051 questions across 1,305 images. The situated track asks whether an action is possible now or whether it has already achieved its intended outcome. We ask the same question at...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Evaluating Situated Affordances in Egocentric Video
+
+An egocentric assistant must identify which part of an object serves a person's goal, decide when the intended action is possible, and recognize when it has succeeded.
+
+arXiv: https://arxiv.org/abs/2612.29982
+Project page: https://jiali-home.github.io/egoaffordance/
 
 #egocentric #robotlearning
 ```
@@ -212,6 +247,41 @@ EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstratio
 We present EgoTrack, a two-stage framework for learning humanoid loco-manipulation from egocentric human demonstrations with limited teleoperation.
 
 arXiv: https://arxiv.org/abs/2612.25410
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [Normative Reasoning from Humans to Vision-Language Models](https://arxiv.org/abs/2612.30604)
+
+**Authors:** Sichao Li, Sai Ma, Daniel Kilov, Secil Yanik Guyot, Zhuang Li et al. (6 authors)
+
+**Published:** 2026-12-18 | **Categories:** cs.CV, cs.CL | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "first-person video" in abstract; code repo
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.30604) | [PDF](https://arxiv.org/pdf/2612.30604) | [Code](https://github.com/Sichao-Li/NoRA-learning)
+
+<details>
+<summary>Abstract</summary>
+
+Vision-language models (VLMs) can recognize what is happening in a scene yet miss what a person has reason to do next. Drawing on the philosophy of practical reasoning, moral theory, and the reasonable person standard, we ask how well VLMs can identify and justify reasonable actions in everyday situations. We present NoRA, a benchmark of 1,420 first-person video clips. Models propose candidate next actions and justify each one through a graph linking visible facts, reasons, and actions. Across 12 VLMs, models often recognize relevant facts and propose plausible actions but overlook reasonable...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Normative Reasoning from Humans to Vision-Language Models
+
+Vision-language models (VLMs) can recognize what is happening in a scene yet miss what a person has reason to do next.
+
+arXiv: https://arxiv.org/abs/2612.30604
+Code: https://github.com/Sichao-Li/NoRA-learning
 
 #egocentric #robotlearning
 ```
@@ -362,6 +432,40 @@ arXiv: https://arxiv.org/abs/2612.25726
 
 ---
 
+### [FIRE: Adapting Referring Video Object Segmentation to Egocentric Videos via FIlter-REfine](https://arxiv.org/abs/2612.29975)
+
+**Authors:** Keshen Zhou, Zhuqiang Lu, Yu Luo, Hui Ye, Xiu-Chuan Li et al. (8 authors)
+
+**Published:** 2026-12-18 | **Categories:** cs.CV, cs.MM | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric video" in title
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.29975) | [PDF](https://arxiv.org/pdf/2612.29975)
+
+<details>
+<summary>Abstract</summary>
+
+Referring Video Object Segmentation (RVOS) models achieve strong performance on exocentric videos but suffer substantial performance degradation in egocentric videos. We find that this degradation largely stems from distinct temporal patterns in the two settings: while target objects tend to remain continuously visible with smooth changes in appearance and position in exocentric videos, they frequently disappear and reappear with abrupt changes in egocentric videos. RVOS models tend to produce false-positive predictions when targets disappear and inaccurate segmentation masks when they reappea...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+FIRE: Adapting Referring Video Object Segmentation to Egocentric Videos via FIlter-REfine
+
+Referring Video Object Segmentation (RVOS) models achieve strong performance on exocentric videos but suffer substantial performance degradation in egocentric videos.
+
+arXiv: https://arxiv.org/abs/2612.29975
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
 ### [Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings](https://arxiv.org/abs/2612.27759)
 
 **Authors:** Yuho Lee, Jisu Shin, Chanjoong Kim, Minsun Yu, Hayoon Park et al. (10 authors)
@@ -456,6 +560,40 @@ EgoAhead: Egocentric Human Motion Understanding with Joint Video-Motion Predicti
 Understanding and anticipating human motion from egocentric observations is a key task for proactive AR/XR and embodied assistants.
 
 arXiv: https://arxiv.org/abs/2612.24441
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [LociNav: Pose-Indexed Visual Caching and Retrieval for Iterative Object-Goal Navigation](https://arxiv.org/abs/2612.30051)
+
+**Authors:** Shuyao Shi, Kang G. Shin
+
+**Published:** 2026-12-18 | **Categories:** cs.RO, cs.CV | **Relevance:** ★☆☆☆☆
+
+**Why surfaced:** "egocentric video" in abstract
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.30051) | [PDF](https://arxiv.org/pdf/2612.30051)
+
+<details>
+<summary>Abstract</summary>
+
+Vision-language model (VLM) driven navigation agents process streaming egocentric video to find objects in unseen environments, yet they discard the visual features computed at each step, thus losing access to useful observations as the context budget fills. When the agent pursues consecutive goals in the same scene, this per-step forgetting wastes both the information and the computation that earlier exploration has produced. We propose LociNav, which maintains a pose-indexed store of computed visual features that grows as the agent explores. The store is organized by spatial landmarks and vi...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+LociNav: Pose-Indexed Visual Caching and Retrieval for Iterative Object-Goal Navigation
+
+Vision-language model (VLM) driven navigation agents process streaming egocentric video to find objects in unseen environments, yet they discard the visual features computed at each step, thus losing access to useful...
+
+arXiv: https://arxiv.org/abs/2612.30051
 
 #egocentric #robotlearning
 ```
