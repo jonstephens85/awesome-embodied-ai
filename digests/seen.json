@@ -20294,5 +20294,40 @@
     "topics": [
       "vla"
     ]
+  },
+  "2612.31430": {
+    "first_seen": "2026-12-22",
+    "title": "UniTra: Learning Unified Transition Representations for Latent World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.31641": {
+    "first_seen": "2026-12-22",
+    "title": "Planning with Value-Aware Learned Goals for Hierarchical Reinforcement Learning",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.31674": {
+    "first_seen": "2026-12-22",
+    "title": "Learning Action-Conditioned World Model through Point Trajectory Forecasting",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.31680": {
+    "first_seen": "2026-12-22",
+    "title": "Can NVIDIA Alpamayo2-Edge-Robotics Replace Nav2? Lessons from Testing a Vision-Language-Action Model for Indoor Navigation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.31771": {
+    "first_seen": "2026-12-22",
+    "title": "CadenceKV: Efficient Long-Horizon Robotic World Modeling via Predictive KV Cache Offloading",
+    "topics": [
+      "world_models"
+    ]
   }
 }

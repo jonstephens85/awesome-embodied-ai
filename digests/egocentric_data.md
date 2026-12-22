@@ -2,81 +2,11 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-12-21 22:50 UTC
+**Last updated:** 2026-12-22 02:56 UTC
 
-**Papers shown:** 21 (relevance ≥ 2, last 7 days)
+**Papers shown:** 17 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
-
----
-
-### [SuperDexGen: Generating Dexterous Manipulation Demonstrations from Egocentric Human Videos via Hand-Object Tracking and Contact-Guided Curriculum Learning](https://arxiv.org/abs/2612.22349)
-
-**Authors:** Yixuan Li, Huangrui Li, Yongxin Liang, Yuhui Chen, Shengqian Chen et al. (9 authors)
-
-**Published:** 2026-12-14 | **Categories:** cs.RO | **Relevance:** ★★★★☆
-
-**Why surfaced:** "egocentric human" in title; 3 distinct keyword hits; project page
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.22349) | [PDF](https://arxiv.org/pdf/2612.22349) | [Project Page](https://superdexgen-project.pages.dev/)
-
-<details>
-<summary>Abstract</summary>
-
-Egocentric videos of human manipulation offer an accessible and diverse source of data for robot learning. However, unreliable hand-object references and the computational cost of physics-based optimization hinder efficient robot demonstration generation from human motions. To address these challenges, we propose SuperDexGen, a demonstration-generation framework for dexterous manipulation with two components: occlusion-robust hand-object tracking refinement and efficient contact-guided dynamics optimization. The tracking refinement combines geometric alignment and occlusion-aware temporal comp...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-SuperDexGen: Generating Dexterous Manipulation Demonstrations from Egocentric Human Videos via Hand-Object Tracking and Contact-Guided Curriculum Learning
-
-Egocentric videos of human manipulation offer an accessible and diverse source of data for robot learning.
-
-arXiv: https://arxiv.org/abs/2612.22349
-Project page: https://superdexgen-project.pages.dev/
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [TATE: Teleoperation-Anchored Transformation of Egocentric Data for Robot Learning](https://arxiv.org/abs/2612.21340)
-
-**Authors:** Le Xu, Mingqi Yuan, Jiayu Chen
-
-**Published:** 2026-12-14 | **Categories:** cs.RO | **Relevance:** ★★★★☆
-
-**Why surfaced:** "egocentric data" in title; 4 distinct keyword hits; code repo
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.21340) | [PDF](https://arxiv.org/pdf/2612.21340) | [Code](https://github.com/Agentic-Intelligence-Lab/TATE)
-
-<details>
-<summary>Abstract</summary>
-
-Egocentric human videos offer a scalable source of manipulation demonstrations, providing rich visual observations and embodiment-agnostic action supervision at low collection costs. Pioneering efforts have applied large-scale egocentric data to pre-training and functional retargeting, yet they often rely on specialized capture or tracking equipment, whereas low-cost monocular RGB recordings suffer from reconstruction errors and embodiment or workspace mismatches. Meanwhile, leveraging egocentric data for embodiment-specific policy post-training remains largely underexplored. To address these...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-TATE: Teleoperation-Anchored Transformation of Egocentric Data for Robot Learning
-
-Egocentric human videos offer a scalable source of manipulation demonstrations, providing rich visual observations and embodiment-agnostic action supervision at low collection costs.
-
-arXiv: https://arxiv.org/abs/2612.21340
-Code: https://github.com/Agentic-Intelligence-Lab/TATE
-
-#egocentric #robotlearning
-```
-
-</details>
 
 ---
 
@@ -319,41 +249,6 @@ Human motion and egocentric vision are inherently coupled, allowing humans to an
 
 arXiv: https://arxiv.org/abs/2612.28024
 Project page: https://lgai-research.github.io/SeeMo
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [EgoWrist: Reconstructing World-Space Hand Interaction from Head and Wrist Videos](https://arxiv.org/abs/2612.22525)
-
-**Authors:** Naru Suzuki, Takehiko Ohkawa, Satoshi Ikehata, Yoichi Sato, Shuhei Kurita
-
-**Published:** 2026-12-14 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "egocentric video" in abstract; project page
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.22525) | [PDF](https://arxiv.org/pdf/2612.22525) | [Project Page](https://narusuzuki.github.io/projects/egowrist/)
-
-<details>
-<summary>Abstract</summary>
-
-Reconstructing hand motion and contact from egocentric video is important for AR/VR and robot learning. Egocentric hand reconstruction has largely focused on head-mounted video, while human demonstrations for robotics are increasingly recorded with head and wrist cameras. Head views alone often miss fingers and contact regions due to occlusion or a limited field of view; wrist views provide complementary observations. We present EgoWrist, a framework for reconstructing world-space hand motion and estimating dense hand-object contact from synchronized head and dual-wrist RGB videos. EgoWristSyn...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-EgoWrist: Reconstructing World-Space Hand Interaction from Head and Wrist Videos
-
-Reconstructing hand motion and contact from egocentric video is important for AR/VR and robot learning.
-
-arXiv: https://arxiv.org/abs/2612.22525
-Project page: https://narusuzuki.github.io/projects/egowrist/
 
 #egocentric #robotlearning
 ```
@@ -664,40 +559,6 @@ $Σ_0$: From Human Interaction and Motion to Humanoid Loco-Manipulation
 Humanoid loco-manipulation requires a robot to preserve a hand-object interaction while adapting its whole-body motion across varying initial states.
 
 arXiv: https://arxiv.org/abs/2612.23701
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [CoMaR: Collecting Contact Map Representation for Cross-Embodiment Dexterous Manipulation](https://arxiv.org/abs/2612.22294)
-
-**Authors:** Jia Zuo, Tianhao Long, Yuyang Cai, Shiqi Pan, Junyi Chen et al. (15 authors)
-
-**Published:** 2026-12-14 | **Categories:** cs.RO | **Relevance:** ★☆☆☆☆
-
-**Why surfaced:** "egocentric video" in abstract
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.22294) | [PDF](https://arxiv.org/pdf/2612.22294)
-
-<details>
-<summary>Abstract</summary>
-
-Morphological differences across human and robot hands break motion-centric transfer of dexterous demonstrations: copying joint angles misplaces contacts, while matching fingertips ignores the rest of the hand. Since hands act on objects only through surface contact, we introduce CoMaR (Contact Map Representation), a morphology-agnostic interface encoding timed 3D contact positions, normals, and forces (t, p, n, f) in the head-camera frame. To capture CoMaR with high fidelity, broad capability, and high efficiency simultaneously, we build a wearable system rigidly mounting 241 full-finger taxe...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-CoMaR: Collecting Contact Map Representation for Cross-Embodiment Dexterous Manipulation
-
-Morphological differences across human and robot hands break motion-centric transfer of dexterous demonstrations: copying joint angles misplaces contacts, while matching fingertips ignores the rest of the hand.
-
-arXiv: https://arxiv.org/abs/2612.22294
 
 #egocentric #robotlearning
 ```
