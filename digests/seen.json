@@ -20329,5 +20329,533 @@
     "topics": [
       "world_models"
     ]
+  },
+  "2612.31964": {
+    "first_seen": "2026-12-22",
+    "title": "Demystifying Cross-Domain Policy Adaptation with World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.31969": {
+    "first_seen": "2026-12-22",
+    "title": "I Feel How You See: A Dynamics Model for Predicting Forces and Kinematics for High-Touch Robotic Manipulation",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.31971": {
+    "first_seen": "2026-12-22",
+    "title": "Does Reasoning Autonomously Drive? Enforcing Reasoning In VLAs with REnF",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.32028": {
+    "first_seen": "2026-12-22",
+    "title": "PhiDrive: Learning to Drive with Physics-Inspired Risk Potentials",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.32033": {
+    "first_seen": "2026-12-22",
+    "title": "ORBIT: On-Manifold Bayesian Rollout Inference and Planning for World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.32128": {
+    "first_seen": "2026-12-22",
+    "title": "Ego-LAM: Learning Action-Grounded Latent Actions from Egocentric Human Videos for Robot Manipulation",
+    "topics": [
+      "egocentric_data",
+      "vla"
+    ]
+  },
+  "2612.32184": {
+    "first_seen": "2026-12-22",
+    "title": "Same Objective, Different Moments: Residual-Guided Temporal Resampling for VLA Continuation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.32213": {
+    "first_seen": "2026-12-22",
+    "title": "Which Embodied Reasoning Fields Matter? An Intervention-Guided Compact Textual Interface for VLAs",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.32223": {
+    "first_seen": "2026-12-22",
+    "title": "Act by Drawing: Robot Actions as Pixels for World Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.32233": {
+    "first_seen": "2026-12-22",
+    "title": "Embodied Visuo-Tactile Intelligence in Robotics: From Predictive Perception and Active Learning to Robust Grasping and Manipulation",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.32243": {
+    "first_seen": "2026-12-22",
+    "title": "EgoChem: Egocentric Video Dataset and Benchmark for Real-World Chemical Experiment Understanding",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.32264": {
+    "first_seen": "2026-12-22",
+    "title": "HO4RT: Entity-Aware 4D Reconstruction of Egocentric Hand-Object Interactions",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.32277": {
+    "first_seen": "2026-12-22",
+    "title": "Instruction Following or Behavior Selection? An Empirical Study of $π_{0.5}$ on LIBERO",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.32280": {
+    "first_seen": "2026-12-22",
+    "title": "MiroHOI: From Multi-View Human-Object Interaction to Cross-Embodiment Robot Learning",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.32297": {
+    "first_seen": "2026-12-22",
+    "title": "Tactile World Models for Robotic Grasping and Manipulation",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.32619": {
+    "first_seen": "2026-12-22",
+    "title": "SlotWorld: A Fast Object-Centric World Model for Robot Learning",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.32650": {
+    "first_seen": "2026-12-22",
+    "title": "Counterfactual Recoverability of Frozen Vision-Language-Action Policies under Delayed Language Instructions",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.32655": {
+    "first_seen": "2026-12-22",
+    "title": "A2-VLA: Ambiguity-Awareness for Vision-Language-Action Policies",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.32733": {
+    "first_seen": "2026-12-22",
+    "title": "Minimally Intrusive Distribution Regularization for End-to-End Latent World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.32755": {
+    "first_seen": "2026-12-22",
+    "title": "How World Models Misjudge Actions: A Case Study of LeWM",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.32770": {
+    "first_seen": "2026-12-22",
+    "title": "WhereNext: A Benchmark for Question-Guided 6-DoF Viewpoint Prediction",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.32781": {
+    "first_seen": "2026-12-22",
+    "title": "ChangeJEPA: Learning and Planning in the Space of Changes",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.32937": {
+    "first_seen": "2026-12-22",
+    "title": "TARGET-VLA: Mask-Guided Visual Retrieval for Robotic Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.32977": {
+    "first_seen": "2026-12-22",
+    "title": "Intent-Aware Selective Correction for Frozen Vision-Language-Action Policies",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.33253": {
+    "first_seen": "2026-12-22",
+    "title": "NoteVLA: Vision Language Models That Take Notes for Non-Markovian Manipulation Tasks",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.33271": {
+    "first_seen": "2026-12-22",
+    "title": "MatVLA: Material Knowledge to Action in Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.33305": {
+    "first_seen": "2026-12-22",
+    "title": "An Empirical Study of Nonparametric Replay for Few-Shot Robot Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.33332": {
+    "first_seen": "2026-12-22",
+    "title": "WeavePace: Multiscale Wavelet Flow for Adaptive Action Pacing in Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.33459": {
+    "first_seen": "2026-12-22",
+    "title": "An autoregressive latent world model for forecasting three-dimensional CO2 storage states between monitoring surveys",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.33472": {
+    "first_seen": "2026-12-22",
+    "title": "No Single Recipe: Agentic Configuration Selection for Post-Training Vision-Language-Action Policies",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.33811": {
+    "first_seen": "2026-12-22",
+    "title": "Vision-Language Judges Prevent Reward Hacking in Robot Manipulation RL",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.33834": {
+    "first_seen": "2026-12-22",
+    "title": "Boosting Compositional Generalization in VLAs with World Understanding from JEPA",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.33969": {
+    "first_seen": "2026-12-22",
+    "title": "Let Tokens Compete Across Frames: Event-Structured Visual Memory Compression for VLN",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.34022": {
+    "first_seen": "2026-12-22",
+    "title": "Experience Prompting: In-context Adaptation to Object Physics in Video Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.34096": {
+    "first_seen": "2026-12-22",
+    "title": "WeaveMem: Scalable Streaming Memory with Interval Dynamics",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.34118": {
+    "first_seen": "2026-12-22",
+    "title": "HATSUNE: Human-Reset-Aware Temporally Local Residual Policy for Online VLA Adaptation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.34122": {
+    "first_seen": "2026-12-22",
+    "title": "WorldState: Scalable Implicit Memory for Interactive Video World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.34143": {
+    "first_seen": "2026-12-22",
+    "title": "KinePart: Self-Discovered Kinematic Part States for 4D Controllable Video World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.34207": {
+    "first_seen": "2026-12-22",
+    "title": "Same Policy, Better View: Uncertainty-Guided Viewpoint Search for Manipulation Recovery",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.34230": {
+    "first_seen": "2026-12-22",
+    "title": "VLA-PIM: LPDDR-PIM Architecture-Dataflow Co-Design for Heterogeneous Acceleration of Edge VLA Inference",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.34257": {
+    "first_seen": "2026-12-22",
+    "title": "Rehearsal: Scalable World Model-Based Reinforcement Learning for Embodied Intelligence",
+    "topics": [
+      "vla",
+      "world_models"
+    ]
+  },
+  "2612.34276": {
+    "first_seen": "2026-12-22",
+    "title": "PLATO: A Unified World-State Representation for VLA Perception and Prediction",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.34336": {
+    "first_seen": "2026-12-22",
+    "title": "StateVLA: Persistent 3D State Learning for Geometry-Grounded Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.34362": {
+    "first_seen": "2026-12-22",
+    "title": "Moonwalk: Recursive Backward Suffix Grafting in a Frozen Visual World Model",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.34384": {
+    "first_seen": "2026-12-22",
+    "title": "AfterImage: Object-Grounded Attention for Vision-Language-Action Policies",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.34388": {
+    "first_seen": "2026-12-22",
+    "title": "Bidirectional Latent World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.34418": {
+    "first_seen": "2026-12-22",
+    "title": "QH Align: Pre-Adaptation Selection of Vision Language Action Models via First-Step Noise-Representation Alignment",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.34519": {
+    "first_seen": "2026-12-22",
+    "title": "When Does Looking Help? Measuring Visuomotor Policies Against a Blind Floor",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.34555": {
+    "first_seen": "2026-12-22",
+    "title": "MirrorMan: Closing the Loop from Monocular Video to Real-Time Humanoid Imitation",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.34622": {
+    "first_seen": "2026-12-22",
+    "title": "Hy World 3: Towards High-Resolution, Large-Scale, and Editable 3D Worlds Generation",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.34667": {
+    "first_seen": "2026-12-22",
+    "title": "Angular Low-Frequency Modeling and Action Refinement for General Vision-and-Language Navigation",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.34746": {
+    "first_seen": "2026-12-22",
+    "title": "Third-Person Imitation without Paired Data via Grounded Subtasks and a Stage-Level World Model",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.34795": {
+    "first_seen": "2026-12-22",
+    "title": "SuperStream: Incremental Superquadric Decomposition from Egocentric Videos",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.34811": {
+    "first_seen": "2026-12-22",
+    "title": "LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.34830": {
+    "first_seen": "2026-12-22",
+    "title": "PARIS: A Physical Agent-in-the-Loop Recursive Improvement System for High-Precision Robotic Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.35018": {
+    "first_seen": "2026-12-22",
+    "title": "Observing and Steering Affordance in VLA Hidden States for Spatial Robustness",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.35054": {
+    "first_seen": "2026-12-22",
+    "title": "Action Error Is Not Consequence: Closed-Loop Memory Allocation for Vision-Language-Action Policies",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.35065": {
+    "first_seen": "2026-12-22",
+    "title": "DyFlow: Learning Motion-aware Representations for Vision-Language-Action Flow Policies",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.35131": {
+    "first_seen": "2026-12-22",
+    "title": "Closer is not always better: evaluating latent predictions for video world models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.35138": {
+    "first_seen": "2026-12-22",
+    "title": "A Cross-Embodiment Agent for Humanoid Loco-Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.35153": {
+    "first_seen": "2026-12-22",
+    "title": "REARVIEW: A Memory-Augmented World-Action Model with Key-Moment Lookahead for Humanoid Whole-Body Manipulation",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.35168": {
+    "first_seen": "2026-12-22",
+    "title": "When Visual Signals Fade: Detecting Failures in Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.35170": {
+    "first_seen": "2026-12-22",
+    "title": "EgoWhale: High-Throughput Ego2Robot Data Synthesis",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.35193": {
+    "first_seen": "2026-12-22",
+    "title": "DR-JEPA: Dead Reckoning with JEPA World Models for Long-Horizon Manipulation under Unreliable Vision",
+    "topics": [
+      "vla",
+      "world_models"
+    ]
+  },
+  "2612.35197": {
+    "first_seen": "2026-12-22",
+    "title": "View4D: Synchronized Multi-View Video Generation in the Open World",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.35237": {
+    "first_seen": "2026-12-22",
+    "title": "CPAR: Current-Anchored Future Prediction with Progressive Action Refinement for World Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.35238": {
+    "first_seen": "2026-12-22",
+    "title": "From Dive to Rise: Motion-Driven Humanoid Goalkeeping with Diving Saves and Whole-Body Recovery",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.35255": {
+    "first_seen": "2026-12-22",
+    "title": "From Imagining Questions to Imagining Tools: Building Executable World Models for Simulation Question Answering",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.35256": {
+    "first_seen": "2026-12-22",
+    "title": "Evaluating Direct and Latent Fallback Predictors in Budget-Constrained, Anticipatory Tool-Based Simulation Question Answering",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.35269": {
+    "first_seen": "2026-12-22",
+    "title": "LoopSync: Kinematics-Aligned Retrieval and Zero-Leakage KV Attention for Persistent Video World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.35304": {
+    "first_seen": "2026-12-22",
+    "title": "Do World Models Simulate Time Internally?",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.35332": {
+    "first_seen": "2026-12-22",
+    "title": "Language-Reasoning JEPA: A Latent World Model for Planning over Language",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.35444": {
+    "first_seen": "2026-12-22",
+    "title": "You Only Dream Once: Checking Where Imagination Errors Differ in World-Model Planning",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.35449": {
+    "first_seen": "2026-12-22",
+    "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.35525": {
+    "first_seen": "2026-12-22",
+    "title": "TRACER: Temporal Response-Aware Calibration for Error Reduction in Quantized Causal World Models",
+    "topics": [
+      "world_models"
+    ]
   }
 }
