@@ -2,9 +2,9 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-12-22 21:14 UTC
+**Last updated:** 2026-12-23 01:51 UTC
 
-**Papers shown:** 23 (relevance ≥ 2, last 7 days)
+**Papers shown:** 19 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
 
@@ -292,40 +292,6 @@ Project page: https://research.nvidia.com/labs/dair/comet/
 
 ---
 
-### [EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations](https://arxiv.org/abs/2612.25410)
-
-**Authors:** Bin Wang, Zenghao Tang, Pingrui Zhang, ZiRui Wang, Zhangrui Chen et al. (14 authors)
-
-**Published:** 2026-12-15 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "egocentric demonstration" in title; 2 distinct keyword hits
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.25410) | [PDF](https://arxiv.org/pdf/2612.25410)
-
-<details>
-<summary>Abstract</summary>
-
-We present EgoTrack, a two-stage framework for learning humanoid loco-manipulation from egocentric human demonstrations with limited teleoperation. A shared whole-body action space connects public videos, task demonstrations recorded without a robot, and teleoperated episodes. In public videos, we preserve the recorded viewpoint and replace the demonstrator's arms with robot arms that follow the retargeted motion. We use the resulting 308K rendered episodes to pretrain a 6B-parameter world action model that jointly predicts future video and motion. When a humanoid follows a demonstration, trac...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-EgoTrack: Learning Humanoid Loco-Manipulation from Human Egocentric Demonstrations
-
-We present EgoTrack, a two-stage framework for learning humanoid loco-manipulation from egocentric human demonstrations with limited teleoperation.
-
-arXiv: https://arxiv.org/abs/2612.25410
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
 ### [Normative Reasoning from Humans to Vision-Language Models](https://arxiv.org/abs/2612.30604)
 
 **Authors:** Sichao Li, Sai Ma, Daniel Kilov, Secil Yanik Guyot, Zhuang Li et al. (6 authors)
@@ -570,74 +536,6 @@ arXiv: https://arxiv.org/abs/2612.27759
 
 ---
 
-### [StepGauss: Reconstructing Evolving 3D Scenes from Egocentric Videos](https://arxiv.org/abs/2612.24275)
-
-**Authors:** Zitong Huang, Ziwei Chen, Jinbao Wang, Feng Zheng
-
-**Published:** 2026-12-15 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "egocentric video" in title
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.24275) | [PDF](https://arxiv.org/pdf/2612.24275)
-
-<details>
-<summary>Abstract</summary>
-
-Reconstructing evolving 3D scenes from egocentric videos remains challenging, as frequent human-object interactions under rapid camera motion not only introduce transient dynamics, but also continuously alter the surrounding environment. Foreground-background decomposition methods tackle unannotated monocular videos by decoupling transient motion into a deformable foreground and assigning persistent geometry to a 3D background, enabling both distractor-free scene reconstruction and coherent dynamic modeling. However, existing decomposition methods assume a single time-invariant background shar...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-StepGauss: Reconstructing Evolving 3D Scenes from Egocentric Videos
-
-Reconstructing evolving 3D scenes from egocentric videos remains challenging, as frequent human-object interactions under rapid camera motion not only introduce transient dynamics, but also continuously alter the surr...
-
-arXiv: https://arxiv.org/abs/2612.24275
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [EgoAhead: Egocentric Human Motion Understanding with Joint Video-Motion Prediction](https://arxiv.org/abs/2612.24441)
-
-**Authors:** Jingyang Ke, You Zhang, Weihan Li, Yule Wang, Anqi Wu et al. (6 authors)
-
-**Published:** 2026-12-15 | **Categories:** cs.CV, cs.LG | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "egocentric human" in title
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.24441) | [PDF](https://arxiv.org/pdf/2612.24441)
-
-<details>
-<summary>Abstract</summary>
-
-Understanding and anticipating human motion from egocentric observations is a key task for proactive AR/XR and embodied assistants. Existing egocentric behavior understanding models are typically trained only to describe the current motion, while methods that narrate the wearer's future motion rely on precomputed 3D environment scene features, limiting their applicability in real-world settings. To address this gap, we introduce EgoAhead, a unified multimodal model trained jointly for motion narration and future video and pose prediction. EgoAhead extends a unified multimodal backbone with wea...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-EgoAhead: Egocentric Human Motion Understanding with Joint Video-Motion Prediction
-
-Understanding and anticipating human motion from egocentric observations is a key task for proactive AR/XR and embodied assistants.
-
-arXiv: https://arxiv.org/abs/2612.24441
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
 ### [LociNav: Pose-Indexed Visual Caching and Retrieval for Iterative Object-Goal Navigation](https://arxiv.org/abs/2612.30051)
 
 **Authors:** Shuyao Shi, Kang G. Shin
@@ -698,42 +596,6 @@ EgoReal: Scaling Egocentric 3D Human Pose Estimation in the Wild
 Recovering the wearer's 3D body from everyday egocentric video requires supervision that is difficult to acquire outside capture studios.
 
 arXiv: https://arxiv.org/abs/2612.26540
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [$Σ_0$: From Human Interaction and Motion to Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.23701)
-
-**Authors:** Zerong Guan, Xuhua Song, Duo Liu, Erxin Guo, Jiaxu Kang et al. (8 authors)
-
-**Published:** 2026-12-15 | **Categories:** cs.RO | **Relevance:** ★☆☆☆☆
-
-**Why surfaced:** "vision-language-action" in abstract
-
-**Also relevant to:** Vision-Language-Action Models
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.23701) | [PDF](https://arxiv.org/pdf/2612.23701)
-
-<details>
-<summary>Abstract</summary>
-
-Humanoid loco-manipulation requires a robot to preserve a hand-object interaction while adapting its whole-body motion across varying initial states. Collecting synchronized whole-body teleoperation demonstrations is costly, yet egocentric videos offer scalable supervision at different action granularities: fine-grained wrist and fingertip trajectories capture object interaction, whereas sparse skeletal motion describes whole-body coordination. This supervision-execution asymmetry motivates learning the two priors separately and coupling them during robot control. We present $Σ_0$, a vision-la...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-$Σ_0$: From Human Interaction and Motion to Humanoid Loco-Manipulation
-
-Humanoid loco-manipulation requires a robot to preserve a hand-object interaction while adapting its whole-body motion across varying initial states.
-
-arXiv: https://arxiv.org/abs/2612.23701
 
 #egocentric #robotlearning
 ```
