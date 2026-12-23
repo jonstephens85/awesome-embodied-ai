@@ -2,11 +2,46 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-12-23 01:51 UTC
+**Last updated:** 2026-12-23 21:04 UTC
 
-**Papers shown:** 19 (relevance ≥ 2, last 7 days)
+**Papers shown:** 23 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
+
+---
+
+### [Ego4Wrist: What the Wrist Sees from Egocentric Videos](https://arxiv.org/abs/2612.37306)
+
+**Authors:** Tomoya Kaichi, Daichi Yashima, Ryosuke Watanabe, Koki Seno, Komei Sugiura et al. (6 authors)
+
+**Published:** 2026-12-22 | **Categories:** cs.CV, cs.RO | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "egocentric video" in title; project page; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.37306) | [PDF](https://arxiv.org/pdf/2612.37306) | [Project Page](https://ego4wrist.github.io/)
+
+<details>
+<summary>Abstract</summary>
+
+Wrist-mounted observations provide detailed visual information about hand-object interactions and are widely used in robot manipulation policies. However, despite the growing availability of human egocentric videos for manipulation learning, most are captured from head-mounted cameras, leaving wrist-view videos comparatively scarce. To address this gap, we propose Ego4Wrist, a framework that leverages head-mounted egocentric recordings for human wrist-view video synthesis, enabling existing datasets to serve as an additional source of wrist-view training data for robot learning. Ego4Wrist adap...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Ego4Wrist: What the Wrist Sees from Egocentric Videos
+
+Wrist-mounted observations provide detailed visual information about hand-object interactions and are widely used in robot manipulation policies.
+
+arXiv: https://arxiv.org/abs/2612.37306
+Project page: https://ego4wrist.github.io/
+
+#egocentric #robotlearning
+```
+
+</details>
 
 ---
 
@@ -364,6 +399,40 @@ Project page: https://lgai-research.github.io/SeeMo
 
 ---
 
+### [Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation](https://arxiv.org/abs/2612.37032)
+
+**Authors:** Yifan Yang, Yanlin Jin, Bowen Yang, Yunliang Wang, Zishuo Li et al. (13 authors)
+
+**Published:** 2026-12-22 | **Categories:** cs.RO, cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric video" in abstract; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.37032) | [PDF](https://arxiv.org/pdf/2612.37032)
+
+<details>
+<summary>Abstract</summary>
+
+Human egocentric video captures dexterous manipulation at scale. Robots learning from it need supervision for hand-object approach, contact onset, and changes in tactile response during contact. Touch-AoE unifies this supervision using measured geometry and touch. We define the Ego Hand Interface (EHI) to represent hand pose, a surface interaction field (SIF), contact, and relative tactile response on a shared hand mesh. We introduce FeelFormer, a model that jointly predicts these fields for both hands from four consecutive RGB frames and camera intrinsics. We train it using hand poses, object...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation
+
+Human egocentric video captures dexterous manipulation at scale.
+
+arXiv: https://arxiv.org/abs/2612.37032
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
 ### [EgoWhale: High-Throughput Ego2Robot Data Synthesis](https://arxiv.org/abs/2612.35170)
 
 **Authors:** Qijun He, Youcheng Fang, Binghua Ren, Mingqi Yuan, Jiayu Chen
@@ -460,6 +529,74 @@ Quorum: A Multi-Reference Benchmark for Egocentric Video Captioning
 Captioned egocentric video has become a major source of training data for robot policies and world models.
 
 arXiv: https://arxiv.org/abs/2612.25726
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [CHIME: Camera-Controllable Egocentric Interaction Generation via Dynamic Positional Warping](https://arxiv.org/abs/2612.36132)
+
+**Authors:** Zhufeng Xu, Henglei Lv, Bailin Deng, Yikang Ding, Xiaoqiang Liu et al. (8 authors)
+
+**Published:** 2026-12-22 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric video" in abstract; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.36132) | [PDF](https://arxiv.org/pdf/2612.36132)
+
+<details>
+<summary>Abstract</summary>
+
+When an egocentric camera moves as a hand manipulates an object, both motions change where the object appears in the frame. CHIME generates egocentric video from an initial image, 3D hand trajectories, and a target camera path. It expresses hand motion in a common reference frame and predicts how points visible in the initial image move during the interaction. CHIME projects those points into the target view and updates the positional encodings of the reference tokens. This lets the video generator use the initial appearance at locations that account for both scene motion and camera motion. We...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+CHIME: Camera-Controllable Egocentric Interaction Generation via Dynamic Positional Warping
+
+When an egocentric camera moves as a hand manipulates an object, both motions change where the object appears in the frame.
+
+arXiv: https://arxiv.org/abs/2612.36132
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [Anticipating When and Where Gaze Will Shift](https://arxiv.org/abs/2612.36444)
+
+**Authors:** Dinithi Dissanayake, Jaliya Kodithuwakku, Chitralekha Gupta, Sanjay Saha, Suranga Nanayakkara
+
+**Published:** 2026-12-22 | **Categories:** cs.CV, cs.HC | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric dataset" in abstract; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.36444) | [PDF](https://arxiv.org/pdf/2612.36444)
+
+<details>
+<summary>Abstract</summary>
+
+Anticipating when and where a user's attention will shift can help wearable systems provide proactive assistance, infer user intent, and allocate sensing resources efficiently. Gaze is a rich behavioral signal for understanding visual attention. However, existing egocentric gaze forecasters tend to predict locations near the current fixation, often missing substantial shifts in attention. To address this, we establish a benchmark across three egocentric datasets. We define attention shifts using world-referenced gaze, validate them against human annotations, and evaluate forecasting on held-ou...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Anticipating When and Where Gaze Will Shift
+
+Anticipating when and where a user's attention will shift can help wearable systems provide proactive assistance, infer user intent, and allocate sensing resources efficiently.
+
+arXiv: https://arxiv.org/abs/2612.36444
 
 #egocentric #robotlearning
 ```
