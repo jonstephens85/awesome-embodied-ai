@@ -2,9 +2,9 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-12-24 02:02 UTC
+**Last updated:** 2026-12-24 21:02 UTC
 
-**Papers shown:** 20 (relevance ≥ 2, last 7 days)
+**Papers shown:** 21 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
 
@@ -107,6 +107,41 @@ An egocentric assistant must identify which part of an object serves a person's 
 
 arXiv: https://arxiv.org/abs/2612.29982
 Project page: https://jiali-home.github.io/egoaffordance/
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents](https://arxiv.org/abs/2612.39252)
+
+**Authors:** Qingyu Fan, Yong Wang, Lei Zhou, Jinkun Hao, Tianyu Wang et al. (10 authors)
+
+**Published:** 2026-12-23 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "egocentric human" in abstract; project page; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.39252) | [PDF](https://arxiv.org/pdf/2612.39252) | [Project Page](https://robbyant-research.github.io/Ego2Dex/)
+
+<details>
+<summary>Abstract</summary>
+
+Collecting robot demonstrations for dexterous manipulation at scale is costly. Egocentric human demonstrations capture diverse hand-object interactions and provide scalable supervision for policy pretraining. However, transferring human hand-motion supervision to multiple robot hands requires an action interface that connects human poses with robot-specific control spaces. We present Ego2Dex, a framework that preserves human hand-pose supervision during pretraining while enabling adaptation to multiple dexterous robot hands through a shared hand latent space. Hand-specific Transformer encoders...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents
+
+Collecting robot demonstrations for dexterous manipulation at scale is costly.
+
+arXiv: https://arxiv.org/abs/2612.39252
+Project page: https://robbyant-research.github.io/Ego2Dex/
 
 #egocentric #robotlearning
 ```

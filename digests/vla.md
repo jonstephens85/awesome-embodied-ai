@@ -2,11 +2,47 @@
 
 Papers on VLAs and vision-language-action architectures for robotics.
 
-**Last updated:** 2026-12-24 02:02 UTC
+**Last updated:** 2026-12-24 21:02 UTC
 
-**Papers shown:** 89 (relevance ≥ 2, last 7 days)
+**Papers shown:** 94 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
+
+---
+
+### [NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency](https://arxiv.org/abs/2612.38437)
+
+**Authors:** Youngjin Hong, Tian Xie, Mingen Li, Hantao Ye, Ross Worobel et al. (8 authors)
+
+**Published:** 2026-12-23 | **Categories:** cs.RO | **Relevance:** ★★★★★
+
+**Why surfaced:** "vision-language-action" in title; 3 distinct keyword hits; project page; code repo; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.38437) | [PDF](https://arxiv.org/pdf/2612.38437) | [Project Page](https://hongyoungjin.github.io/nudge_website/) | [Code](https://github.com/Hongyoungjin/nudge)
+
+<details>
+<summary>Abstract</summary>
+
+Vision-language-action models bring about inference delays that can leave commands based on earlier observations, which leads to a temporal mismatch with the current robot state. We present NUDGE, an efficient per-step action corrector that adjusts delayed VLA commands using current robot state, visual feedback, and recent action history, without any language or VLA hidden features. Rather than predicting an arbitrary action offset, it learns a bounded transform around the VLA's nominal action. We also regularize deviation from the nominal action to prevent action correction from competing wit...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency
+
+Vision-language-action models bring about inference delays that can leave commands based on earlier observations, which leads to a temporal mismatch with the current robot state.
+
+arXiv: https://arxiv.org/abs/2612.38437
+Project page: https://hongyoungjin.github.io/nudge_website/
+Code: https://github.com/Hongyoungjin/nudge
+
+#VLA #robotics
+```
+
+</details>
 
 ---
 
@@ -224,7 +260,7 @@ Project page: https://linzheyu1298.github.io/QH_Align_Project_Page/
 
 **Authors:** Wenhao Li, Changfeng Sun, Yuhao Wei, Liang Han, Yilong Yin et al. (6 authors)
 
-**Published:** 2026-12-21 | **Categories:** cs.RO, cs.AI, cs.CV | **Relevance:** ★★★★☆
+**Published:** 2026-12-21 (updated 2026-12-23) | **Categories:** cs.RO, cs.AI, cs.CV | **Relevance:** ★★★★☆
 
 **Why surfaced:** "vision-language-action" in title; 3 distinct keyword hits; code repo
 
@@ -247,6 +283,40 @@ Recent advances in Vision-Language-Action (VLA) models have enabled robotic agen
 
 arXiv: https://arxiv.org/abs/2612.34336
 Code: https://github.com/peacelwh/StateVLA
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
+### [MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking](https://arxiv.org/abs/2612.39048)
+
+**Authors:** Qiulin Ding, Yue Jin, Aoming Liang, Wenkang Ji, Dashuai Chen et al. (11 authors)
+
+**Published:** 2026-12-23 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "VLA" in title; 3 distinct keyword hits; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.39048) | [PDF](https://arxiv.org/pdf/2612.39048)
+
+<details>
+<summary>Abstract</summary>
+
+Vision-language-action models show strong capabilities in manipulation tasks, but they struggle with fine manipulation when targets undergo wind disturbances. Docking manipulation is a representative and challenging task. This paper introduces MARLIN-VLA to address this challenge through two complementary mechanisms. A simulated event-like motion map injects temporal motion cues from causal RGB inputs. Intermediate hidden-layer auxiliary supervision anchors physical docking geometry. In simulation, MARLIN-VLA improves strict docking success from 23.1% to 46.9% on OpenVLA-OFT, from 11.1% to 27....
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+MARLIN-VLA: Motion-Aware Representation Learning with Intermediate-Layer Networks for Disturbed Docking
+
+Vision-language-action models show strong capabilities in manipulation tasks, but they struggle with fine manipulation when targets undergo wind disturbances.
+
+arXiv: https://arxiv.org/abs/2612.39048
 
 #VLA #robotics
 ```
@@ -282,6 +352,41 @@ Real-time robotic manipulation requires rapid action updates, yet the inference 
 
 arXiv: https://arxiv.org/abs/2612.37657
 Project page: https://wu-didi.github.io/PipeKV/
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
+### [Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent](https://arxiv.org/abs/2612.37610)
+
+**Authors:** Geyi Fan, Yuji Wang, Yi Su, Tong Zhang, Shilin Ma et al. (8 authors)
+
+**Published:** 2026-12-22 (updated 2026-12-23) | **Categories:** cs.RO, cs.AI | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "VLA" in abstract; 2 distinct keyword hits; project page; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.37610) | [PDF](https://arxiv.org/pdf/2612.37610) | [Project Page](https://geyi-fan.github.io/Talk2Switch/)
+
+<details>
+<summary>Abstract</summary>
+
+When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction. We define Instruction Success Rate (Instr. SR), measuring whether the revised goal is achieved and...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent
+
+When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment.
+
+arXiv: https://arxiv.org/abs/2612.37610
+Project page: https://geyi-fan.github.io/Talk2Switch/
 
 #VLA #robotics
 ```
@@ -525,6 +630,41 @@ Flow-matching action experts in world action models (WAMs) and vision-language-a
 
 arXiv: https://arxiv.org/abs/2612.29037
 Code: https://github.com/iPPLab/DirectAct
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
+### [ReTranDrive: A Reinforced Transition-Aware Framework for Vision-Language-Action Autonomous Driving](https://arxiv.org/abs/2612.38559)
+
+**Authors:** Rongjing Wang, Ji Song, Hao Chen, Yanghui Lin, Liang Zheng et al. (7 authors)
+
+**Published:** 2026-12-23 | **Categories:** cs.CV | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "vision-language-action" in title; code repo; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.38559) | [PDF](https://arxiv.org/pdf/2612.38559) | [Code](https://github.com/AFARI-Research/ReTranDrive)
+
+<details>
+<summary>Abstract</summary>
+
+Autonomous driving policies are commonly optimized by evaluating the quality of each predicted plan in isolation, despite being executed through continuous replanning. This formulation overlooks a distinct aspect of sequential decision-making: the quality of transitions between consecutive plans. As a result, a planner can produce individually high-quality trajectories while exhibiting unstable behavior over time, repeatedly altering its intended motion without a corresponding change in the scene. The missing ingredient is an explicit objective over inter-plan transitions, capturing whether su...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+ReTranDrive: A Reinforced Transition-Aware Framework for Vision-Language-Action Autonomous Driving
+
+Autonomous driving policies are commonly optimized by evaluating the quality of each predicted plan in isolation, despite being executed through continuous replanning.
+
+arXiv: https://arxiv.org/abs/2612.38559
+Code: https://github.com/AFARI-Research/ReTranDrive
 
 #VLA #robotics
 ```
@@ -1147,40 +1287,6 @@ Force/torque feedback complements vision and helps robots regulate contact in ma
 
 arXiv: https://arxiv.org/abs/2612.28978
 Code: https://github.com/Linqi-Han/ForceLab
-
-#VLA #robotics
-```
-
-</details>
-
----
-
-### [Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent](https://arxiv.org/abs/2612.37610)
-
-**Authors:** Geyi Fan, Yuji Wang, Yi Su, Tong Zhang, Shilin Ma et al. (8 authors)
-
-**Published:** 2026-12-22 | **Categories:** cs.RO, cs.AI | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "VLA" in abstract; 2 distinct keyword hits; posted in last 2 days
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.37610) | [PDF](https://arxiv.org/pdf/2612.37610)
-
-<details>
-<summary>Abstract</summary>
-
-When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment. Existing vision-language-action (VLA) task-switching methods typically lack spoken interaction, while audio-conditioned robotic systems remain limited in accounting for interaction history and physical constraints. We introduce Talk2Switch, a benchmark comprising LIBERO-Goal-Switch for non-reset task switching and Audio-Switch for spoken interaction. We define Instruction Success Rate (Instr. SR), measuring whether the revised goal is achieved and...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent
-
-When users speak to revise ongoing tasks, robots must plan from the state left by prior actions and switch tasks without resetting the environment.
-
-arXiv: https://arxiv.org/abs/2612.37610
 
 #VLA #robotics
 ```
@@ -2074,6 +2180,40 @@ arXiv: https://arxiv.org/abs/2612.27871
 
 ---
 
+### [Driving-OPD: Learning Complementary Driving Experts with Reward Variance-Aware RL and On-Policy Distillation](https://arxiv.org/abs/2612.38396)
+
+**Authors:** Zhiqi Xia, Yihuan Wang, Jinlong Hu, Yikang Zhou, Congliang Li et al. (10 authors)
+
+**Published:** 2026-12-23 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "VLA" in abstract; 2 distinct keyword hits; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.38396) | [PDF](https://arxiv.org/pdf/2612.38396)
+
+<details>
+<summary>Abstract</summary>
+
+Reinforcement learning (RL) is increasingly adopted for post-training of Vision-Language-Action (VLA) models in end-to-end autonomous driving. However, existing approaches mainly optimize a single policy, leaving the effect of different RL treatments on driving capabilities underexplored. Under structured driving rewards, we find that GRPO's variance-dependent scaling changes the relative optimization emphasis across rollout groups. Motivated by this, we introduce reward-variance-aware RL, which explores different treatments of variance-dependent scaling to induce complementary driving special...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Driving-OPD: Learning Complementary Driving Experts with Reward Variance-Aware RL and On-Policy Distillation
+
+Reinforcement learning (RL) is increasingly adopted for post-training of Vision-Language-Action (VLA) models in end-to-end autonomous driving.
+
+arXiv: https://arxiv.org/abs/2612.38396
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
 ### [InfoGainVLA: Maximizing Visual Information Gain through Action Guided Multi-View Sparsification](https://arxiv.org/abs/2612.37219)
 
 **Authors:** Wei Yao, Jing Xia, Ziwei Wang, Chuyao Wang, Shiyan Hu
@@ -2146,7 +2286,7 @@ arXiv: https://arxiv.org/abs/2612.35018
 
 **Authors:** Zhiying Du, Junke Wang, Yaobo Liang, Zhihao Sun, Jiaqi Leng et al. (11 authors)
 
-**Published:** 2026-12-20 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-20 (updated 2026-12-23) | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
 
 **Why surfaced:** "VLA" in title; 2 distinct keyword hits
 
@@ -2780,6 +2920,40 @@ GrimoDex: How Far Can Robot-Use Agents Reach in Cross-Embodiment Dexterous Manip
 Recent work has shown that robot-use agents (RUA) can develop policies for gripper-based manipulation through online exploration and recursive self-improvement (RSI).
 
 arXiv: https://arxiv.org/abs/2612.28344
+
+#VLA #robotics
+```
+
+</details>
+
+---
+
+### [Trust Region Q-Adjoint Matching on Product Manifolds for Genarative Reinforcement Learning](https://arxiv.org/abs/2612.38580)
+
+**Authors:** Wuhao Wang, Aoxiang Liu, Zhiyong Chen
+
+**Published:** 2026-12-23 | **Categories:** cs.AI, cs.LG | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "vision-language-action" in abstract; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.38580) | [PDF](https://arxiv.org/pdf/2612.38580)
+
+<details>
+<summary>Abstract</summary>
+
+With Riemannian flow matching, a vision-language-action policy can learn end-effector rotations directly on the rotation group. Improving such a policy through reinforcement learning requires a way to use its rotational flow as the reference for critic-guided updates. Direct application of Euclidean Q-adjoint matching poses two difficulties. Its Gaussian sampling rule depends on the probability path used during training, and its backward equation omits the rotation of the frame in which angular velocities are expressed. In this article, we extend trust-region Q-adjoint matching to products of...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Trust Region Q-Adjoint Matching on Product Manifolds for Genarative Reinforcement Learning
+
+With Riemannian flow matching, a vision-language-action policy can learn end-effector rotations directly on the rotation group.
+
+arXiv: https://arxiv.org/abs/2612.38580
 
 #VLA #robotics
 ```
