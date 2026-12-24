@@ -21190,5 +21190,40 @@
       "egocentric_data",
       "world_models"
     ]
+  },
+  "2612.37847": {
+    "first_seen": "2026-12-24",
+    "title": "PAVE: Prompt-Aligned Video Exploration via Training-Free Inpainting-to-Video World Model",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.37900": {
+    "first_seen": "2026-12-24",
+    "title": "Spectral Latent World Models for Cadence-Flexible Planning",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.37969": {
+    "first_seen": "2026-12-24",
+    "title": "Deep Reinforcement Learning for Planetary Exploration: Deploying IoT Networks During Descent to Titan",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.38306": {
+    "first_seen": "2026-12-24",
+    "title": "WorldRUA: Zero-Shot Robot-Use Agents with a Built-in World Model",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.38307": {
+    "first_seen": "2026-12-24",
+    "title": "MemReVeil: Agentic Predictive Multimodal Memory with Recursive Self-Improvement for Out-of-Sight Video Generation",
+    "topics": [
+      "world_models"
+    ]
   }
 }
