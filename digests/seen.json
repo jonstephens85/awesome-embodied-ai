@@ -21359,5 +21359,246 @@
     "topics": [
       "world_models"
     ]
+  },
+  "2612.39819": {
+    "first_seen": "2026-12-25",
+    "title": "SSPARC: Stable Streaming Parallel Text-to-Motion Humanoid Robot Controller",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.39999": {
+    "first_seen": "2026-12-25",
+    "title": "What Should We Collect Next? Budget-Aware Data Mixture Allocation for Policy Hill Climbing",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.40013": {
+    "first_seen": "2026-12-25",
+    "title": "Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.40092": {
+    "first_seen": "2026-12-25",
+    "title": "Blink: Efficient Egocentric Video Labeling for Robot Foundation Models",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.40159": {
+    "first_seen": "2026-12-25",
+    "title": "UniTWM: Unified Target-Centric World Modeling for Embodied Visual Tracking",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.40194": {
+    "first_seen": "2026-12-25",
+    "title": "VoxWAM: 4D Semantic Occupancy Fields for World-Action Manipulation from Multi-View RGB",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.40282": {
+    "first_seen": "2026-12-25",
+    "title": "Polarity-Aware Interactive Routing for VLA-Based Autonomous Driving",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.40330": {
+    "first_seen": "2026-12-25",
+    "title": "STARS*: Staged Agentic Robotic Disassembly System with a Self-Improving Frontier Model",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.40383": {
+    "first_seen": "2026-12-25",
+    "title": "PNEO: Pairwise Neural Energy Operators for Scalable Collision Dynamics of 3D Deformable Objects",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.40558": {
+    "first_seen": "2026-12-25",
+    "title": "SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.40587": {
+    "first_seen": "2026-12-25",
+    "title": "EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.40588": {
+    "first_seen": "2026-12-25",
+    "title": "JASPER: Joint Action-State Prediction with Embedding Regularization",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.40603": {
+    "first_seen": "2026-12-25",
+    "title": "GRAM: Geometric Relational Action Model for Robotic Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.40608": {
+    "first_seen": "2026-12-25",
+    "title": "Auriga-Atom: Hierarchical Composition of Deliberative Planners and Action Models for Bimanual Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.40652": {
+    "first_seen": "2026-12-25",
+    "title": "Inferring counterfactual traffic worlds under heterogeneous driving styles: A diverse interactive world model",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.40732": {
+    "first_seen": "2026-12-25",
+    "title": "LS-JEPA: Learning Long Short-Term Dynamics for Fast Latent Planning",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.40741": {
+    "first_seen": "2026-12-25",
+    "title": "R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.40758": {
+    "first_seen": "2026-12-25",
+    "title": "Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.40796": {
+    "first_seen": "2026-12-25",
+    "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+    "topics": [
+      "egocentric_data",
+      "vla",
+      "world_models"
+    ]
+  },
+  "2612.40834": {
+    "first_seen": "2026-12-25",
+    "title": "WorldPACE: Physically Aligned Post-Training for Reliable World Modeling",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.40879": {
+    "first_seen": "2026-12-25",
+    "title": "Applications of world models in autonomous driving",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.40948": {
+    "first_seen": "2026-12-25",
+    "title": "SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation",
+    "topics": [
+      "vla",
+      "world_models"
+    ]
+  },
+  "2612.40976": {
+    "first_seen": "2026-12-25",
+    "title": "$η_0$: On the Emergence of Robot Use Capabilities in Agentic Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.41035": {
+    "first_seen": "2026-12-25",
+    "title": "WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.41052": {
+    "first_seen": "2026-12-25",
+    "title": "PhysBarrier-WM: Division-Free Polytope Control Barriers, Stateless Antithetic Dithering, and Structure-Preserving Online World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.41074": {
+    "first_seen": "2026-12-25",
+    "title": "ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.41084": {
+    "first_seen": "2026-12-25",
+    "title": "World2Code: Rethinking the Role of Video Diffusion in Code World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.41128": {
+    "first_seen": "2026-12-25",
+    "title": "MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.41156": {
+    "first_seen": "2026-12-25",
+    "title": "Spatial World Model: Spatially Structured Latent Dynamics and Planning",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.41259": {
+    "first_seen": "2026-12-25",
+    "title": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.41273": {
+    "first_seen": "2026-12-25",
+    "title": "Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.41351": {
+    "first_seen": "2026-12-25",
+    "title": "Allo3DLM: Video-Free Motion Captioning in the Context of Environment",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.41448": {
+    "first_seen": "2026-12-25",
+    "title": "Motion World Models for Robot Control",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.41454": {
+    "first_seen": "2026-12-25",
+    "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+    "topics": [
+      "vla"
+    ]
   }
 }

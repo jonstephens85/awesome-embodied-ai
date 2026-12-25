@@ -2,9 +2,9 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-12-25 01:58 UTC
+**Last updated:** 2026-12-25 21:07 UTC
 
-**Papers shown:** 15 (relevance ≥ 2, last 7 days)
+**Papers shown:** 18 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
 
@@ -185,6 +185,40 @@ Project page: https://superstream3d.github.io
 
 ---
 
+### [Blink: Efficient Egocentric Video Labeling for Robot Foundation Models](https://arxiv.org/abs/2612.40092)
+
+**Authors:** Runyu Lu, Shenggui Li, Ang Chen, Mosharaf Chowdhury
+
+**Published:** 2026-12-23 | **Categories:** cs.RO, cs.CV, cs.LG | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric video" in title; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.40092) | [PDF](https://arxiv.org/pdf/2612.40092)
+
+<details>
+<summary>Abstract</summary>
+
+Robot foundation models are increasingly trained on egocentric video, recorded by people who wear head-mounted cameras while performing everyday tasks. The largest corpora already exceed a million hours. Before such video can be used for training, every frame must be labeled with the poses of the wearer's head and hands. Existing labeling pipelines obtain the head pose by running visual Simultaneous Localization and Mapping (SLAM) on every frame, which accounts for 74%-85% of their end-to-end time and makes their GPU cost grow linearly with the size of the corpus. We observe that SLAM is desig...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Blink: Efficient Egocentric Video Labeling for Robot Foundation Models
+
+Robot foundation models are increasingly trained on egocentric video, recorded by people who wear head-mounted cameras while performing everyday tasks.
+
+arXiv: https://arxiv.org/abs/2612.40092
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
 ### [DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation](https://arxiv.org/abs/2612.35449)
 
 **Authors:** Sharpa, :, Shuai Chen, Yiming Chen, Yiyang Chen et al. (30 authors)
@@ -291,6 +325,74 @@ Code: https://github.com/Sichao-Li/NoRA-learning
 
 ---
 
+### [Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning](https://arxiv.org/abs/2612.40758)
+
+**Authors:** Ming Yang, Lulu Tang, Zhaowei Lu, Xin Deng, Hao Ji et al. (13 authors)
+
+**Published:** 2026-12-24 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric video" in abstract; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.40758) | [PDF](https://arxiv.org/pdf/2612.40758)
+
+<details>
+<summary>Abstract</summary>
+
+Learning long-horizon whole-body loco-manipulation requires diverse, temporally coherent demonstrations that are costly to collect through humanoid teleoperation. While internet data offer a scalable alternative, effective transfer requires both visual and motion alignment with target tasks. We propose Hi-H2H, a framework that introduces task-oriented human data as an intermediate training stage between policy pretraining and real-robot post-training. We build a wearable system to synchronously capture egocentric video, whole-body motion, and hand motion during task execution, without requirin...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning
+
+Learning long-horizon whole-body loco-manipulation requires diverse, temporally coherent demonstrations that are costly to collect through humanoid teleoperation.
+
+arXiv: https://arxiv.org/abs/2612.40758
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [Allo3DLM: Video-Free Motion Captioning in the Context of Environment](https://arxiv.org/abs/2612.41351)
+
+**Authors:** Dominik Hollidt, Christian Holz
+
+**Published:** 2026-12-24 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric video" in abstract; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.41351) | [PDF](https://arxiv.org/pdf/2612.41351)
+
+<details>
+<summary>Abstract</summary>
+
+Understanding user motion in its environmental context is essential for wearable assistants that guide users through tasks or detect mistakes. Recognizing what a user is doing requires understanding their motion in relation to the environment to distinguish, for example, raising an arm from opening a cabinet. We introduce the task of environment-aware motion captioning using motion data situated in a pre-scanned, static 3D environment, without egocentric video at inference time. Our method Allo3DLM takes motion and a static environmental point cloud as input and answers questions about the use...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Allo3DLM: Video-Free Motion Captioning in the Context of Environment
+
+Understanding user motion in its environmental context is essential for wearable assistants that guide users through tasks or detect mistakes.
+
+arXiv: https://arxiv.org/abs/2612.41351
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
 ### [FIRE: Adapting Referring Video Object Segmentation to Egocentric Videos via FIlter-REfine](https://arxiv.org/abs/2612.29975)
 
 **Authors:** Keshen Zhou, Zhuqiang Lu, Yu Luo, Hui Ye, Xiu-Chuan Li et al. (8 authors)
@@ -329,7 +431,7 @@ arXiv: https://arxiv.org/abs/2612.29975
 
 **Authors:** Yifan Yang, Yanlin Jin, Bowen Yang, Yunliang Wang, Zishuo Li et al. (13 authors)
 
-**Published:** 2026-12-22 | **Categories:** cs.RO, cs.CV | **Relevance:** ★☆☆☆☆
+**Published:** 2026-12-22 (updated 2026-12-24) | **Categories:** cs.RO, cs.CV | **Relevance:** ★☆☆☆☆
 
 **Why surfaced:** "egocentric video" in abstract
 
