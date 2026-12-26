@@ -2,9 +2,9 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-12-25 21:07 UTC
+**Last updated:** 2026-12-26 01:55 UTC
 
-**Papers shown:** 18 (relevance ≥ 2, last 7 days)
+**Papers shown:** 14 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
 
@@ -37,76 +37,6 @@ Egocentric video offers a source of the real-world manipulation data to train la
 
 arXiv: https://arxiv.org/abs/2612.32243
 Project page: https://ankitala.github.io/EgoChem
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [Evaluating Situated Affordances in Egocentric Video](https://arxiv.org/abs/2612.29982)
-
-**Authors:** Jia Li, Abdullah Khajamohideen, Ngoc Thien Dang Nguyen, Damien Delgado, Feiyu Du et al. (10 authors)
-
-**Published:** 2026-12-18 | **Categories:** cs.CV | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "egocentric video" in title; 2 distinct keyword hits; project page
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.29982) | [PDF](https://arxiv.org/pdf/2612.29982) | [Project Page](https://jiali-home.github.io/egoaffordance/)
-
-<details>
-<summary>Abstract</summary>
-
-An egocentric assistant must identify which part of an object serves a person's goal, decide when the intended action is possible, and recognize when it has succeeded. We introduce EgoAffordance, a benchmark that evaluates these aspects of situated affordance understanding in first-person images and videos. The static track asks models to select or locate the parts of an object needed for different goals. It includes 3,051 questions across 1,305 images. The situated track asks whether an action is possible now or whether it has already achieved its intended outcome. We ask the same question at...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Evaluating Situated Affordances in Egocentric Video
-
-An egocentric assistant must identify which part of an object serves a person's goal, decide when the intended action is possible, and recognize when it has succeeded.
-
-arXiv: https://arxiv.org/abs/2612.29982
-Project page: https://jiali-home.github.io/egoaffordance/
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents](https://arxiv.org/abs/2612.39252)
-
-**Authors:** Qingyu Fan, Yong Wang, Lei Zhou, Jinkun Hao, Tianyu Wang et al. (10 authors)
-
-**Published:** 2026-12-23 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "egocentric human" in abstract; project page; posted in last 2 days
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.39252) | [PDF](https://arxiv.org/pdf/2612.39252) | [Project Page](https://robbyant-research.github.io/Ego2Dex/)
-
-<details>
-<summary>Abstract</summary>
-
-Collecting robot demonstrations for dexterous manipulation at scale is costly. Egocentric human demonstrations capture diverse hand-object interactions and provide scalable supervision for policy pretraining. However, transferring human hand-motion supervision to multiple robot hands requires an action interface that connects human poses with robot-specific control spaces. We present Ego2Dex, a framework that preserves human hand-pose supervision during pretraining while enabling adaptation to multiple dexterous robot hands through a shared hand latent space. Hand-specific Transformer encoders...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents
-
-Collecting robot demonstrations for dexterous manipulation at scale is costly.
-
-arXiv: https://arxiv.org/abs/2612.39252
-Project page: https://robbyant-research.github.io/Ego2Dex/
 
 #egocentric #robotlearning
 ```
@@ -185,20 +115,20 @@ Project page: https://superstream3d.github.io
 
 ---
 
-### [Blink: Efficient Egocentric Video Labeling for Robot Foundation Models](https://arxiv.org/abs/2612.40092)
+### [Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents](https://arxiv.org/abs/2612.39252)
 
-**Authors:** Runyu Lu, Shenggui Li, Ang Chen, Mosharaf Chowdhury
+**Authors:** Qingyu Fan, Yong Wang, Lei Zhou, Jinkun Hao, Tianyu Wang et al. (10 authors)
 
-**Published:** 2026-12-23 | **Categories:** cs.RO, cs.CV, cs.LG | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-23 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "egocentric video" in title; posted in last 2 days
+**Why surfaced:** "egocentric human" in abstract; project page
 
-**Links:** [arXiv](https://arxiv.org/abs/2612.40092) | [PDF](https://arxiv.org/pdf/2612.40092)
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.39252) | [PDF](https://arxiv.org/pdf/2612.39252) | [Project Page](https://robbyant-research.github.io/Ego2Dex/)
 
 <details>
 <summary>Abstract</summary>
 
-Robot foundation models are increasingly trained on egocentric video, recorded by people who wear head-mounted cameras while performing everyday tasks. The largest corpora already exceed a million hours. Before such video can be used for training, every frame must be labeled with the poses of the wearer's head and hands. Existing labeling pipelines obtain the head pose by running visual Simultaneous Localization and Mapping (SLAM) on every frame, which accounts for 74%-85% of their end-to-end time and makes their GPU cost grow linearly with the size of the corpus. We observe that SLAM is desig...
+Collecting robot demonstrations for dexterous manipulation at scale is costly. Egocentric human demonstrations capture diverse hand-object interactions and provide scalable supervision for policy pretraining. However, transferring human hand-motion supervision to multiple robot hands requires an action interface that connects human poses with robot-specific control spaces. We present Ego2Dex, a framework that preserves human hand-pose supervision during pretraining while enabling adaptation to multiple dexterous robot hands through a shared hand latent space. Hand-specific Transformer encoders...
 
 </details>
 
@@ -206,11 +136,12 @@ Robot foundation models are increasingly trained on egocentric video, recorded b
 <summary>Share</summary>
 
 ```
-Blink: Efficient Egocentric Video Labeling for Robot Foundation Models
+Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents
 
-Robot foundation models are increasingly trained on egocentric video, recorded by people who wear head-mounted cameras while performing everyday tasks.
+Collecting robot demonstrations for dexterous manipulation at scale is costly.
 
-arXiv: https://arxiv.org/abs/2612.40092
+arXiv: https://arxiv.org/abs/2612.39252
+Project page: https://robbyant-research.github.io/Ego2Dex/
 
 #egocentric #robotlearning
 ```
@@ -290,41 +221,6 @@ arXiv: https://arxiv.org/abs/2612.32128
 
 ---
 
-### [Normative Reasoning from Humans to Vision-Language Models](https://arxiv.org/abs/2612.30604)
-
-**Authors:** Sichao Li, Sai Ma, Daniel Kilov, Secil Yanik Guyot, Zhuang Li et al. (6 authors)
-
-**Published:** 2026-12-18 | **Categories:** cs.CV, cs.CL | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "first-person video" in abstract; code repo
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.30604) | [PDF](https://arxiv.org/pdf/2612.30604) | [Code](https://github.com/Sichao-Li/NoRA-learning)
-
-<details>
-<summary>Abstract</summary>
-
-Vision-language models (VLMs) can recognize what is happening in a scene yet miss what a person has reason to do next. Drawing on the philosophy of practical reasoning, moral theory, and the reasonable person standard, we ask how well VLMs can identify and justify reasonable actions in everyday situations. We present NoRA, a benchmark of 1,420 first-person video clips. Models propose candidate next actions and justify each one through a graph linking visible facts, reasons, and actions. Across 12 VLMs, models often recognize relevant facts and propose plausible actions but overlook reasonable...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Normative Reasoning from Humans to Vision-Language Models
-
-Vision-language models (VLMs) can recognize what is happening in a scene yet miss what a person has reason to do next.
-
-arXiv: https://arxiv.org/abs/2612.30604
-Code: https://github.com/Sichao-Li/NoRA-learning
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
 ### [Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning](https://arxiv.org/abs/2612.40758)
 
 **Authors:** Ming Yang, Lulu Tang, Zhaowei Lu, Xin Deng, Hao Ji et al. (13 authors)
@@ -359,6 +255,40 @@ arXiv: https://arxiv.org/abs/2612.40758
 
 ---
 
+### [Blink: Efficient Egocentric Video Labeling for Robot Foundation Models](https://arxiv.org/abs/2612.40092)
+
+**Authors:** Runyu Lu, Shenggui Li, Ang Chen, Mosharaf Chowdhury
+
+**Published:** 2026-12-23 | **Categories:** cs.RO, cs.CV, cs.LG | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric video" in title
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.40092) | [PDF](https://arxiv.org/pdf/2612.40092)
+
+<details>
+<summary>Abstract</summary>
+
+Robot foundation models are increasingly trained on egocentric video, recorded by people who wear head-mounted cameras while performing everyday tasks. The largest corpora already exceed a million hours. Before such video can be used for training, every frame must be labeled with the poses of the wearer's head and hands. Existing labeling pipelines obtain the head pose by running visual Simultaneous Localization and Mapping (SLAM) on every frame, which accounts for 74%-85% of their end-to-end time and makes their GPU cost grow linearly with the size of the corpus. We observe that SLAM is desig...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Blink: Efficient Egocentric Video Labeling for Robot Foundation Models
+
+Robot foundation models are increasingly trained on egocentric video, recorded by people who wear head-mounted cameras while performing everyday tasks.
+
+arXiv: https://arxiv.org/abs/2612.40092
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
 ### [Allo3DLM: Video-Free Motion Captioning in the Context of Environment](https://arxiv.org/abs/2612.41351)
 
 **Authors:** Dominik Hollidt, Christian Holz
@@ -385,40 +315,6 @@ Allo3DLM: Video-Free Motion Captioning in the Context of Environment
 Understanding user motion in its environmental context is essential for wearable assistants that guide users through tasks or detect mistakes.
 
 arXiv: https://arxiv.org/abs/2612.41351
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [FIRE: Adapting Referring Video Object Segmentation to Egocentric Videos via FIlter-REfine](https://arxiv.org/abs/2612.29975)
-
-**Authors:** Keshen Zhou, Zhuqiang Lu, Yu Luo, Hui Ye, Xiu-Chuan Li et al. (8 authors)
-
-**Published:** 2026-12-18 | **Categories:** cs.CV, cs.MM | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "egocentric video" in title
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.29975) | [PDF](https://arxiv.org/pdf/2612.29975)
-
-<details>
-<summary>Abstract</summary>
-
-Referring Video Object Segmentation (RVOS) models achieve strong performance on exocentric videos but suffer substantial performance degradation in egocentric videos. We find that this degradation largely stems from distinct temporal patterns in the two settings: while target objects tend to remain continuously visible with smooth changes in appearance and position in exocentric videos, they frequently disappear and reappear with abrupt changes in egocentric videos. RVOS models tend to produce false-positive predictions when targets disappear and inaccurate segmentation masks when they reappea...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-FIRE: Adapting Referring Video Object Segmentation to Egocentric Videos via FIlter-REfine
-
-Referring Video Object Segmentation (RVOS) models achieve strong performance on exocentric videos but suffer substantial performance degradation in egocentric videos.
-
-arXiv: https://arxiv.org/abs/2612.29975
 
 #egocentric #robotlearning
 ```
@@ -487,40 +383,6 @@ EgoWhale: High-Throughput Ego2Robot Data Synthesis
 Egocentric human-manipulation data has been widely used for robot task training due to its easy collection and large scale.
 
 arXiv: https://arxiv.org/abs/2612.35170
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [LociNav: Pose-Indexed Visual Caching and Retrieval for Iterative Object-Goal Navigation](https://arxiv.org/abs/2612.30051)
-
-**Authors:** Shuyao Shi, Kang G. Shin
-
-**Published:** 2026-12-18 | **Categories:** cs.RO, cs.CV | **Relevance:** ★☆☆☆☆
-
-**Why surfaced:** "egocentric video" in abstract
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.30051) | [PDF](https://arxiv.org/pdf/2612.30051)
-
-<details>
-<summary>Abstract</summary>
-
-Vision-language model (VLM) driven navigation agents process streaming egocentric video to find objects in unseen environments, yet they discard the visual features computed at each step, thus losing access to useful observations as the context budget fills. When the agent pursues consecutive goals in the same scene, this per-step forgetting wastes both the information and the computation that earlier exploration has produced. We propose LociNav, which maintains a pose-indexed store of computed visual features that grows as the agent explores. The store is organized by spatial landmarks and vi...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-LociNav: Pose-Indexed Visual Caching and Retrieval for Iterative Object-Goal Navigation
-
-Vision-language model (VLM) driven navigation agents process streaming egocentric video to find objects in unseen environments, yet they discard the visual features computed at each step, thus losing access to useful...
-
-arXiv: https://arxiv.org/abs/2612.30051
 
 #egocentric #robotlearning
 ```
