@@ -2,7 +2,7 @@
 
 Papers on world models for robotics, video prediction, interactive simulation, and planning.
 
-**Last updated:** 2026-12-27 01:05 UTC
+**Last updated:** 2026-12-27 20:23 UTC
 
 **Papers shown:** 82 (relevance ≥ 2, last 7 days)
 
