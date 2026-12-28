@@ -2,9 +2,9 @@
 
 Papers on VLAs and vision-language-action architectures for robotics.
 
-**Last updated:** 2026-12-27 20:23 UTC
+**Last updated:** 2026-12-28 01:49 UTC
 
-**Papers shown:** 68 (relevance ≥ 2, last 7 days)
+**Papers shown:** 61 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
 
@@ -774,109 +774,6 @@ Project page: https://cyanhaze.github.io/projects/AfterImage/
 
 ---
 
-### [WeavePace: Multiscale Wavelet Flow for Adaptive Action Pacing in Vision-Language-Action Models](https://arxiv.org/abs/2612.33332)
-
-**Authors:** Weiqi Li, Dianye Huang, Hao Liu, Mianjie Yu, Xuantang Xiong et al. (7 authors)
-
-**Published:** 2026-12-20 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "vision-language-action" in title; 3 distinct keyword hits
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.33332) | [PDF](https://arxiv.org/pdf/2612.33332)
-
-<details>
-<summary>Abstract</summary>
-
-Vision-language-action models trained on human demonstrations inevitably inherit human execution timing, creating a timing gap between demonstrated trajectories and robot capabilities. Existing methods either decouple timing adaptation from policy learning or restrict every action within a chunk to a fixed time interval, hindering the balance between execution efficiency and interaction precision. We introduce WeavePace, a flow-matching VLA framework that jointly predicts robot actions and their individual pace, defined as the execution interval between consecutive generated actions. Condition...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-WeavePace: Multiscale Wavelet Flow for Adaptive Action Pacing in Vision-Language-Action Models
-
-Vision-language-action models trained on human demonstrations inevitably inherit human execution timing, creating a timing gap between demonstrated trajectories and robot capabilities.
-
-arXiv: https://arxiv.org/abs/2612.33332
-
-#VLA #robotics
-```
-
-</details>
-
----
-
-### [MatVLA: Material Knowledge to Action in Vision-Language-Action Models](https://arxiv.org/abs/2612.33271)
-
-**Authors:** Minjoo Kim, Chaewon Park, Seongbeen Lee, Subin Kim, Gina Yoon et al. (8 authors)
-
-**Published:** 2026-12-20 | **Categories:** cs.RO, cs.CV | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "vision-language-action" in title; 3 distinct keyword hits
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.33271) | [PDF](https://arxiv.org/pdf/2612.33271)
-
-<details>
-<summary>Abstract</summary>
-
-When people pick up an object, the material they see shapes where the hand goes and how firmly it closes, without conscious thought. Vision-language-action (VLA) models inherit knowledge of materials from their vision-language model (VLM), yet every object is gripped with the same default force. The knowledge stays in words about whole objects, whereas a grasp needs it for each part and as a force. We present MatVLA, which delivers material knowledge to action without retraining the policy. We build a dataset of 2,742 objects with 5,772 automatically labeled parts and train adapters and heads...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-MatVLA: Material Knowledge to Action in Vision-Language-Action Models
-
-When people pick up an object, the material they see shapes where the hand goes and how firmly it closes, without conscious thought.
-
-arXiv: https://arxiv.org/abs/2612.33271
-
-#VLA #robotics
-```
-
-</details>
-
----
-
-### [NoteVLA: Vision Language Models That Take Notes for Non-Markovian Manipulation Tasks](https://arxiv.org/abs/2612.33253)
-
-**Authors:** Yaxin Zhao, Dianye Huang, Chenwei Wang, Yan Li, Zhongliang Jiang
-
-**Published:** 2026-12-20 | **Categories:** cs.CV, cs.RO | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "VLA" in abstract; 2 distinct keyword hits; project page
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.33253) | [PDF](https://arxiv.org/pdf/2612.33253) | [Project Page](https://notevla-proj.github.io/)
-
-<details>
-<summary>Abstract</summary>
-
-Most vision-language-action (VLA) models rely solely on the current observation, failing to capture the non-Markovian nature of long-horizon tasks where identical instructions and current observations demand different actions. Existing representations struggle to unify fidelity, efficiency, and interpretability, because semantic abstractions discard granular recent dynamics, full histories incur prohibitive overhead, and continuous latents remain opaque. In this work, we introduce \method, a framework that enables VLAs to actively ``take notes'' over long horizons by decoupling memory across t...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-NoteVLA: Vision Language Models That Take Notes for Non-Markovian Manipulation Tasks
-
-Most vision-language-action (VLA) models rely solely on the current observation, failing to capture the non-Markovian nature of long-horizon tasks where identical instructions and current observations demand different...
-
-arXiv: https://arxiv.org/abs/2612.33253
-Project page: https://notevla-proj.github.io/
-
-#VLA #robotics
-```
-
-</details>
-
----
-
 ### [ReTranDrive: A Reinforced Transition-Aware Framework for Vision-Language-Action Autonomous Driving](https://arxiv.org/abs/2612.38559)
 
 **Authors:** Rongjing Wang, Ji Song, Hao Chen, Yanghui Lin, Liang Zheng et al. (7 authors)
@@ -1457,74 +1354,6 @@ arXiv: https://arxiv.org/abs/2612.33811
 
 ---
 
-### [No Single Recipe: Agentic Configuration Selection for Post-Training Vision-Language-Action Policies](https://arxiv.org/abs/2612.33472)
-
-**Authors:** Zirui Li, Yujie Yan, Haoran Xu, Yangang Ren, Ziwei Liu et al. (6 authors)
-
-**Published:** 2026-12-20 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "vision-language-action" in title; 2 distinct keyword hits
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.33472) | [PDF](https://arxiv.org/pdf/2612.33472)
-
-<details>
-<summary>Abstract</summary>
-
-Supervised post-training can teach a generalist vision-language-action (VLA) policy a new task at the cost of prior skills. We present CHEF, to our knowledge the first agentic method to select post-training configurations for generalist VLA policies by estimating forgetting without rollouts. For each task, a large language model (LLM) agent proposes how to combine and tune remedies for forgetting. A fixed rule keeps candidates that match or exceed the best fixed remedy's success on development layouts. It then selects the one with the smallest rise in flow-matching loss on stored demonstration...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-No Single Recipe: Agentic Configuration Selection for Post-Training Vision-Language-Action Policies
-
-Supervised post-training can teach a generalist vision-language-action (VLA) policy a new task at the cost of prior skills.
-
-arXiv: https://arxiv.org/abs/2612.33472
-
-#VLA #robotics
-```
-
-</details>
-
----
-
-### [Intent-Aware Selective Correction for Frozen Vision-Language-Action Policies](https://arxiv.org/abs/2612.32977)
-
-**Authors:** Long Ai, Huo Cao, Zhiyuan Qi
-
-**Published:** 2026-12-20 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "vision-language-action" in title; 2 distinct keyword hits
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.32977) | [PDF](https://arxiv.org/pdf/2612.32977)
-
-<details>
-<summary>Abstract</summary>
-
-Vision-language-action (VLA) policies fine-tuned to near-perfect success on LIBERO fail when the target object is moved or the instruction names a different object. In MolmoAct2, counterfactual patching recovers a median of 93% of the scene-induced endpoint change through a narrow text-token channel, yet at the place stage the action-chunk endpoint follows a median 7.5% of the target displacement: the target information reaches the action expert but has weak control over the generated action. Correcting every action toward the target, however, disrupts skills that were working. We propose inte...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Intent-Aware Selective Correction for Frozen Vision-Language-Action Policies
-
-Vision-language-action (VLA) policies fine-tuned to near-perfect success on LIBERO fail when the target object is moved or the instruction names a different object.
-
-arXiv: https://arxiv.org/abs/2612.32977
-
-#VLA #robotics
-```
-
-</details>
-
----
-
 ### [Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections](https://arxiv.org/abs/2612.41273)
 
 **Authors:** Jiho Choi, Vijay Kumar BG, Sparsh Garg, Hyunjung Shim, Manmohan Chandraker et al. (6 authors)
@@ -1585,40 +1414,6 @@ Observing and Steering Affordance in VLA Hidden States for Spatial Robustness
 Vision-language-action (VLA) policies achieve strong performance on manipulation benchmarks, but their success rate degrades sharply once object positions drift outside the training distribution, limiting real-world d...
 
 arXiv: https://arxiv.org/abs/2612.35018
-
-#VLA #robotics
-```
-
-</details>
-
----
-
-### [TARGET-VLA: Mask-Guided Visual Retrieval for Robotic Manipulation](https://arxiv.org/abs/2612.32937)
-
-**Authors:** Zhiying Du, Junke Wang, Yaobo Liang, Zhihao Sun, Jiaqi Leng et al. (11 authors)
-
-**Published:** 2026-12-20 (updated 2026-12-23) | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "VLA" in title; 2 distinct keyword hits
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.32937) | [PDF](https://arxiv.org/pdf/2612.32937)
-
-<details>
-<summary>Abstract</summary>
-
-Vision--language--action (VLA) policies can benefit from the fine-grained object-level and geometric information encoded by pretrained vision models. A key challenge is to retrieve information relevant to the current task and interaction from their dense, scene-wide representations. To address this challenge, we introduce \textbf{TARGET-VLA}, a vision--language--action (VLA) framework that integrates dense visual features into action prediction through task-guided retrieval. It adopts SAM3 to generate object and end-effector masks from text prompts. A mask-guided query transformer (MGQT) uses...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-TARGET-VLA: Mask-Guided Visual Retrieval for Robotic Manipulation
-
-Vision--language--action (VLA) policies can benefit from the fine-grained object-level and geometric information encoded by pretrained vision models.
-
-arXiv: https://arxiv.org/abs/2612.32937
 
 #VLA #robotics
 ```
@@ -1995,40 +1790,6 @@ When Does Looking Help? Measuring Visuomotor Policies Against a Blind Floor
 Success under a perturbation is commonly read as a measure of how well a visuomotor policy uses its camera.
 
 arXiv: https://arxiv.org/abs/2612.34519
-
-#VLA #robotics
-```
-
-</details>
-
----
-
-### [An Empirical Study of Nonparametric Replay for Few-Shot Robot Manipulation](https://arxiv.org/abs/2612.33305)
-
-**Authors:** Sanghwan Jang, Hwanjo Yu
-
-**Published:** 2026-12-20 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "VLA" in abstract; 2 distinct keyword hits
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.33305) | [PDF](https://arxiv.org/pdf/2612.33305)
-
-<details>
-<summary>Abstract</summary>
-
-Despite recent advances in vision-language-action (VLA) models and world action models (WAMs), generalization to unseen tasks and environments remains challenging. In-context imitation learning (ICIL) addresses this limitation by leveraging demonstrations at test time without updating model parameters. In this work, we investigate how effectively new tasks can be performed through action retrieval and replay alone. We consider Pixel-Guided Action Replay (PAR), a nonparametric policy that retrieves and replays action chunks based on pixel-space similarity, without any visual encoder, learned pa...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-An Empirical Study of Nonparametric Replay for Few-Shot Robot Manipulation
-
-Despite recent advances in vision-language-action (VLA) models and world action models (WAMs), generalization to unseen tasks and environments remains challenging.
-
-arXiv: https://arxiv.org/abs/2612.33305
 
 #VLA #robotics
 ```

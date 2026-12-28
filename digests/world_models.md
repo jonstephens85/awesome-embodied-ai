@@ -2,9 +2,9 @@
 
 Papers on world models for robotics, video prediction, interactive simulation, and planning.
 
-**Last updated:** 2026-12-27 20:23 UTC
+**Last updated:** 2026-12-28 01:49 UTC
 
-**Papers shown:** 82 (relevance ≥ 2, last 7 days)
+**Papers shown:** 77 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
 
@@ -217,42 +217,6 @@ Causal world models enable interactive video generation under camera and action 
 arXiv: https://arxiv.org/abs/2612.35525
 Project page: https://felixyuan-yf.github.io/TRACER/
 Code: https://github.com/FelixYuan-YF/TRACER
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
-### [Rethinking World Models: Turning Intermediate Results into Premises](https://arxiv.org/abs/2612.35533)
-
-**Authors:** Mohan Liu
-
-**Published:** 2026-12-20 | **Categories:** cs.LG, cs.NE | **Relevance:** ★★★★☆
-
-**Why surfaced:** "world model" in title; project page; code repo
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.35533) | [PDF](https://arxiv.org/pdf/2612.35533) | [Project Page](https://3800656636.github.io/rethinking-world-models/) | [Code](https://github.com/3800656636/rethinking-world-models)
-
-<details>
-<summary>Abstract</summary>
-
-We ask how a neural network should organize its computation, and use this question to examine the design of world models. We propose an ideal state machine that can discover and evaluate intermediate propositions or representations on its own. We then train a neural network to approximate this machine directly. With about one tenth as many parameters as LeWM (1.8M versus 18M) and just one epoch of training, our model improves mean success on the generalization sets of four visual control tasks by 16.25 percentage points. Fitting the state machine to LeWM's representations also substantially im...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Rethinking World Models: Turning Intermediate Results into Premises
-
-We ask how a neural network should organize its computation, and use this question to examine the design of world models.
-
-arXiv: https://arxiv.org/abs/2612.35533
-Project page: https://3800656636.github.io/rethinking-world-models/
-Code: https://github.com/3800656636/rethinking-world-models
 
 #worldmodels #robotics
 ```
@@ -674,41 +638,6 @@ World-action models (WAMs) generate robot actions from predictions of how a scen
 
 arXiv: https://arxiv.org/abs/2612.35153
 Project page: https://theia0001.github.io/rearview/
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
-### [ChangeJEPA: Learning and Planning in the Space of Changes](https://arxiv.org/abs/2612.32781)
-
-**Authors:** Liang Yao, Fan Liu, Hongbo Lu, Xiang Gu, Yijun Shen et al. (7 authors)
-
-**Published:** 2026-12-20 | **Categories:** cs.RO, cs.CV | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "world model" in abstract; code repo; robotics / embodied focus
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.32781) | [PDF](https://arxiv.org/pdf/2612.32781) | [Code](https://github.com/1e12Leon/ChangeJEPA)
-
-<details>
-<summary>Abstract</summary>
-
-A world model for planning should focus its predictive capacity on the changes that determine whether an agent reaches its goal. Joint-embedding predictive architectures (JEPAs) abstract away pixel-level detail, yet predicting future embeddings can still reward a model for reproducing static scene features that do little to distinguish the outcomes of different actions. We theoretically show that, for a class of geometric planning tasks, predicting task-relevant changes alone is sufficient to recover the same plan rankings and optimal decisions as predicting full future states. Building on thi...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-ChangeJEPA: Learning and Planning in the Space of Changes
-
-A world model for planning should focus its predictive capacity on the changes that determine whether an agent reaches its goal.
-
-arXiv: https://arxiv.org/abs/2612.32781
-Code: https://github.com/1e12Leon/ChangeJEPA
 
 #worldmodels #robotics
 ```
@@ -1963,40 +1892,6 @@ arXiv: https://arxiv.org/abs/2612.34362
 
 ---
 
-### [How World Models Misjudge Actions: A Case Study of LeWM](https://arxiv.org/abs/2612.32755)
-
-**Authors:** Yingjie Lei
-
-**Published:** 2026-12-20 | **Categories:** cs.LG, cs.AI, cs.RO | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "world model" in title
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.32755) | [PDF](https://arxiv.org/pdf/2612.32755)
-
-<details>
-<summary>Abstract</summary>
-
-World models guide planning by comparing predicted action consequences, yet the distinctions they make need not match those that matter for execution. We study this mismatch in LeWorldModel (LeWM) across Reacher, TwoRoom, Cube, and PushT through matched candidate executions and controlled interventions on physical states, commands, scoring, and output formation. Across all four tasks, realized-endpoint scoring ranks candidates better than predicted-endpoint scoring, and interventions reveal mismatches in both directions. Cube's action encoder nearly ignores differences that move the object, wh...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-How World Models Misjudge Actions: A Case Study of LeWM
-
-World models guide planning by comparing predicted action consequences, yet the distinctions they make need not match those that matter for execution.
-
-arXiv: https://arxiv.org/abs/2612.32755
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
 ### [ForeGuard: Task-Grounded Predictive Multimodal Safety for Embodied Agents](https://arxiv.org/abs/2612.41074)
 
 **Authors:** Bohao Liao, Boyu Deng, Qipeng Song, Jin Cao, Jieling Wang et al. (6 authors)
@@ -2499,74 +2394,6 @@ WorldState: Scalable Implicit Memory for Interactive Video World Models
 Interactive video world models generate videos conditioned on user inputs and camera movements.
 
 arXiv: https://arxiv.org/abs/2612.34122
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
-### [An autoregressive latent world model for forecasting three-dimensional CO2 storage states between monitoring surveys](https://arxiv.org/abs/2612.33459)
-
-**Authors:** Chaohua Liang, Jun Matsushima
-
-**Published:** 2026-12-20 | **Categories:** physics.geo-ph, cs.LG | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "world model" in title
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.33459) | [PDF](https://arxiv.org/pdf/2612.33459)
-
-<details>
-<summary>Abstract</summary>
-
-An autoregressive world model for predicting the multiyear evolution of subsurface CO2 storage systems is developed and evaluated. The proposed framework learns the spatiotemporal dynamics of multiphase flow from physically consistent reservoir simulations, enabling autonomous prediction of evolving subsurface states between two observations without repeatedly solving the governing flow equations. The model is trained on 35 numerical realizations of a geologically layered, Sleipner-inspired CO2 storage system and predicts the evolution of gas saturation, pressure and gas-phase CO2 density on t...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-An autoregressive latent world model for forecasting three-dimensional CO2 storage states between monitoring surveys
-
-An autoregressive world model for predicting the multiyear evolution of subsurface CO2 storage systems is developed and evaluated.
-
-arXiv: https://arxiv.org/abs/2612.33459
-
-#worldmodels #robotics
-```
-
-</details>
-
----
-
-### [Minimally Intrusive Distribution Regularization for End-to-End Latent World Models](https://arxiv.org/abs/2612.32733)
-
-**Authors:** Zhongliang Yu, Xiqiao Zhao
-
-**Published:** 2026-12-20 | **Categories:** cs.LG | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "world model" in title
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.32733) | [PDF](https://arxiv.org/pdf/2612.32733)
-
-<details>
-<summary>Abstract</summary>
-
-End-to-end latent world models learn forward environment dynamics directly from raw pixels without decoders, rewards, or frozen vision backbones, enabling robotic planning and control. Without explicit regularization, however, joint encoder-predictor training collapses to trivial constant embeddings, so end-to-end world models typically rely on distribution regularization to prevent collapse. Because a distribution regularizer carries no dynamics semantics, this creates a fundamental conflict with forward prediction: weak constraints fail to prevent collapse, whereas overly strong constraints...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Minimally Intrusive Distribution Regularization for End-to-End Latent World Models
-
-End-to-end latent world models learn forward environment dynamics directly from raw pixels without decoders, rewards, or frozen vision backbones, enabling robotic planning and control.
-
-arXiv: https://arxiv.org/abs/2612.32733
 
 #worldmodels #robotics
 ```
