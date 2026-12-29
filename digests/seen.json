@@ -21600,5 +21600,182 @@
     "topics": [
       "vla"
     ]
+  },
+  "2612.41525": {
+    "first_seen": "2026-12-29",
+    "title": "Back to State: Explicit Physical State World Models for Continuous Control",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.41623": {
+    "first_seen": "2026-12-29",
+    "title": "3DProgramWorld: Learning Programmatic World Models for Dense 3D Dynamics",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.41737": {
+    "first_seen": "2026-12-29",
+    "title": "WareVerse: From Seeing to Interacting via Digital Twin Refinement for Warehouse Humanoids",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.41830": {
+    "first_seen": "2026-12-29",
+    "title": "Decoupling High-Frequency Kinematics from Open-Vocabulary Semantics for Egocentric Temporal Action Captioning",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.41851": {
+    "first_seen": "2026-12-29",
+    "title": "SpecAhead: Lookahead Scheduling and Speculative Decoding for Fast Autoregressive Video Diffusion",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.41875": {
+    "first_seen": "2026-12-29",
+    "title": "JoyBench 1.0: A Benchmark and Paired Egocentric Dataset for Long-Horizon Robotic Manipulation",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.41909": {
+    "first_seen": "2026-12-29",
+    "title": "DexWAR: Reliable Dexterous Manipulation via World Model-Guided Action Refinement",
+    "topics": [
+      "vla",
+      "world_models"
+    ]
+  },
+  "2612.41960": {
+    "first_seen": "2026-12-29",
+    "title": "Don't Wait for the Brain: Latency-Aware Plan Prefetching and Re-grounding for Hierarchical VLA Agents",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.41990": {
+    "first_seen": "2026-12-29",
+    "title": "Decoupled Counterfactual Action Distillation: Resolving the Debiasing-Manipulation Conflict in Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.41997": {
+    "first_seen": "2026-12-29",
+    "title": "From Trial Counts to Evidence: Effective Sample Sizes and a Reporting Standard for Real-Robot VLA Benchmarks",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.42000": {
+    "first_seen": "2026-12-29",
+    "title": "ProxyAnything: Scalable Video-to-Proxy Synthesis for Code World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.42044": {
+    "first_seen": "2026-12-29",
+    "title": "DSSF: Robust Latent State Construction for JEPA-Based Visual Planning",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.42222": {
+    "first_seen": "2026-12-29",
+    "title": "TrajScale-VLA: Trajectory Aligned Scale Autoregressive Action Generation for Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.42242": {
+    "first_seen": "2026-12-29",
+    "title": "EvoPMG-Nav: Recursive Self-Improvement for Navigation over Physical Memory Graphs",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.42367": {
+    "first_seen": "2026-12-29",
+    "title": "A Lyapunov-Based World Model Approach for Tracking-Aware Sensing-Assisted Vehicular Communication Under Random Traffic",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.42507": {
+    "first_seen": "2026-12-29",
+    "title": "Rank-JEPA: Relative Action Scoring with Latent Prediction Differences",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.42510": {
+    "first_seen": "2026-12-29",
+    "title": "Narua-0: An Agentic-Native Model for Embodied Navigation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.42533": {
+    "first_seen": "2026-12-29",
+    "title": "ThinkBackVLA: Reason What Broke, Return to the Familiar for Retraining-Free Adaptation to Compound Mid-Task Changes",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.42549": {
+    "first_seen": "2026-12-29",
+    "title": "Bringing $π_{0.5}$ to 60 Hz: Real-Time Inference for Dynamic Dexterous Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.42555": {
+    "first_seen": "2026-12-29",
+    "title": "LIBERO-Lens: Benchmarking Vision-Language-Action Models under Lens Contamination",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.42557": {
+    "first_seen": "2026-12-29",
+    "title": "Tunnel Room: Probing What JEPA World Models Preserve",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.42714": {
+    "first_seen": "2026-12-29",
+    "title": "When Can Local Planning Replace Search in World Models?",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.42774": {
+    "first_seen": "2026-12-29",
+    "title": "POINSOT: A Five-Point View of Simulation-Only Training for Humanoid Loco-Manipulation",
+    "topics": [
+      "vla",
+      "world_models"
+    ]
+  },
+  "2612.42822": {
+    "first_seen": "2026-12-29",
+    "title": "FakeVLA: A Probe for Analyzing Visual Representations for Robot Actions",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.42946": {
+    "first_seen": "2026-12-29",
+    "title": "CRANE: Training-Free Robot Manipulation with a VLM Agent, One Wrist Camera, and One Demonstration per Object",
+    "topics": [
+      "vla"
+    ]
   }
 }
