@@ -2,9 +2,9 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-12-28 01:49 UTC
+**Last updated:** 2026-12-29 00:27 UTC
 
-**Papers shown:** 11 (relevance ≥ 2, last 7 days)
+**Papers shown:** 8 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
 
@@ -45,41 +45,6 @@ Project page: https://ego4wrist.github.io/
 
 ---
 
-### [SuperStream: Incremental Superquadric Decomposition from Egocentric Videos](https://arxiv.org/abs/2612.34795)
-
-**Authors:** Giacomo Cirò, Elisabetta Fedele, Marc Pollefeys, Zuria Bauer, Chiara Plizzari
-
-**Published:** 2026-12-21 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "egocentric video" in title; project page
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.34795) | [PDF](https://arxiv.org/pdf/2612.34795) | [Project Page](https://superstream3d.github.io)
-
-<details>
-<summary>Abstract</summary>
-
-Reconstructing a scene from egocentric video requires building a coherent 3D representation from a stream of partial views. As the camera moves, newly revealed geometry must be integrated while information about regions that leave the field of view is retained. Superquadric primitives offer a compact representation of objects, but existing decomposition methods have been developed on synthetic data and to reconstruct input point clouds in a single forward pass, without accumulating information across frames. We introduce SuperStream, the first method for incremental superquadric reconstruction...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-SuperStream: Incremental Superquadric Decomposition from Egocentric Videos
-
-Reconstructing a scene from egocentric video requires building a coherent 3D representation from a stream of partial views.
-
-arXiv: https://arxiv.org/abs/2612.34795
-Project page: https://superstream3d.github.io
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
 ### [Ego2Dex: Learning Dexterous Manipulation through Shared Human-Robot Hand Latents](https://arxiv.org/abs/2612.39252)
 
 **Authors:** Qingyu Fan, Yong Wang, Lei Zhou, Jinkun Hao, Tianyu Wang et al. (10 authors)
@@ -107,41 +72,6 @@ Collecting robot demonstrations for dexterous manipulation at scale is costly.
 
 arXiv: https://arxiv.org/abs/2612.39252
 Project page: https://robbyant-research.github.io/Ego2Dex/
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation](https://arxiv.org/abs/2612.35449)
-
-**Authors:** Sharpa, :, Shuai Chen, Yiming Chen, Yiyang Chen et al. (30 authors)
-
-**Published:** 2026-12-21 | **Categories:** cs.RO, cs.AI | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "egocentric video" in abstract; project page
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.35449) | [PDF](https://arxiv.org/pdf/2612.35449) | [Project Page](https://dexwla.github.io)
-
-<details>
-<summary>Abstract</summary>
-
-Agentic robotics extends the capabilities of vision-language models (VLMs) from the digital realm to the physical world. However, directly relying on VLMs for physical execution often incurs high computational overhead and leads to open-loop control, which is particularly problematic in dexterous manipulation. We advocate for a two-level architecture for agentic dexterous manipulation, with a general-purpose VLM for semantic reasoning and an embodied foundation model for reactive physical control, and instantiate the latter as a Dexterous World-Language-Action (DexWLA) model. We design DexWLA...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation
-
-Agentic robotics extends the capabilities of vision-language models (VLMs) from the digital realm to the physical world.
-
-arXiv: https://arxiv.org/abs/2612.35449
-Project page: https://dexwla.github.io
 
 #egocentric #robotlearning
 ```
@@ -244,40 +174,6 @@ Touch-AoE: Joint Tactile and Geometric Modeling of Egocentric Hand Manipulation
 Human egocentric video captures dexterous manipulation at scale.
 
 arXiv: https://arxiv.org/abs/2612.37032
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [EgoWhale: High-Throughput Ego2Robot Data Synthesis](https://arxiv.org/abs/2612.35170)
-
-**Authors:** Qijun He, Youcheng Fang, Binghua Ren, Mingqi Yuan, Jiayu Chen
-
-**Published:** 2026-12-21 | **Categories:** cs.LG, cs.RO | **Relevance:** ★☆☆☆☆
-
-**Why surfaced:** "egocentric human" in abstract
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.35170) | [PDF](https://arxiv.org/pdf/2612.35170)
-
-<details>
-<summary>Abstract</summary>
-
-Egocentric human-manipulation data has been widely used for robot task training due to its easy collection and large scale. However, the graphical gap between human arms and robots has led to worse training performance. To bridge this gap, a pipeline has been built to convert egocentric human data to synthesized robot data, but this serial execution pipeline cannot efficiently and continuously process the large-scale data stream. To establish a sustainable data processing pipeline and accelerate it, we present EgoWhale, a high-throughput pipeline that combines asynchronous pipeline parallelism...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-EgoWhale: High-Throughput Ego2Robot Data Synthesis
-
-Egocentric human-manipulation data has been widely used for robot task training due to its easy collection and large scale.
-
-arXiv: https://arxiv.org/abs/2612.35170
 
 #egocentric #robotlearning
 ```
