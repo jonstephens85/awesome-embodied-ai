@@ -2,11 +2,47 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-12-29 04:03 UTC
+**Last updated:** 2026-12-29 22:00 UTC
 
-**Papers shown:** 9 (relevance ≥ 2, last 7 days)
+**Papers shown:** 13 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
+
+---
+
+### [TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose](https://arxiv.org/abs/2612.44071)
+
+**Authors:** Zhuoyu Wu, Wenhui Ou, Yixing Zhang, Dongjun Wu, Xuhong Qiu et al. (13 authors)
+
+**Published:** 2026-12-28 | **Categories:** cs.CV, cs.RO | **Relevance:** ★★★★☆
+
+**Why surfaced:** "egocentric video" in abstract; project page; code repo; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.44071) | [PDF](https://arxiv.org/pdf/2612.44071) | [Project Page](https://reaganwu.github.io/TouchOrPose) | [Code](https://github.com/ReaganWu/TouchOrPose)
+
+<details>
+<summary>Abstract</summary>
+
+Robots increasingly learn from human video, which shows how hands move but not how hard they press. Vision-to-touch models promise to supply this missing signal by predicting pressure from egocentric video. Yet it is unclear whether what they predict is touch at all. Pressure is correlated with hand pose, since a closed hand usually presses, so a model can score well by reading pose alone. Current metrics cannot tell the difference: on EgoTouch, one constant map per hand earns 66% of the best model's overlap score. We present TouchOrPose, a diagnostic benchmark that tests whether predicted tou...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose
+
+Robots increasingly learn from human video, which shows how hands move but not how hard they press.
+
+arXiv: https://arxiv.org/abs/2612.44071
+Project page: https://reaganwu.github.io/TouchOrPose
+Code: https://github.com/ReaganWu/TouchOrPose
+
+#egocentric #robotlearning
+```
+
+</details>
 
 ---
 
@@ -71,6 +107,109 @@ Wrist-mounted observations provide detailed visual information about hand-object
 
 arXiv: https://arxiv.org/abs/2612.37306
 Project page: https://ego4wrist.github.io/
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [Video Diffusion Models as Critics: Learning 3D Hand Reconstruction from Unlabeled Video](https://arxiv.org/abs/2612.43640)
+
+**Authors:** Zhexin Liang, Yuxi Wang, Wenqi Ouyang, Xingang Pan
+
+**Published:** 2026-12-27 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric video" in abstract; project page; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.43640) | [PDF](https://arxiv.org/pdf/2612.43640) | [Project Page](https://zhexinliang.github.io/CriticHand_page/)
+
+<details>
+<summary>Abstract</summary>
+
+We propose CriticHand, a method for learning 3D hand reconstruction from unlabeled video by exploiting the spatial understanding of video diffusion models. Existing hand reconstruction models rely heavily on large-scale datasets acquired with specialized capture systems or annotated through costly manual effort and optimization. Annotation inaccuracies and differences across capture setups can limit their generalization. We show that a frozen video diffusion model conditioned on the predicted hands can serve as a differentiable critic that is sensitive to both the 2D location and the depth of...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Video Diffusion Models as Critics: Learning 3D Hand Reconstruction from Unlabeled Video
+
+We propose CriticHand, a method for learning 3D hand reconstruction from unlabeled video by exploiting the spatial understanding of video diffusion models.
+
+arXiv: https://arxiv.org/abs/2612.43640
+Project page: https://zhexinliang.github.io/CriticHand_page/
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [Gamma-Zero ($γ_0$): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.44265)
+
+**Authors:** Jiakun Zheng, Zehao Yu, Feng Jian, Jiyuan Shi, Chenjia Bai et al. (6 authors)
+
+**Published:** 2026-12-28 | **Categories:** cs.RO, cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric video" in abstract; 2 distinct keyword hits; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.44265) | [PDF](https://arxiv.org/pdf/2612.44265)
+
+<details>
+<summary>Abstract</summary>
+
+Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse tasks and environments remains challenging, particularly given the cost of collecting large-scale whole-body demonstrations. In this report, we present $γ_0$, a coarse-to-fine world-action model for humanoid whole-body loco-manipulation. Our approach builds on the observation that the same hand-object interaction can be realized through different whole-body motions. This flexibility allows us to lea...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Gamma-Zero ($γ_0$): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation
+
+Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects.
+
+arXiv: https://arxiv.org/abs/2612.44265
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [EgoTUI: Egocentric Tactile Universal Interface from Human to Humanoid](https://arxiv.org/abs/2612.44148)
+
+**Authors:** Junhang Wei, Wenjia Li, Chaofan Zhang, Ziming Dou, Wenkai Xie et al. (15 authors)
+
+**Published:** 2026-12-28 | **Categories:** cs.RO, cs.AI | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric human" in abstract; 2 distinct keyword hits; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.44148) | [PDF](https://arxiv.org/pdf/2612.44148)
+
+<details>
+<summary>Abstract</summary>
+
+Egocentric human video scales dexterous manipulation data collection yet lacks the high-dimensional tactile sensing needed for contact-rich tasks. Parallel-jaw grippers and bulky visuotactile sensors make data collection with bare hands unfeasible, whereas tactile gloves and exoskeletons provide only sparse or scalar tactile measurements while obscuring hand appearance. EgoTUI is an egocentric vision-tactile infrastructure designed to acquire high-dimensional tactile signals without compromising egocentric visual observation or human-robot hardware parity. EgoTUI centers on the Imprint Tactile...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+EgoTUI: Egocentric Tactile Universal Interface from Human to Humanoid
+
+Egocentric human video scales dexterous manipulation data collection yet lacks the high-dimensional tactile sensing needed for contact-rich tasks.
+
+arXiv: https://arxiv.org/abs/2612.44148
 
 #egocentric #robotlearning
 ```

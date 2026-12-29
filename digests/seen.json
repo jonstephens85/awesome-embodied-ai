@@ -21777,5 +21777,279 @@
     "topics": [
       "vla"
     ]
+  },
+  "2612.43021": {
+    "first_seen": "2026-12-29",
+    "title": "MidRobo: Verifiable Data Synthesis and Mid-Training for Embodied Coding Agents",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.43096": {
+    "first_seen": "2026-12-29",
+    "title": "Giving LLM Agents a Body: Zero-Shot Whole-Body Operation of Humanoid Robots",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.43170": {
+    "first_seen": "2026-12-29",
+    "title": "CounterPhys: Benchmarking Physical Intuition in Multi-Mechanism Counterfactual Video Reasoning",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.43201": {
+    "first_seen": "2026-12-29",
+    "title": "MoEAD: Efficient Heterogeneous Behavior Mixture-of-Experts for Real-Time End-to-End Diffusion Driving",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.43209": {
+    "first_seen": "2026-12-29",
+    "title": "Perceive, Remember, Respond: Towards Interactive Streaming Video Generation",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.43260": {
+    "first_seen": "2026-12-29",
+    "title": "DexTacMimic: Toward Long-Horizon Dexterous Manipulation via Touch World Modeling",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.43281": {
+    "first_seen": "2026-12-29",
+    "title": "Evaluating Real-Time Generalist Gaming Agents Across a Massive Number of Games",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.43389": {
+    "first_seen": "2026-12-29",
+    "title": "Sci-Universe: Scaling Verifiable Scientific Environments via Trajectory Rewinding",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.43411": {
+    "first_seen": "2026-12-29",
+    "title": "From VLA to WAM: Rethinking Hardware Architecture Design for Embodied AI",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.43483": {
+    "first_seen": "2026-12-29",
+    "title": "Ananke-WorldModel via Contractive 4D Lorentz Dynamics",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.43532": {
+    "first_seen": "2026-12-29",
+    "title": "FARVLA: A Force-Aligned Real2Sim2Real Pipeline with Residual Reinforcement Learning for Force-Aware VLA Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.43639": {
+    "first_seen": "2026-12-29",
+    "title": "PointmapVLA: Scaling Robot Learning with Robot-Centric Pointmaps",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.43640": {
+    "first_seen": "2026-12-29",
+    "title": "Video Diffusion Models as Critics: Learning 3D Hand Reconstruction from Unlabeled Video",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.43759": {
+    "first_seen": "2026-12-29",
+    "title": "The Laboratory as a World Model: An Agentic Physical AI Platform for Science",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.43772": {
+    "first_seen": "2026-12-29",
+    "title": "Relay Forcing: Real-Time Streaming Video Generation at 1.58 NFE",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.43794": {
+    "first_seen": "2026-12-29",
+    "title": "Do Physical World Models Get Interventions Right? Exact Counterfactual Tests in Fission and Fusion",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.44071": {
+    "first_seen": "2026-12-29",
+    "title": "TouchOrPose: Auditing Whether Vision-to-Touch Models See Force or Only Hand Pose",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.44148": {
+    "first_seen": "2026-12-29",
+    "title": "EgoTUI: Egocentric Tactile Universal Interface from Human to Humanoid",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.44217": {
+    "first_seen": "2026-12-29",
+    "title": "Knowing Without Expecting: V-JEPA 2 Encodes What Agents Believe but Does Not Predict With It",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.44233": {
+    "first_seen": "2026-12-29",
+    "title": "Harnessing General Foundation Models as World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.44265": {
+    "first_seen": "2026-12-29",
+    "title": "Gamma-Zero ($γ_0$): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.44304": {
+    "first_seen": "2026-12-29",
+    "title": "Paidex: Dense Interaction Caption is All You Need",
+    "topics": [
+      "egocentric_data",
+      "vla"
+    ]
+  },
+  "2612.44319": {
+    "first_seen": "2026-12-29",
+    "title": "Depth-Only Adaptation of a Pretrained Vision-Language-Action Model via Paired RGB-Depth Images",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.44350": {
+    "first_seen": "2026-12-29",
+    "title": "XMan-VLA: Training and Execution Recipesfor Everyday Humanoid Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.44398": {
+    "first_seen": "2026-12-29",
+    "title": "Mochi 2: Scaling Next-Frame Prediction for Generalist Robot Intelligence",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.44403": {
+    "first_seen": "2026-12-29",
+    "title": "ACA: Adaptive Action Chunking for Efficient Vision-Language-Action Asynchronous Inference",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.44465": {
+    "first_seen": "2026-12-29",
+    "title": "CAPO: Real-World Reinforcement Learning for VLA via Corrective Adjoint Policy Optimization",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.44518": {
+    "first_seen": "2026-12-29",
+    "title": "CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.44547": {
+    "first_seen": "2026-12-29",
+    "title": "When Do World Models Get \"What If\" Right? Auditing Self-Imagined Interventions via Checkpoint-Forked Rung-2 CATE",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.44595": {
+    "first_seen": "2026-12-29",
+    "title": "GameLoop: Recurrent Decision Model for Real-Time Visual Game Control",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.44596": {
+    "first_seen": "2026-12-29",
+    "title": "RoboNCAP: Would Your Robot Brake for a Hand? Contact, Recovery and Indirect Risk in Robot Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.44705": {
+    "first_seen": "2026-12-29",
+    "title": "RoboFlywheel: Towards a Data-Centric Foundation for Embodied AI",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.44851": {
+    "first_seen": "2026-12-29",
+    "title": "MXI-Heft: Outcome-Driven Dexterous Control from Incomplete Intents",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.44923": {
+    "first_seen": "2026-12-29",
+    "title": "The Shipwrecked Sailor's Challenge: 15 Questions that Spatial Mapping Theories Should Support",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.45040": {
+    "first_seen": "2026-12-29",
+    "title": "AlphaBrain 2.0: A Brain-Inspired Embodied Foundation Model with Ultra-Long Memory and Safe Control",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.45075": {
+    "first_seen": "2026-12-29",
+    "title": "Gamification Is All You Need",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.45130": {
+    "first_seen": "2026-12-29",
+    "title": "S$^2$Ctrl: Speculative Steering for Non-Blocking VLA Control",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.45358": {
+    "first_seen": "2026-12-29",
+    "title": "MimicDuo: Co-Designed Differentiable Physics and Policy Learning for General Humanoid Motion Tracking in Minutes",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.45377": {
+    "first_seen": "2026-12-29",
+    "title": "PodeRUA: Pointing and Coding Turn Small VLMs into Robot-Use Agents",
+    "topics": [
+      "vla"
+    ]
   }
 }
