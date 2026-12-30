@@ -22100,5 +22100,167 @@
     "topics": [
       "vla"
     ]
+  },
+  "2612.45971": {
+    "first_seen": "2026-12-30",
+    "title": "God-Hand: An Egocentric Hand Tracking Framework for Inaccurate Bounding-Box Labels",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.45982": {
+    "first_seen": "2026-12-30",
+    "title": "One Action Protocol for All Robots",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.46009": {
+    "first_seen": "2026-12-30",
+    "title": "Failure-Driven Flywheel",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.46016": {
+    "first_seen": "2026-12-30",
+    "title": "Patch2Fly: Aligning Visual Tokens with Action Space for Aerial Vision-Language Navigation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.46019": {
+    "first_seen": "2026-12-30",
+    "title": "Idle-Frame Removal Can Erase Gripper Events: A Data-Export Pitfall in Vision-Language-Action Fine-Tuning",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.46047": {
+    "first_seen": "2026-12-30",
+    "title": "TCR-ARM: Tactile Context Representation and Action Refinement for Contact-Rich Robotic Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.46121": {
+    "first_seen": "2026-12-30",
+    "title": "SimpleAD: Exploring Temporal Modeling in Scene-Centric End-to-End Autonomous Driving",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.46165": {
+    "first_seen": "2026-12-30",
+    "title": "Two Birds, One Token: A Shared Representation for Unified World Modeling and Policy Learning in Minecraft",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.46224": {
+    "first_seen": "2026-12-30",
+    "title": "BAAI REAL: A Unified Evaluation Framework for Physical AI in Real-World Applications",
+    "topics": [
+      "vla",
+      "world_models"
+    ]
+  },
+  "2612.46243": {
+    "first_seen": "2026-12-30",
+    "title": "AlterVLA: A Vision-Language-Action Model with Latent Temporal Change Prediction for Autonomous Driving",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.46275": {
+    "first_seen": "2026-12-30",
+    "title": "Deixis: Following Counterfactual Robot Instructions through Two Points",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.46477": {
+    "first_seen": "2026-12-30",
+    "title": "When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.46521": {
+    "first_seen": "2026-12-30",
+    "title": "DuoFrame: Steering Vision-Language-Action Models Towards Robust Spatial Grounding",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.46525": {
+    "first_seen": "2026-12-30",
+    "title": "OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.46574": {
+    "first_seen": "2026-12-30",
+    "title": "RegICL: In-Context Robot Learning with Region-Level Retrieval",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.46670": {
+    "first_seen": "2026-12-30",
+    "title": "Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.46774": {
+    "first_seen": "2026-12-30",
+    "title": "Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.46896": {
+    "first_seen": "2026-12-30",
+    "title": "When and How to Apply Visual Instructions for Vision-Language-Action Models",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.46933": {
+    "first_seen": "2026-12-30",
+    "title": "Neural Network Programming Across Architectures and Modalities",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.46951": {
+    "first_seen": "2026-12-30",
+    "title": "CompWorld: Compositional Action Control for Video World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.47064": {
+    "first_seen": "2026-12-30",
+    "title": "Discovering Efficient Formulas from Code World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.47093": {
+    "first_seen": "2026-12-30",
+    "title": "MixWorld: Sim-and-Real Co-Training for Robotic World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.47118": {
+    "first_seen": "2026-12-30",
+    "title": "PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State",
+    "topics": [
+      "world_models"
+    ]
   }
 }

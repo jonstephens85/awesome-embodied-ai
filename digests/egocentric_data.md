@@ -2,9 +2,9 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-12-30 02:19 UTC
+**Last updated:** 2026-12-30 21:49 UTC
 
-**Papers shown:** 9 (relevance ≥ 2, last 7 days)
+**Papers shown:** 11 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
 
@@ -38,6 +38,41 @@ Robots increasingly learn from human video, which shows how hands move but not h
 arXiv: https://arxiv.org/abs/2612.44071
 Project page: https://reaganwu.github.io/TouchOrPose
 Code: https://github.com/ReaganWu/TouchOrPose
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [Gamma-Zero ($γ_0$): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.44265)
+
+**Authors:** Jiakun Zheng, Zehao Yu, Feng Jian, Jiyuan Shi, Chenjia Bai et al. (6 authors)
+
+**Published:** 2026-12-28 (updated 2026-12-29) | **Categories:** cs.RO, cs.CV | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "egocentric video" in abstract; 2 distinct keyword hits; project page; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.44265) | [PDF](https://arxiv.org/pdf/2612.44265) | [Project Page](https://gamma0-robotics.github.io/)
+
+<details>
+<summary>Abstract</summary>
+
+Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse tasks and environments remains challenging, particularly given the cost of collecting large-scale whole-body demonstrations. In this report, we present $γ_0$, a coarse-to-fine world-action model for humanoid whole-body loco-manipulation. Our approach builds on the observation that the same hand-object interaction can be realized through different whole-body motions. This flexibility allows us to lea...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Gamma-Zero ($γ_0$): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation
+
+Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects.
+
+arXiv: https://arxiv.org/abs/2612.44265
+Project page: https://gamma0-robotics.github.io/
 
 #egocentric #robotlearning
 ```
@@ -80,20 +115,20 @@ arXiv: https://arxiv.org/abs/2612.41875
 
 ---
 
-### [Gamma-Zero ($γ_0$): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation](https://arxiv.org/abs/2612.44265)
+### [God-Hand: An Egocentric Hand Tracking Framework for Inaccurate Bounding-Box Labels](https://arxiv.org/abs/2612.45971)
 
-**Authors:** Jiakun Zheng, Zehao Yu, Feng Jian, Jiyuan Shi, Chenjia Bai et al. (6 authors)
+**Authors:** Dae Hyeon Choe, Eunji Lim, Woojin Lee, Taejoon Park
 
-**Published:** 2026-12-28 | **Categories:** cs.RO, cs.CV | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-29 | **Categories:** cs.CV, cs.LG | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "egocentric video" in abstract; 2 distinct keyword hits; posted in last 2 days
+**Why surfaced:** "egocentric video" in abstract; code repo; posted in last 2 days
 
-**Links:** [arXiv](https://arxiv.org/abs/2612.44265) | [PDF](https://arxiv.org/pdf/2612.44265)
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.45971) | [PDF](https://arxiv.org/pdf/2612.45971) | [Code](https://github.com/dablro12/GodHand)
 
 <details>
 <summary>Abstract</summary>
 
-Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects. Learning such coordination across diverse tasks and environments remains challenging, particularly given the cost of collecting large-scale whole-body demonstrations. In this report, we present $γ_0$, a coarse-to-fine world-action model for humanoid whole-body loco-manipulation. Our approach builds on the observation that the same hand-object interaction can be realized through different whole-body motions. This flexibility allows us to lea...
+Hand detection and tracking in egocentric video are crucial for medical applications such as surgery and emergency care. However, challenges such as noisy labels, occlusions, and rapid hand movements can hinder model performance. This study proposes God-Hand, an efficient hand-tracking framework using a glove classifier, real-time object detection, and multi-object tracking. A uniform video downsampling method reduces computation, while a Box Trimmer handles noisy annotations. Our method ranked first in the hand-tracking task of the MICCAI Trauma THOMPSON Challenge 2025 (MOTA 0.5088 on the hid...
 
 </details>
 
@@ -101,11 +136,12 @@ Humanoid whole-body loco-manipulation requires continuous coordination between h
 <summary>Share</summary>
 
 ```
-Gamma-Zero ($γ_0$): A Coarse-to-Fine World-Action Model for Humanoid Loco-Manipulation
+God-Hand: An Egocentric Hand Tracking Framework for Inaccurate Bounding-Box Labels
 
-Humanoid whole-body loco-manipulation requires continuous coordination between how a robot moves through its environment and how it interacts with objects.
+Hand detection and tracking in egocentric video are crucial for medical applications such as surgery and emergency care.
 
-arXiv: https://arxiv.org/abs/2612.44265
+arXiv: https://arxiv.org/abs/2612.45971
+Code: https://github.com/dablro12/GodHand
 
 #egocentric #robotlearning
 ```
@@ -210,6 +246,40 @@ We propose CriticHand, a method for learning 3D hand reconstruction from unlabel
 
 arXiv: https://arxiv.org/abs/2612.43640
 Project page: https://zhexinliang.github.io/CriticHand_page/
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [One Action Protocol for All Robots](https://arxiv.org/abs/2612.45982)
+
+**Authors:** Fengxiaoxiao Li, Chao Liang, Xu Huang, Yufeng Sun, Ke Chen et al. (9 authors)
+
+**Published:** 2026-12-29 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric human" in abstract; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.45982) | [PDF](https://arxiv.org/pdf/2612.45982)
+
+<details>
+<summary>Abstract</summary>
+
+Scaling embodied intelligence requires not only stronger foundation-model agents (System2) and policies (System1), but also a shared physical execution layer (System0) that generalizes across robots and evolves independently. Today, demonstrations and policies remain coupled to robot-specific action spaces and controllers, forcing costly per-robot adaptation and preventing control advances from benefiting existing upstream models. We present Unified-System0 (US0), a runtime framework that decouples upstream action intent from hardware actuation via an extensible 111D Action Interface. This pro...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+One Action Protocol for All Robots
+
+Scaling embodied intelligence requires not only stronger foundation-model agents (System2) and policies (System1), but also a shared physical execution layer (System0) that generalizes across robots and evolves indepe...
+
+arXiv: https://arxiv.org/abs/2612.45982
 
 #egocentric #robotlearning
 ```

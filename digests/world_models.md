@@ -2,9 +2,9 @@
 
 Papers on world models for robotics, video prediction, interactive simulation, and planning.
 
-**Last updated:** 2026-12-30 02:19 UTC
+**Last updated:** 2026-12-30 21:49 UTC
 
-**Papers shown:** 65 (relevance ≥ 2, last 7 days)
+**Papers shown:** 74 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
 
@@ -194,7 +194,7 @@ Code: https://github.com/wangpuyi/ProxyAnything
 
 **Authors:** Ayush Adarsh, Harshit Samrat, Abhay Shukla, Shivam Kumar, Devyesh Tandon et al. (6 authors)
 
-**Published:** 2026-12-23 | **Categories:** cs.AI, cs.LG | **Relevance:** ★★★★☆
+**Published:** 2026-12-23 (updated 2026-12-29) | **Categories:** cs.AI, cs.LG | **Relevance:** ★★★★☆
 
 **Why surfaced:** "world model" in title; code repo; robotics / embodied focus
 
@@ -203,7 +203,7 @@ Code: https://github.com/wangpuyi/ProxyAnything
 <details>
 <summary>Abstract</summary>
 
-Enterprise resource planning (ERP) software hides most of its state: one click can change the visible form while also moving stock or posting ledger entries in the database, so a world model of ERP software must predict both the next page and the hidden business state. We present ERP-JEPA, an action-conditioned joint-embedding world model that predicts learned latents of the next page and of the database, without generating text. We also release ERP-200k, 218,509 ERPNext transitions recorded with the database before and after every action in a self-hosted deployment with synthetic records; to...
+Enterprise software hides most of its state: one action can change the visible page while also moving stock, posting ledger entries or breaking a business rule that no page shows. A language-model agent that operates such software through its interface (a computer-use agent) learns whether a plan works only by carrying it out, and a wrong step leaves submitted documents, stock movements and ledger entries that cannot simply be undone. We present ERP-JEPA, a 19.7-million-parameter action-conditioned joint-embedding world model that reads the pages a task starts from, together with the stock and...
 
 </details>
 
@@ -213,7 +213,7 @@ Enterprise resource planning (ERP) software hides most of its state: one click c
 ```
 ERP-JEPA: A Latent World Model for Planning in Enterprise Software
 
-Enterprise resource planning (ERP) software hides most of its state: one click can change the visible form while also moving stock or posting ledger entries in the database, so a world model of ERP software must predi...
+Enterprise software hides most of its state: one action can change the visible page while also moving stock, posting ledger entries or breaking a business rule that no page shows.
 
 arXiv: https://arxiv.org/abs/2612.38630
 Code: https://github.com/RuntimeAgentlabs/ERP-JEPA
@@ -472,11 +472,46 @@ Project page: https://wuro-ai.github.io/WorldRUA/
 
 ---
 
+### [OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving](https://arxiv.org/abs/2612.46525)
+
+**Authors:** Bohan Li, Hongsi Liu, Shu Han, Baorui Peng, Hu Zhu et al. (10 authors)
+
+**Published:** 2026-12-29 | **Categories:** cs.CV | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "world model" in abstract; project page; robotics / embodied focus; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.46525) | [PDF](https://arxiv.org/pdf/2612.46525) | [Project Page](https://omninwm-fast.pages.dev/)
+
+<details>
+<summary>Abstract</summary>
+
+Driving world models typically generate video along a single ego trajectory, coupling scene evolution to the observer's viewpoint. We present OmniNWM-fast, a real-time interactive 4D driving world model that unifies action-controlled causal generation, online 4D scene reconstruction, and lightweight 3D sensor prediction. Building on OmniNWM's joint multimodal latent space and canonical Plucker ray maps, we distill a 50-step bidirectional generator into a few-step causal model with a rolling key-value cache. Staged distillation limits long-horizon drift across modalities. To sharpen RGB images...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+OmniNWM-fast: Real-Time Interactive 4D World Modeling for Autonomous Driving
+
+Driving world models typically generate video along a single ego trajectory, coupling scene evolution to the observer's viewpoint.
+
+arXiv: https://arxiv.org/abs/2612.46525
+Project page: https://omninwm-fast.pages.dev/
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
 ### [CodeWM-RL: Training a Small Language Model to Write Executable World Models from Verifier Feedback](https://arxiv.org/abs/2612.44518)
 
 **Authors:** Jiaxin Bai, Jiaxuan Xiong, Weizhi Fei, Hao Shi, Hongjun Xu et al. (15 authors)
 
-**Published:** 2026-12-28 | **Categories:** cs.LG, cs.CL | **Relevance:** ★★★☆☆
+**Published:** 2026-12-28 (updated 2026-12-29) | **Categories:** cs.LG, cs.CL | **Relevance:** ★★★☆☆
 
 **Why surfaced:** "world model" in title; code repo; posted in last 2 days
 
@@ -612,6 +647,41 @@ Code: https://github.com/danmo497/LS-JEPA
 
 ---
 
+### [Neural Network Programming Across Architectures and Modalities](https://arxiv.org/abs/2612.46933)
+
+**Authors:** Mohan Liu
+
+**Published:** 2026-12-29 | **Categories:** cs.LG, cs.AI, cs.RO | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "world model" in abstract; code repo; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.46933) | [PDF](https://arxiv.org/pdf/2612.46933) | [Code](https://github.com/3800656636/neural-network-programming)
+
+<details>
+<summary>Abstract</summary>
+
+A trained neural network contains many high-level functions that are difficult for humans to implement through conventional programming. A general mechanism for people to understand, extract, and invoke these functions directly has long been lacking. We propose a method for programming neural networks that uses techniques including unsupervised concept discovery and unpaired semantic alignment to help people understand a network's internal computations, construct new programs, and extend what the network can do. In robotics, a model trained only on individual skills used this method to perform...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Neural Network Programming Across Architectures and Modalities
+
+A trained neural network contains many high-level functions that are difficult for humans to implement through conventional programming.
+
+arXiv: https://arxiv.org/abs/2612.46933
+Code: https://github.com/3800656636/neural-network-programming
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
 ### [FlashMimic: Fast and Precise General Humanoid Motion Tracking with Model-Free RL](https://arxiv.org/abs/2612.45543)
 
 **Authors:** Zhanxiang Cao, Simiao Wang, Mingrui Yu, Jiaxi Huang, Liangyu Qin et al. (20 authors)
@@ -651,7 +721,7 @@ Project page: https://flashmimic.github.io
 
 **Authors:** Yufei Jia, Zhanxiang Cao, Simiao Wang, Zifan Wang, Meng Li et al. (9 authors)
 
-**Published:** 2026-12-28 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
+**Published:** 2026-12-28 (updated 2026-12-29) | **Categories:** cs.RO | **Relevance:** ★★★☆☆
 
 **Why surfaced:** "world model" in abstract; project page; posted in last 2 days
 
@@ -779,6 +849,76 @@ Dexterous in-hand manipulation policies enable robots to reorient objects withou
 
 arXiv: https://arxiv.org/abs/2612.39492
 Project page: https://fastwhirl.github.io/
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State](https://arxiv.org/abs/2612.47118)
+
+**Authors:** Haowen Sun, Yiwei Zhang, Ruian Zeng, Yanran Zhang, Wenzhao Zheng et al. (8 authors)
+
+**Published:** 2026-12-29 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in abstract; project page; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.47118) | [PDF](https://arxiv.org/pdf/2612.47118) | [Project Page](https://haowensun-me.github.io/panoexchange)
+
+<details>
+<summary>Abstract</summary>
+
+Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints. However, the limited coverage of individual perspective views makes it difficult to maintain global consistency across agents even when individual predictions are plausible. Our key insight is to reformulate multi-agent generation as joint prediction of an explicit shared scene state and the agents' observations. We use panoramic video since it provides context in all viewing directions while retaining the 2D frame structure used by pretrained video generators. Based on...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+PanoExchange: Consistent Multi-Agent World Modeling with a Shared Panoramic State
+
+Multi-agent world models aim to generate consistent observations of a shared, evolving environment from different viewpoints.
+
+arXiv: https://arxiv.org/abs/2612.47118
+Project page: https://haowensun-me.github.io/panoexchange
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling](https://arxiv.org/abs/2612.46670)
+
+**Authors:** Jiayuan Zhang, Zhangcheng Wang, Kaiquan Chen, Juncheng Hu, Zhenji Li et al. (8 authors)
+
+**Published:** 2026-12-29 | **Categories:** cs.AI, cs.CL | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in abstract; code repo; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.46670) | [PDF](https://arxiv.org/pdf/2612.46670) | [Code](https://github.com/theignorantt/WebGNN)
+
+<details>
+<summary>Abstract</summary>
+
+A world model-based web agent enhances its action policy by anticipating action-induced webpage state changes. Recent large language model (LLM)-based world models adopt autoregressive generation to forecast webpage variations, incurring heavy per-action latency that limits multi-candidate lookahead during web interaction. We observe that scoring an action often depends more on which Document Object Model (DOM) elements it will change or remove than on the exact content of the modified elements. In this paper, we reformulate web world modeling as node-level DOM mutation prediction. We decouple...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Structural-Content Decoupled Graph Neural Network for Efficient Web Agent World Modeling
+
+A world model-based web agent enhances its action policy by anticipating action-induced webpage state changes.
+
+arXiv: https://arxiv.org/abs/2612.46670
+Code: https://github.com/theignorantt/WebGNN
 
 #worldmodels #robotics
 ```
@@ -918,6 +1058,74 @@ Language-guided embodied visual tracking requires following a designated person 
 
 arXiv: https://arxiv.org/abs/2612.40159
 Project page: https://zjnhfut.github.io/unitwm/
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [MixWorld: Sim-and-Real Co-Training for Robotic World Models](https://arxiv.org/abs/2612.47093)
+
+**Authors:** Lei Huang, Abhay Deshpande, Samuel M. Batema, Edison Zhu, Muhammad Zubair Irshad et al. (8 authors)
+
+**Published:** 2026-12-29 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in title; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.47093) | [PDF](https://arxiv.org/pdf/2612.47093)
+
+<details>
+<summary>Abstract</summary>
+
+Action-conditioned world models require training data spanning diverse interactions and camera viewpoints to generalize reliably, yet collecting such data at scale in the real world is challenging. Physics simulators offer a scalable alternative that can generate off-nominal interactions, such as retries and inter-object contacts, across diverse camera viewpoints. In this paper, we investigate whether large-scale simulation data can complement limited real-world data for training robotic world models. We present MixWorld, a family of world models jointly trained on real-world and simulated rob...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+MixWorld: Sim-and-Real Co-Training for Robotic World Models
+
+Action-conditioned world models require training data spanning diverse interactions and camera viewpoints to generalize reliably, yet collecting such data at scale in the real world is challenging.
+
+arXiv: https://arxiv.org/abs/2612.47093
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [SimpleAD: Exploring Temporal Modeling in Scene-Centric End-to-End Autonomous Driving](https://arxiv.org/abs/2612.46121)
+
+**Authors:** Xiaoyu Li, Jiajia Fu, Xian Wu, Jianyun Xu, Chunyong Hu et al. (10 authors)
+
+**Published:** 2026-12-29 | **Categories:** cs.CV, cs.RO | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in abstract; robotics / embodied focus; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.46121) | [PDF](https://arxiv.org/pdf/2612.46121)
+
+<details>
+<summary>Abstract</summary>
+
+Temporal modeling is fundamental to end-to-end autonomous driving (E2EAD), enabling the reuse of historical context for consistent planning. Existing methods typically incorporate temporal context through bird's-eye-view (BEV) features or task-specific instance queries. In this paper, we present SimpleAD, a scene-centric and perception-free E2EAD framework that integrates latent scene prediction into a temporal driving policy. SimpleAD encodes the environment into sparse scene tokens with global context, from which a lightweight planning decoder directly predicts future waypoints. This compact...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+SimpleAD: Exploring Temporal Modeling in Scene-Centric End-to-End Autonomous Driving
+
+Temporal modeling is fundamental to end-to-end autonomous driving (E2EAD), enabling the reuse of historical context for consistent planning.
+
+arXiv: https://arxiv.org/abs/2612.46121
 
 #worldmodels #robotics
 ```
@@ -1161,6 +1369,74 @@ Predicting What Matters: Calibrated Action Risk for Accepting Latent Forecasts i
 A robot that grasps a moving object must act on where the object will be when the gripper arrives, not where the camera last saw it.
 
 arXiv: https://arxiv.org/abs/2612.38688
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [Discovering Efficient Formulas from Code World Models](https://arxiv.org/abs/2612.47064)
+
+**Authors:** Kai Ruan, Hao Sun
+
+**Published:** 2026-12-29 | **Categories:** cs.LG, cs.AI | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in title; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.47064) | [PDF](https://arxiv.org/pdf/2612.47064)
+
+<details>
+<summary>Abstract</summary>
+
+Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (GLSL). Without external asset files or precomputed lookup textures, these world modeling codes simulate classical, quantum, and relativistic physical laws directly at runtime. Yet when closed-form expressions are unknown or unstable in single-precision shaders, coding models fall back to coarse numerical loops such as Newton iteration, Riemann quadrature, and fixed-step trajectory integration. Thes...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Discovering Efficient Formulas from Code World Models
+
+Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (GLSL).
+
+arXiv: https://arxiv.org/abs/2612.47064
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [CompWorld: Compositional Action Control for Video World Models](https://arxiv.org/abs/2612.46951)
+
+**Authors:** Xuyuan Xiong, Jiwen Yu, Yao Lai, Xintao Wang, Pengfei Wan et al. (6 authors)
+
+**Published:** 2026-12-29 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in title; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.46951) | [PDF](https://arxiv.org/pdf/2612.46951)
+
+<details>
+<summary>Abstract</summary>
+
+Interactive video world models increasingly serve as controllable simulators for gaming, camera-controlled navigation, and robot manipulation, where generators must support heterogeneous actions such as keyboard commands, mouse motion, camera poses, and robot-arm trajectories. Yet existing models typically train action-specific modules in isolated representations that are difficult to combine without paired multi-action supervision. We introduce CompWorld, a framework that projects heterogeneous action streams into a text-aligned unified action space using the pretrained text space of a video...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+CompWorld: Compositional Action Control for Video World Models
+
+Interactive video world models increasingly serve as controllable simulators for gaming, camera-controlled navigation, and robot manipulation, where generators must support heterogeneous actions such as keyboard comma...
+
+arXiv: https://arxiv.org/abs/2612.46951
 
 #worldmodels #robotics
 ```
@@ -1843,6 +2119,40 @@ Fine-Tuning World Models Without Losing Their Sense of External Forces
 World models give gradients for training controllers and learn from a robot's logs what is hard to model by hand, such as wear.
 
 arXiv: https://arxiv.org/abs/2612.38820
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [Two Birds, One Token: A Shared Representation for Unified World Modeling and Policy Learning in Minecraft](https://arxiv.org/abs/2612.46165)
+
+**Authors:** Hang Yin, Zongwei Huo, Junfu Pu, Guangzhi Wang, Xiaodong Cun et al. (8 authors)
+
+**Published:** 2026-12-29 | **Categories:** cs.CV, cs.AI | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in abstract; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.46165) | [PDF](https://arxiv.org/pdf/2612.46165)
+
+<details>
+<summary>Abstract</summary>
+
+Minecraft game agents must understand how their actions change the scene and respond with low latency. Discrete autoregressive world models offer a way to predict these changes, but long token sequences limit generation efficiency, and separate image and action segments complicate parallel decoding across frames. To address these challenges, we propose a novel framework that represents visual observations and controls with shared discrete tokens. Built on a pretrained visual tokenizer, our model uses action-conditioned feature modulation to scale and shift hidden image-feature channels, incorp...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Two Birds, One Token: A Shared Representation for Unified World Modeling and Policy Learning in Minecraft
+
+Minecraft game agents must understand how their actions change the scene and respond with low latency.
+
+arXiv: https://arxiv.org/abs/2612.46165
 
 #worldmodels #robotics
 ```
