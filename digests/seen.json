@@ -22051,5 +22051,54 @@
     "topics": [
       "vla"
     ]
+  },
+  "2612.45408": {
+    "first_seen": "2026-12-30",
+    "title": "GWM-Elysium-v1: Towards Agent-Driven World Models for Real-Time Omni Streaming Interaction",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.45474": {
+    "first_seen": "2026-12-30",
+    "title": "Towards Open-World Video World Models: A Benchmark for Scene and Object Consistency and Training-Free 3D Guidance",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.45543": {
+    "first_seen": "2026-12-30",
+    "title": "FlashMimic: Fast and Precise General Humanoid Motion Tracking with Model-Free RL",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.45727": {
+    "first_seen": "2026-12-30",
+    "title": "JEPA's Last Exam: Benchmarking Decision-Relevant Distinctions in World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.45830": {
+    "first_seen": "2026-12-30",
+    "title": "LongcheerVLA-1: Gaze-Regularized Cross-Tower Conditioning for Vision-Language-Action Pretraining",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.45862": {
+    "first_seen": "2026-12-30",
+    "title": "Where and When to Steer: Training-Free Dual-Space Guidance for Vision-Language-Action Policies",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.45925": {
+    "first_seen": "2026-12-30",
+    "title": "Visually Similar, Materially Different: A Dataset for Robot Material Discrimination and Manipulation",
+    "topics": [
+      "vla"
+    ]
   }
 }
