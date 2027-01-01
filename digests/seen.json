@@ -21942,7 +21942,7 @@
   },
   "2612.44350": {
     "first_seen": "2026-12-29",
-    "title": "XMan-VLA: Training and Execution Recipesfor Everyday Humanoid Manipulation",
+    "title": "XMan-VLA: Training and Execution Recipes for Everyday Humanoid Manipulation",
     "topics": [
       "vla"
     ]
@@ -22480,6 +22480,71 @@
     "title": "AnthroVLA: Towards Human-Like Whole-Body Intelligence",
     "topics": [
       "egocentric_data"
+    ]
+  },
+  "2612.49205": {
+    "first_seen": "2027-01-01",
+    "title": "PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.49221": {
+    "first_seen": "2027-01-01",
+    "title": "SHaRe: Stereo 3D Hand Reconstruction from Egocentric Videos in the Wild",
+    "topics": [
+      "egocentric_data"
+    ]
+  },
+  "2612.49238": {
+    "first_seen": "2027-01-01",
+    "title": "Frozen Reflexes and Episodic Subgoals: Zero-Shot Hierarchical Control with a Compact JEPA",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.49308": {
+    "first_seen": "2027-01-01",
+    "title": "OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control",
+    "topics": [
+      "egocentric_data",
+      "vla",
+      "world_models"
+    ]
+  },
+  "2612.49319": {
+    "first_seen": "2027-01-01",
+    "title": "ASTER: Interaction Pretraining for Video World Simulator",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.49425": {
+    "first_seen": "2027-01-01",
+    "title": "Generalization Across Reference Sequences in Transformer-Based Quadrotor Motor Control",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.49636": {
+    "first_seen": "2027-01-01",
+    "title": "FR-Score: The Context-Dependent Decision Value of Prediction-Error Interactions in Visual World-Model Planning",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.49644": {
+    "first_seen": "2027-01-01",
+    "title": "A Budget-Adaptive Deployment Framework for On-Device Vision-Language-Action Models with Mixed Precision",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.49708": {
+    "first_seen": "2027-01-01",
+    "title": "RoGE: Benchmarking Robot Adaptation in a Changing World",
+    "topics": [
+      "vla"
     ]
   }
 }

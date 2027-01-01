@@ -2,11 +2,48 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2026-12-31 21:43 UTC
+**Last updated:** 2027-01-01 02:18 UTC
 
 **Papers shown:** 14 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
+
+---
+
+### [OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control](https://arxiv.org/abs/2612.49308)
+
+**Authors:** Zuojin Tang, Yunchuan Peng, Jingzhou You, Zeyu Guo, Yechi Liu et al. (27 authors)
+
+**Published:** 2026-12-30 | **Categories:** cs.RO, cs.AI | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "world model" in abstract; code repo; robotics / embodied focus; posted in last 2 days
+
+**Also relevant to:** Vision-Language-Action Models, World Models
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.49308) | [PDF](https://arxiv.org/pdf/2612.49308) | [Code](https://github.com/primotion-ai/OpenLAM)
+
+<details>
+<summary>Abstract</summary>
+
+Latent action models (LAMs) infer actions from visual changes between video frames, enabling robot learning from unlabeled video. We introduce OpenLAM, a family of foundation models that learn a shared latent action space across embodiments. We pretrain OpenLAM on approximately 21,968 hours of egocentric human video, robot demonstrations, and simulated interactions without action labels. Given two frames, an encoder infers a continuous latent action that a decoder uses to reconstruct the second frame from the first. To study scaling, we train four models ranging from 1B to 14B parameters on th...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control
+
+Latent action models (LAMs) infer actions from visual changes between video frames, enabling robot learning from unlabeled video.
+
+arXiv: https://arxiv.org/abs/2612.49308
+Code: https://github.com/primotion-ai/OpenLAM
+
+#egocentric #robotlearning
+```
+
+</details>
 
 ---
 
@@ -73,6 +110,40 @@ Robots increasingly learn from human video, which shows how hands move but not h
 arXiv: https://arxiv.org/abs/2612.44071
 Project page: https://reaganwu.github.io/TouchOrPose
 Code: https://github.com/ReaganWu/TouchOrPose
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [SHaRe: Stereo 3D Hand Reconstruction from Egocentric Videos in the Wild](https://arxiv.org/abs/2612.49221)
+
+**Authors:** Xinhai Chang, Ziyi Zhao, Yang Bai, Tianle Chen, Tianyi Yang et al. (9 authors)
+
+**Published:** 2026-12-30 | **Categories:** cs.CV | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "egocentric video" in title; 3 distinct keyword hits; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.49221) | [PDF](https://arxiv.org/pdf/2612.49221)
+
+<details>
+<summary>Abstract</summary>
+
+Learning robot manipulation from egocentric human videos requires accurate metric 3D hand motion. Monocular methods remain limited by depth--scale ambiguity across unseen cameras and gloved hands, whereas tightly coupled stereo trackers bind to specific disparity backbones and offer no monocular fallback. In this work, we present SHaRe, a unified framework for online metric 3D hand reconstruction from stereo and monocular egocentric video. Rather than fusing matcher-specific stereo features, SHaRe interfaces through explicit metric depth maps combined with full-frame visual context and uncerta...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+SHaRe: Stereo 3D Hand Reconstruction from Egocentric Videos in the Wild
+
+Learning robot manipulation from egocentric human videos requires accurate metric 3D hand motion.
+
+arXiv: https://arxiv.org/abs/2612.49221
 
 #egocentric #robotlearning
 ```
@@ -261,7 +332,7 @@ Project page: https://deep-vision-lab.github.io/MAD/
 
 **Published:** 2026-12-29 | **Categories:** cs.CV, cs.LG | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "egocentric video" in abstract; code repo; posted in last 2 days
+**Why surfaced:** "egocentric video" in abstract; code repo
 
 **Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.45971) | [PDF](https://arxiv.org/pdf/2612.45971) | [Code](https://github.com/dablro12/GodHand)
 
@@ -317,40 +388,6 @@ We propose CriticHand, a method for learning 3D hand reconstruction from unlabel
 
 arXiv: https://arxiv.org/abs/2612.43640
 Project page: https://zhexinliang.github.io/CriticHand_page/
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [One Action Protocol for All Robots](https://arxiv.org/abs/2612.45982)
-
-**Authors:** Fengxiaoxiao Li, Chao Liang, Xu Huang, Yufeng Sun, Ke Chen et al. (9 authors)
-
-**Published:** 2026-12-29 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "egocentric human" in abstract; posted in last 2 days
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.45982) | [PDF](https://arxiv.org/pdf/2612.45982)
-
-<details>
-<summary>Abstract</summary>
-
-Scaling embodied intelligence requires not only stronger foundation-model agents (System2) and policies (System1), but also a shared physical execution layer (System0) that generalizes across robots and evolves independently. Today, demonstrations and policies remain coupled to robot-specific action spaces and controllers, forcing costly per-robot adaptation and preventing control advances from benefiting existing upstream models. We present Unified-System0 (US0), a runtime framework that decouples upstream action intent from hardware actuation via an extensible 111D Action Interface. This pro...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-One Action Protocol for All Robots
-
-Scaling embodied intelligence requires not only stronger foundation-model agents (System2) and policies (System1), but also a shared physical execution layer (System0) that generalizes across robots and evolves indepe...
-
-arXiv: https://arxiv.org/abs/2612.45982
 
 #egocentric #robotlearning
 ```
@@ -427,20 +464,20 @@ arXiv: https://arxiv.org/abs/2612.47925
 
 ---
 
-### [Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning](https://arxiv.org/abs/2612.40758)
+### [One Action Protocol for All Robots](https://arxiv.org/abs/2612.45982)
 
-**Authors:** Ming Yang, Lulu Tang, Zhaowei Lu, Xin Deng, Hao Ji et al. (13 authors)
+**Authors:** Fengxiaoxiao Li, Chao Liang, Xu Huang, Yufeng Sun, Ke Chen et al. (9 authors)
 
-**Published:** 2026-12-24 (updated 2026-12-29) | **Categories:** cs.RO | **Relevance:** ★☆☆☆☆
+**Published:** 2026-12-29 | **Categories:** cs.RO | **Relevance:** ★☆☆☆☆
 
-**Why surfaced:** "egocentric video" in abstract
+**Why surfaced:** "egocentric human" in abstract
 
-**Links:** [arXiv](https://arxiv.org/abs/2612.40758) | [PDF](https://arxiv.org/pdf/2612.40758)
+**Links:** [arXiv](https://arxiv.org/abs/2612.45982) | [PDF](https://arxiv.org/pdf/2612.45982)
 
 <details>
 <summary>Abstract</summary>
 
-Learning long-horizon whole-body loco-manipulation requires diverse, temporally coherent demonstrations that are costly to collect through humanoid teleoperation. Human demonstrations offer an alternative, but effective transfer depends on visual and motion relevance to target tasks. We propose Hi-H2H, a framework that introduces task-oriented human-motion mid-training between policy pretraining and real-robot post-training. A wearable system synchronously captures egocentric video, whole-body motion, and hand motion during task execution without requiring a robot. We compare five supervision...
+Scaling embodied intelligence requires not only stronger foundation-model agents (System2) and policies (System1), but also a shared physical execution layer (System0) that generalizes across robots and evolves independently. Today, demonstrations and policies remain coupled to robot-specific action spaces and controllers, forcing costly per-robot adaptation and preventing control advances from benefiting existing upstream models. We present Unified-System0 (US0), a runtime framework that decouples upstream action intent from hardware actuation via an extensible 111D Action Interface. This pro...
 
 </details>
 
@@ -448,45 +485,11 @@ Learning long-horizon whole-body loco-manipulation requires diverse, temporally 
 <summary>Share</summary>
 
 ```
-Hi-H2H: Human Motion Mid-Training for Data-Efficient Humanoid Learning
+One Action Protocol for All Robots
 
-Learning long-horizon whole-body loco-manipulation requires diverse, temporally coherent demonstrations that are costly to collect through humanoid teleoperation.
+Scaling embodied intelligence requires not only stronger foundation-model agents (System2) and policies (System1), but also a shared physical execution layer (System0) that generalizes across robots and evolves indepe...
 
-arXiv: https://arxiv.org/abs/2612.40758
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [Allo3DLM: Video-Free Motion Captioning in the Context of Environment](https://arxiv.org/abs/2612.41351)
-
-**Authors:** Dominik Hollidt, Christian Holz
-
-**Published:** 2026-12-24 | **Categories:** cs.CV | **Relevance:** ★☆☆☆☆
-
-**Why surfaced:** "egocentric video" in abstract
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.41351) | [PDF](https://arxiv.org/pdf/2612.41351)
-
-<details>
-<summary>Abstract</summary>
-
-Understanding user motion in its environmental context is essential for wearable assistants that guide users through tasks or detect mistakes. Recognizing what a user is doing requires understanding their motion in relation to the environment to distinguish, for example, raising an arm from opening a cabinet. We introduce the task of environment-aware motion captioning using motion data situated in a pre-scanned, static 3D environment, without egocentric video at inference time. Our method Allo3DLM takes motion and a static environmental point cloud as input and answers questions about the use...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-Allo3DLM: Video-Free Motion Captioning in the Context of Environment
-
-Understanding user motion in its environmental context is essential for wearable assistants that guide users through tasks or detect mistakes.
-
-arXiv: https://arxiv.org/abs/2612.41351
+arXiv: https://arxiv.org/abs/2612.45982
 
 #egocentric #robotlearning
 ```
