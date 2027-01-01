@@ -2,9 +2,9 @@
 
 Papers on world models for robotics, video prediction, interactive simulation, and planning.
 
-**Last updated:** 2027-01-01 02:18 UTC
+**Last updated:** 2027-01-01 21:58 UTC
 
-**Papers shown:** 58 (relevance ≥ 2, last 7 days)
+**Papers shown:** 64 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
 
@@ -121,11 +121,11 @@ Code: https://github.com/openhe-hub/jepa-le
 
 **Authors:** Chengen Xie, Haochen Tian, Yihong Xu, Alexandre Boulch, Zhenjie Yang et al. (7 authors)
 
-**Published:** 2026-12-30 | **Categories:** cs.RO, cs.AI | **Relevance:** ★★★★☆
+**Published:** 2026-12-30 (updated 2026-12-31) | **Categories:** cs.RO, cs.AI | **Relevance:** ★★★★☆
 
 **Why surfaced:** "world model" in title; code repo; robotics / embodied focus; posted in last 2 days
 
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.48061) | [PDF](https://arxiv.org/pdf/2612.48061) | [Code](https://github.com/ChengenXie/LaGym)
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.48061) | [PDF](https://arxiv.org/pdf/2612.48061) | [Code](https://github.com/OpenDriveLab/LaGym)
 
 <details>
 <summary>Abstract</summary>
@@ -143,7 +143,7 @@ LaGym: Optimizing Autonomous Driving through Closed-Loop Interaction with Latent
 Latent world models offer an efficient way to anticipate the consequences of driving actions.
 
 arXiv: https://arxiv.org/abs/2612.48061
-Code: https://github.com/ChengenXie/LaGym
+Code: https://github.com/OpenDriveLab/LaGym
 
 #worldmodels #robotics
 ```
@@ -215,6 +215,41 @@ Code World Models use executable 3D programs to control video generation, but tr
 arXiv: https://arxiv.org/abs/2612.42000
 Project page: https://wangpuyi.github.io/ProxyAnything-page/
 Code: https://github.com/wangpuyi/ProxyAnything
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [Reversed Action Effects in Driving World Models](https://arxiv.org/abs/2612.50937)
+
+**Authors:** Jewel Benny
+
+**Published:** 2026-12-31 | **Categories:** cs.LG, cs.CV, cs.RO | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "world model" in title; code repo; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.50937) | [PDF](https://arxiv.org/pdf/2612.50937) | [Code](https://github.com/jewelben/reversed-action-effects)
+
+<details>
+<summary>Abstract</summary>
+
+World models for driving are typically trained on logs of expert drivers, and are then used to estimate the outcome of other actions. We show that such a model can learn the effect of an action with the wrong sign, which we refer to as a reversed action effect. A driver brakes when closing in on the car ahead, but a single frame only partly shows this closing speed. The model therefore attributes the effect of the speed to the action, and predicts that braking harder reduces the gap to the car ahead. In a highway simulator, the learned effect after one step is -14 times the true effect. It is...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Reversed Action Effects in Driving World Models
+
+World models for driving are typically trained on logs of expert drivers, and are then used to estimate the outcome of other actions.
+
+arXiv: https://arxiv.org/abs/2612.50937
+Code: https://github.com/jewelben/reversed-action-effects
 
 #worldmodels #robotics
 ```
@@ -365,6 +400,40 @@ Code: https://github.com/ashesh8500/local-planning-world-models
 
 ---
 
+### [LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models](https://arxiv.org/abs/2612.51122)
+
+**Authors:** Ciem Cornelissen, Sam Leroux, Pieter Simoens
+
+**Published:** 2026-12-31 | **Categories:** cs.CV, cs.AI, cs.LG | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "world model" in title; robotics / embodied focus; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.51122) | [PDF](https://arxiv.org/pdf/2612.51122)
+
+<details>
+<summary>Abstract</summary>
+
+World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two frames with a discrete code, which takes the place of the action and teaches the encoder to keep track of the agent. With labels for 1% of the episodes, LaFreeWM solves 75% of planning tasks across four benchmarks. The LeWM baseline, trained on labeled episodes alone, reaches 64 to 66%, even with a...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models
+
+World models that plan from images usually need an action label for every step of every episode.
+
+arXiv: https://arxiv.org/abs/2612.51122
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
 ### [Do Physical World Models Get Interventions Right? Exact Counterfactual Tests in Fission and Fusion](https://arxiv.org/abs/2612.43794)
 
 **Authors:** Bahumanya R G, Samrendra Roy, Kazuma Kobayashi, Syed Bahauddin Alam
@@ -427,6 +496,41 @@ Most recent works on interactive world models distill offline teachers into few-
 
 arXiv: https://arxiv.org/abs/2612.43772
 Code: https://github.com/mvp-ai-lab/Relay-Forcing
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies](https://arxiv.org/abs/2612.50734)
+
+**Authors:** Yuhao Wei, Ze Xu, Delin Ouyang, Chen Yang, Rende Cheng et al. (10 authors)
+
+**Published:** 2026-12-31 | **Categories:** cs.RO | **Relevance:** ★★★☆☆
+
+**Why surfaced:** "world model" in abstract; code repo; posted in last 2 days
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.50734) | [PDF](https://arxiv.org/pdf/2612.50734) | [Code](https://github.com/wyh-autonomy/PolarFlow)
+
+<details>
+<summary>Abstract</summary>
+
+World-action models (WAMs) leverage scenario prediction to provide flow-matching action experts with rich spatiotemporal priors for end-to-end autonomous driving. However, existing WAMs entangle scene conditioning and policy exploration with action-level noise and stochastic transitions, yielding redundant, noise-sensitive world features and limited, inefficient exploration for one-step planners. We train PolarFlow, a one-step planner, with world-guided RL that combines attraction and repulsion in control space. It aggregates multi-view dynamics into compact scene registers and injects these w...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies
+
+World-action models (WAMs) leverage scenario prediction to provide flow-matching action experts with rich spatiotemporal priors for end-to-end autonomous driving.
+
+arXiv: https://arxiv.org/abs/2612.50734
+Code: https://github.com/wyh-autonomy/PolarFlow
 
 #worldmodels #robotics
 ```
@@ -641,6 +745,40 @@ Project page: https://hybdxxw.github.io/DexTacMimic/
 
 ---
 
+### [JEPA-Loc: Learning to Track with Fewer Wireless Resources via World Models](https://arxiv.org/abs/2612.50227)
+
+**Authors:** Guangjin Pan, Zhiqiang Yuan, Minjie Tang, Lu Bai, Jeongwan Kang et al. (6 authors)
+
+**Published:** 2026-12-31 | **Categories:** eess.SP, cs.LG, cs.NI | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in title; robotics / embodied focus; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.50227) | [PDF](https://arxiv.org/pdf/2612.50227)
+
+<details>
+<summary>Abstract</summary>
+
+Continuous user equipment (UE) tracking is required by many location-based services in 5G and 6G networks, but transmitting the positioning reference signal (PRS) in every slot occupies a large amount of time-frequency resources. This raises the question of how to allocate the PRS across base stations (BSs) and slots to track the UE with fewer resources. We study this problem where a central controller decides in each slot how many subcarriers each BS uses for the PRS, with the goal of minimizing a weighted sum of the PRS cost and the tracking error. We formulate it as a partially observable M...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+JEPA-Loc: Learning to Track with Fewer Wireless Resources via World Models
+
+Continuous user equipment (UE) tracking is required by many location-based services in 5G and 6G networks, but transmitting the positioning reference signal (PRS) in every slot occupies a large amount of time-frequenc...
+
+arXiv: https://arxiv.org/abs/2612.50227
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
 ### [S$^2$-JEPA: Self-Indexed Slots for Reconstruction-Free Structured World Models](https://arxiv.org/abs/2612.48468)
 
 **Authors:** Zeqiang Zhang, Zhao Yang, Julian Zeitler, Fabian Wurzberger, Maximilian Otte et al. (10 authors)
@@ -737,6 +875,40 @@ An executable world model is a program that simulates how an environment respond
 
 arXiv: https://arxiv.org/abs/2612.44518
 Code: https://github.com/HKBU-KnowComp/CodeWM-RL
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
+### [One Objective Is Not Enough: Benchmarking Complementary Learning Objectives for Robust World Models](https://arxiv.org/abs/2612.49893)
+
+**Authors:** Shubh Garg, Divyansh Pandey, Kapil Wanaskar, Aman Chadha, Vinija Jain et al. (7 authors)
+
+**Published:** 2026-12-31 | **Categories:** cs.CV, cs.RO | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in title; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.49893) | [PDF](https://arxiv.org/pdf/2612.49893)
+
+<details>
+<summary>Abstract</summary>
+
+We introduce a diagnostic benchmark and controlled multi-objective training framework to characterize the role of complementary learning objectives in nuisance-robust world models. First, diagnostic evaluation reveals systematic confounding: a large pretrained video world model (V-JEPA 2) ranks lighting changes above moved objects after camera rotation (AUC 0.40), while seven prediction-based objectives trained with one architecture reach at most 0.55 AUC on revisits. Second, an identifiability proposition with explicit rank and nuisance-coverage assumptions, tested by a pre-registered simulat...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+One Objective Is Not Enough: Benchmarking Complementary Learning Objectives for Robust World Models
+
+We introduce a diagnostic benchmark and controlled multi-objective training framework to characterize the role of complementary learning objectives in nuisance-robust world models.
+
+arXiv: https://arxiv.org/abs/2612.49893
 
 #worldmodels #robotics
 ```
@@ -1025,6 +1197,40 @@ arXiv: https://arxiv.org/abs/2612.41909
 
 ---
 
+### [Ontology World Models](https://arxiv.org/abs/2612.50332)
+
+**Authors:** Jingyuan Wang, Dayan Pan, Lin William Cong, Xiaojian Wang
+
+**Published:** 2026-12-31 | **Categories:** cs.AI | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "world model" in title; posted in last 2 days
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.50332) | [PDF](https://arxiv.org/pdf/2612.50332)
+
+<details>
+<summary>Abstract</summary>
+
+Large language model (LLM) agents are increasingly capable of reasoning, tool use, and multi-step task execution, yet their reliability in external environments remains limited by the lack of an explicit, unified representation of the world in which they operate. Existing approaches expose environmental information through prompts, tool descriptions, retrieval, protocols, and experience, leaving the global structure, operational constraints, and boundaries of the agent-accessible world largely implicit. We introduce Ontology World Models (OWMs), a framework that repositions ontology from a sem...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+Ontology World Models
+
+Large language model (LLM) agents are increasingly capable of reasoning, tool use, and multi-step task execution, yet their reliability in external environments remains limited by the lack of an explicit, unified repr...
+
+arXiv: https://arxiv.org/abs/2612.50332
+
+#worldmodels #robotics
+```
+
+</details>
+
+---
+
 ### [COMB:A Factorized Object-Centric World Model, and What Its Structure Buys a Policy](https://arxiv.org/abs/2612.48739)
 
 **Authors:** Stefano Ferraro, Akihiro Nakano, Tal Daniel, Masahiro Suzuki, Yutaka Matsuo
@@ -1303,7 +1509,7 @@ arXiv: https://arxiv.org/abs/2612.42044
 
 **Authors:** Bingsheng Wei, Ziqing Zhou, Yuning Chen, Yuanjun Zhou, Zhongxue Gan et al. (6 authors)
 
-**Published:** 2026-12-30 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-30 (updated 2026-12-31) | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
 
 **Why surfaced:** "world model" in abstract; posted in last 2 days
 
@@ -1335,9 +1541,9 @@ arXiv: https://arxiv.org/abs/2612.48252
 
 ### [MixWorld: Sim-and-Real Co-Training for Robotic World Models](https://arxiv.org/abs/2612.47093)
 
-**Authors:** Lei Huang, Abhay Deshpande, Samuel M. Batema, Edison Zhu, Muhammad Zubair Irshad et al. (8 authors)
+**Authors:** Lei Huang, Abhay Deshpande, Samuel M. Bateman, Edison Zhu, Muhammad Zubair Irshad et al. (8 authors)
 
-**Published:** 2026-12-29 | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
+**Published:** 2026-12-29 (updated 2026-12-31) | **Categories:** cs.RO | **Relevance:** ★★☆☆☆
 
 **Why surfaced:** "world model" in title
 

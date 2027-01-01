@@ -21735,6 +21735,13 @@
       "vla"
     ]
   },
+  "2612.42551": {
+    "first_seen": "2027-01-01",
+    "title": "Masonry Dojo: Benchmarking Precision Robotic Manipulation Using Chalk Lines as Spatial References",
+    "topics": [
+      "vla"
+    ]
+  },
   "2612.42555": {
     "first_seen": "2026-12-29",
     "title": "LIBERO-Lens: Benchmarking Vision-Language-Action Models under Lens Contamination",
@@ -22545,6 +22552,147 @@
     "title": "RoGE: Benchmarking Robot Adaptation in a Changing World",
     "topics": [
       "vla"
+    ]
+  },
+  "2612.49893": {
+    "first_seen": "2027-01-01",
+    "title": "One Objective Is Not Enough: Benchmarking Complementary Learning Objectives for Robust World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.49912": {
+    "first_seen": "2027-01-01",
+    "title": "Driving Through Wildfire Smoke: Closed-Loop Benchmarking and Failure Diagnosis of Vision-Language-Action Models for Autonomous Driving",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.49918": {
+    "first_seen": "2027-01-01",
+    "title": "From Actions to Consequences: Consequence-Grounded Action Latents with Test-Time Alignment for Robot Policies",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.49995": {
+    "first_seen": "2027-01-01",
+    "title": "MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.50045": {
+    "first_seen": "2027-01-01",
+    "title": "ConCap: Constraint- and Capability-Aware Brain-Cerebellum Collaboration for Robotic Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.50227": {
+    "first_seen": "2027-01-01",
+    "title": "JEPA-Loc: Learning to Track with Fewer Wireless Resources via World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.50263": {
+    "first_seen": "2027-01-01",
+    "title": "ARMS: Alarm-triggered Routing with Matched Supervision for Frozen Vision-Language-Action Policies",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.50332": {
+    "first_seen": "2027-01-01",
+    "title": "Ontology World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.50474": {
+    "first_seen": "2027-01-01",
+    "title": "L$^2$WAM: Looped Latent World Action Models with Warm-Start Replanning for Manipulation",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.50536": {
+    "first_seen": "2027-01-01",
+    "title": "FlowTether: Online Policy Distillation for Flow-Matching Vision-Language-Action Models under Nested Drift",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.50583": {
+    "first_seen": "2027-01-01",
+    "title": "SnakeVLA: A Vision-Language-Action Model for Snake Robots",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.50598": {
+    "first_seen": "2027-01-01",
+    "title": "Serving π0.5 on One Intel Arc Pro B70: Accuracy, Latency and Moving Scenes",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.50662": {
+    "first_seen": "2027-01-01",
+    "title": "StateKV: Visibility-Aware KV Cache Management for Vision-Language-Action Policies",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.50728": {
+    "first_seen": "2027-01-01",
+    "title": "LFO-BTG: A Symbolic Connection Approach for Decoupling Probabilistic VLM Planning and Execution via First-Principles Skills and Typed Behavior Trees",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.50734": {
+    "first_seen": "2027-01-01",
+    "title": "PolarFlow: World-Guided Reinforcement Learning via Attraction and Repulsion for One-Step Driving Policies",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.50937": {
+    "first_seen": "2027-01-01",
+    "title": "Reversed Action Effects in Driving World Models",
+    "topics": [
+      "world_models"
+    ]
+  },
+  "2612.51021": {
+    "first_seen": "2027-01-01",
+    "title": "CFG-DAgger: Learning from Corrections, Steering Away from Mistakes",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.51061": {
+    "first_seen": "2027-01-01",
+    "title": "Evolving Physics Simulators via Next-Frame Prediction with Agent Swarms",
+    "topics": [
+      "vla",
+      "world_models"
+    ]
+  },
+  "2612.51119": {
+    "first_seen": "2027-01-01",
+    "title": "It Takes Two: Learning from Replayed Robot Failures via Proactive and Reactive Takeovers",
+    "topics": [
+      "vla"
+    ]
+  },
+  "2612.51122": {
+    "first_seen": "2027-01-01",
+    "title": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+    "topics": [
+      "world_models"
     ]
   }
 }

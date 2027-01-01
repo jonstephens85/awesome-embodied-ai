@@ -2,7 +2,7 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2027-01-01 02:18 UTC
+**Last updated:** 2027-01-01 21:58 UTC
 
 **Papers shown:** 14 (relevance ≥ 2, last 7 days)
 
@@ -261,7 +261,7 @@ Project page: https://gamma0-robotics.github.io/
 
 **Authors:** Dongjiang Li, Chenshuo Wang, Yang Zhang, Zimu Han, Wenshuo Zhou et al. (18 authors)
 
-**Published:** 2026-12-25 | **Categories:** cs.RO, cs.CV | **Relevance:** ★★★☆☆
+**Published:** 2026-12-25 (updated 2026-12-31) | **Categories:** cs.RO, cs.CV | **Relevance:** ★★★☆☆
 
 **Why surfaced:** "egocentric dataset" in title; 3 distinct keyword hits
 
