@@ -2,83 +2,11 @@
 
 Papers on egocentric / first-person video datasets and learning robot or embodied skills from human-centric data.
 
-**Last updated:** 2027-01-01 21:58 UTC
+**Last updated:** 2027-01-02 02:19 UTC
 
-**Papers shown:** 14 (relevance ≥ 2, last 7 days)
+**Papers shown:** 13 (relevance ≥ 2, last 7 days)
 
 [Dashboard](../docs/index.html) · [What's new](latest.md) · [Back to Home](../README.md)
-
----
-
-### [OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control](https://arxiv.org/abs/2612.49308)
-
-**Authors:** Zuojin Tang, Yunchuan Peng, Jingzhou You, Zeyu Guo, Yechi Liu et al. (27 authors)
-
-**Published:** 2026-12-30 | **Categories:** cs.RO, cs.AI | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "world model" in abstract; code repo; robotics / embodied focus; posted in last 2 days
-
-**Also relevant to:** Vision-Language-Action Models, World Models
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.49308) | [PDF](https://arxiv.org/pdf/2612.49308) | [Code](https://github.com/primotion-ai/OpenLAM)
-
-<details>
-<summary>Abstract</summary>
-
-Latent action models (LAMs) infer actions from visual changes between video frames, enabling robot learning from unlabeled video. We introduce OpenLAM, a family of foundation models that learn a shared latent action space across embodiments. We pretrain OpenLAM on approximately 21,968 hours of egocentric human video, robot demonstrations, and simulated interactions without action labels. Given two frames, an encoder infers a continuous latent action that a decoder uses to reconstruct the second frame from the first. To study scaling, we train four models ranging from 1B to 14B parameters on th...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control
-
-Latent action models (LAMs) infer actions from visual changes between video frames, enabling robot learning from unlabeled video.
-
-arXiv: https://arxiv.org/abs/2612.49308
-Code: https://github.com/primotion-ai/OpenLAM
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [AnthroVLA: Towards Human-Like Whole-Body Intelligence](https://arxiv.org/abs/2612.49157)
-
-**Authors:** Xuchuan Chen, Zekun Qi, Yintianrun Zhang, Ruixi Yu, Dairu Liu et al. (14 authors)
-
-**Published:** 2026-12-30 | **Categories:** cs.RO, cs.AI, cs.CV | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "egocentric human" in abstract; 2 distinct keyword hits; project page; posted in last 2 days
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.49157) | [PDF](https://arxiv.org/pdf/2612.49157) | [Project Page](https://galaxygeneralrobotics.github.io/anthrovla/)
-
-<details>
-<summary>Abstract</summary>
-
-Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We present AnthroVLA, a humanoid loco-manipulation system aimed at human-like WBI. Since a task constrains the body only through hand-object contact and foot placement, its high-level policy, System 1 (S1), p...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-AnthroVLA: Towards Human-Like Whole-Body Intelligence
-
-Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion.
-
-arXiv: https://arxiv.org/abs/2612.49157
-Project page: https://galaxygeneralrobotics.github.io/anthrovla/
-
-#egocentric #robotlearning
-```
-
-</details>
 
 ---
 
@@ -118,20 +46,22 @@ Code: https://github.com/ReaganWu/TouchOrPose
 
 ---
 
-### [SHaRe: Stereo 3D Hand Reconstruction from Egocentric Videos in the Wild](https://arxiv.org/abs/2612.49221)
+### [OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control](https://arxiv.org/abs/2612.49308)
 
-**Authors:** Xinhai Chang, Ziyi Zhao, Yang Bai, Tianle Chen, Tianyi Yang et al. (9 authors)
+**Authors:** Zuojin Tang, Yunchuan Peng, Jingzhou You, Zeyu Guo, Yechi Liu et al. (27 authors)
 
-**Published:** 2026-12-30 | **Categories:** cs.CV | **Relevance:** ★★★☆☆
+**Published:** 2026-12-30 | **Categories:** cs.RO, cs.AI | **Relevance:** ★★★☆☆
 
-**Why surfaced:** "egocentric video" in title; 3 distinct keyword hits; posted in last 2 days
+**Why surfaced:** "world model" in abstract; code repo; robotics / embodied focus
 
-**Links:** [arXiv](https://arxiv.org/abs/2612.49221) | [PDF](https://arxiv.org/pdf/2612.49221)
+**Also relevant to:** Vision-Language-Action Models, World Models
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.49308) | [PDF](https://arxiv.org/pdf/2612.49308) | [Code](https://github.com/primotion-ai/OpenLAM)
 
 <details>
 <summary>Abstract</summary>
 
-Learning robot manipulation from egocentric human videos requires accurate metric 3D hand motion. Monocular methods remain limited by depth--scale ambiguity across unseen cameras and gloved hands, whereas tightly coupled stereo trackers bind to specific disparity backbones and offer no monocular fallback. In this work, we present SHaRe, a unified framework for online metric 3D hand reconstruction from stereo and monocular egocentric video. Rather than fusing matcher-specific stereo features, SHaRe interfaces through explicit metric depth maps combined with full-frame visual context and uncerta...
+Latent action models (LAMs) infer actions from visual changes between video frames, enabling robot learning from unlabeled video. We introduce OpenLAM, a family of foundation models that learn a shared latent action space across embodiments. We pretrain OpenLAM on approximately 21,968 hours of egocentric human video, robot demonstrations, and simulated interactions without action labels. Given two frames, an encoder infers a continuous latent action that a decoder uses to reconstruct the second frame from the first. To study scaling, we train four models ranging from 1B to 14B parameters on th...
 
 </details>
 
@@ -139,11 +69,12 @@ Learning robot manipulation from egocentric human videos requires accurate metri
 <summary>Share</summary>
 
 ```
-SHaRe: Stereo 3D Hand Reconstruction from Egocentric Videos in the Wild
+OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control
 
-Learning robot manipulation from egocentric human videos requires accurate metric 3D hand motion.
+Latent action models (LAMs) infer actions from visual changes between video frames, enabling robot learning from unlabeled video.
 
-arXiv: https://arxiv.org/abs/2612.49221
+arXiv: https://arxiv.org/abs/2612.49308
+Code: https://github.com/primotion-ai/OpenLAM
 
 #egocentric #robotlearning
 ```
@@ -152,55 +83,20 @@ arXiv: https://arxiv.org/abs/2612.49221
 
 ---
 
-### [PHOIR: Point-Based Hand-Object Interaction Reconstruction in World Space from Egocentric Videos](https://arxiv.org/abs/2612.48124)
+### [AnthroVLA: Towards Human-Like Whole-Body Intelligence](https://arxiv.org/abs/2612.49157)
 
-**Authors:** Jiahe Zhu, Boyao Zhou, Shunyuan Zheng, Yujun Shen, Jing Tian et al. (7 authors)
-
-**Published:** 2026-12-30 | **Categories:** cs.CV | **Relevance:** ★★★☆☆
-
-**Why surfaced:** "egocentric video" in title; project page; posted in last 2 days
-
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.48124) | [PDF](https://arxiv.org/pdf/2612.48124) | [Project Page](https://zjh21.github.io/PHOIR/)
-
-<details>
-<summary>Abstract</summary>
-
-We present Point-based Hand-Object Interaction Reconstruction (PHOIR), which recovers 3D Hand-Object Interaction (HOI) in world space from monocular egocentric videos. Recent state-of-the-art methods align hands and objects with 2D image evidence through heavy test-time optimization and reduce observed 3D geometry to an auxiliary cue. Instead, we build on a 3D reconstruction foundation model and ground HOI reconstruction in the hand and object geometry. Specifically, we design a transformer model to predict hand landmarks and complete partial object points into topology-consistent point clouds...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-PHOIR: Point-Based Hand-Object Interaction Reconstruction in World Space from Egocentric Videos
-
-We present Point-based Hand-Object Interaction Reconstruction (PHOIR), which recovers 3D Hand-Object Interaction (HOI) in world space from monocular egocentric videos.
-
-arXiv: https://arxiv.org/abs/2612.48124
-Project page: https://zjh21.github.io/PHOIR/
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
-### [WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model](https://arxiv.org/abs/2612.48085)
-
-**Authors:** Guanjie Chen, Runjia Qian, Zile Wang, Kai Zou, Jiaxing Li et al. (28 authors)
+**Authors:** Xuchuan Chen, Zekun Qi, Yintianrun Zhang, Ruixi Yu, Dairu Liu et al. (14 authors)
 
 **Published:** 2026-12-30 | **Categories:** cs.RO, cs.AI, cs.CV | **Relevance:** ★★★☆☆
 
-**Why surfaced:** "egocentric video" in abstract; project page; posted in last 2 days
+**Why surfaced:** "egocentric human" in abstract; 2 distinct keyword hits; project page
 
-**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.48085) | [PDF](https://arxiv.org/pdf/2612.48085) | [Project Page](https://guanjiechen118.github.io/WeaveWAM/)
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.49157) | [PDF](https://arxiv.org/pdf/2612.49157) | [Project Page](https://galaxygeneralrobotics.github.io/anthrovla/)
 
 <details>
 <summary>Abstract</summary>
 
-Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation. Yet weaving them faces moving head versus fixed robot cameras, unstructured narrations and articulated hands versus grippers and heterogeneous actions, and future-video latency before acting. We present WeaveWAM, a ~31B causal WAM pre-trained and mid-trained exclusively on publicly available open-source and open-access data, coupling a sparse video backbone with a compact action expert under asymmetric block-causal attention that separ...
+Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion. Humans, in contrast, show whole-body intelligence (WBI): spatially, they coordinate the whole body to accomplish a task, and temporally, they move smoothly and continuously. We present AnthroVLA, a humanoid loco-manipulation system aimed at human-like WBI. Since a task constrains the body only through hand-object contact and foot placement, its high-level policy, System 1 (S1), p...
 
 </details>
 
@@ -208,12 +104,12 @@ Scaling generalist world action models (WAMs) has outgrown robot teleoperation a
 <summary>Share</summary>
 
 ```
-WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model
+AnthroVLA: Towards Human-Like Whole-Body Intelligence
 
-Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation.
+Humanoid loco-manipulation systems have steadily improved in task success, yet on real robots their motion often remains jerky, pauses between action chunks, and deviates from the planned trajectory during locomotion.
 
-arXiv: https://arxiv.org/abs/2612.48085
-Project page: https://guanjiechen118.github.io/WeaveWAM/
+arXiv: https://arxiv.org/abs/2612.49157
+Project page: https://galaxygeneralrobotics.github.io/anthrovla/
 
 #egocentric #robotlearning
 ```
@@ -257,20 +153,20 @@ Project page: https://gamma0-robotics.github.io/
 
 ---
 
-### [JoyBench 1.0: A Benchmark and Paired Egocentric Dataset for Long-Horizon Robotic Manipulation](https://arxiv.org/abs/2612.41875)
+### [SHaRe: Stereo 3D Hand Reconstruction from Egocentric Videos in the Wild](https://arxiv.org/abs/2612.49221)
 
-**Authors:** Dongjiang Li, Chenshuo Wang, Yang Zhang, Zimu Han, Wenshuo Zhou et al. (18 authors)
+**Authors:** Xinhai Chang, Ziyi Zhao, Yang Bai, Tianle Chen, Tianyi Yang et al. (9 authors)
 
-**Published:** 2026-12-25 (updated 2026-12-31) | **Categories:** cs.RO, cs.CV | **Relevance:** ★★★☆☆
+**Published:** 2026-12-30 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "egocentric dataset" in title; 3 distinct keyword hits
+**Why surfaced:** "egocentric video" in title; 3 distinct keyword hits
 
-**Links:** [arXiv](https://arxiv.org/abs/2612.41875) | [PDF](https://arxiv.org/pdf/2612.41875)
+**Links:** [arXiv](https://arxiv.org/abs/2612.49221) | [PDF](https://arxiv.org/pdf/2612.49221)
 
 <details>
 <summary>Abstract</summary>
 
-Long-horizon robotic manipulation requires coordinating sequential interactions across diverse objects, evolving physical states, and multiple work areas, yet existing benchmarks rarely unify scalable, reproducible simulation with real-world egocentric human demonstrations. Leveraging JD Cloud's real-world scenarios and resources, we introduce JoyBench, a simulation benchmark paired with a large-scale egocentric dataset for long-horizon household manipulation. JoyBench defines 20 multistage tasks spanning fixed-base, single-room mobile, and cross-room mobile manipulation. To support scalable d...
+Learning robot manipulation from egocentric human videos requires accurate metric 3D hand motion. Monocular methods remain limited by depth--scale ambiguity across unseen cameras and gloved hands, whereas tightly coupled stereo trackers bind to specific disparity backbones and offer no monocular fallback. In this work, we present SHaRe, a unified framework for online metric 3D hand reconstruction from stereo and monocular egocentric video. Rather than fusing matcher-specific stereo features, SHaRe interfaces through explicit metric depth maps combined with full-frame visual context and uncerta...
 
 </details>
 
@@ -278,11 +174,81 @@ Long-horizon robotic manipulation requires coordinating sequential interactions 
 <summary>Share</summary>
 
 ```
-JoyBench 1.0: A Benchmark and Paired Egocentric Dataset for Long-Horizon Robotic Manipulation
+SHaRe: Stereo 3D Hand Reconstruction from Egocentric Videos in the Wild
 
-Long-horizon robotic manipulation requires coordinating sequential interactions across diverse objects, evolving physical states, and multiple work areas, yet existing benchmarks rarely unify scalable, reproducible si...
+Learning robot manipulation from egocentric human videos requires accurate metric 3D hand motion.
 
-arXiv: https://arxiv.org/abs/2612.41875
+arXiv: https://arxiv.org/abs/2612.49221
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [PHOIR: Point-Based Hand-Object Interaction Reconstruction in World Space from Egocentric Videos](https://arxiv.org/abs/2612.48124)
+
+**Authors:** Jiahe Zhu, Boyao Zhou, Shunyuan Zheng, Yujun Shen, Jing Tian et al. (7 authors)
+
+**Published:** 2026-12-30 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric video" in title; project page
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.48124) | [PDF](https://arxiv.org/pdf/2612.48124) | [Project Page](https://zjh21.github.io/PHOIR/)
+
+<details>
+<summary>Abstract</summary>
+
+We present Point-based Hand-Object Interaction Reconstruction (PHOIR), which recovers 3D Hand-Object Interaction (HOI) in world space from monocular egocentric videos. Recent state-of-the-art methods align hands and objects with 2D image evidence through heavy test-time optimization and reduce observed 3D geometry to an auxiliary cue. Instead, we build on a 3D reconstruction foundation model and ground HOI reconstruction in the hand and object geometry. Specifically, we design a transformer model to predict hand landmarks and complete partial object points into topology-consistent point clouds...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+PHOIR: Point-Based Hand-Object Interaction Reconstruction in World Space from Egocentric Videos
+
+We present Point-based Hand-Object Interaction Reconstruction (PHOIR), which recovers 3D Hand-Object Interaction (HOI) in world space from monocular egocentric videos.
+
+arXiv: https://arxiv.org/abs/2612.48124
+Project page: https://zjh21.github.io/PHOIR/
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model](https://arxiv.org/abs/2612.48085)
+
+**Authors:** Guanjie Chen, Runjia Qian, Zile Wang, Kai Zou, Jiaxing Li et al. (28 authors)
+
+**Published:** 2026-12-30 | **Categories:** cs.RO, cs.AI, cs.CV | **Relevance:** ★★☆☆☆
+
+**Why surfaced:** "egocentric video" in abstract; project page
+
+**Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.48085) | [PDF](https://arxiv.org/pdf/2612.48085) | [Project Page](https://guanjiechen118.github.io/WeaveWAM/)
+
+<details>
+<summary>Abstract</summary>
+
+Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation. Yet weaving them faces moving head versus fixed robot cameras, unstructured narrations and articulated hands versus grippers and heterogeneous actions, and future-video latency before acting. We present WeaveWAM, a ~31B causal WAM pre-trained and mid-trained exclusively on publicly available open-source and open-access data, coupling a sparse video backbone with a compact action expert under asymmetric block-causal attention that separ...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+WeaveWAM: Weaving Public Human and Robotic Data into a Causal World Action Model
+
+Scaling generalist world action models (WAMs) has outgrown robot teleoperation alone, making public human, handheld, and robotic videos a compelling foundation.
+
+arXiv: https://arxiv.org/abs/2612.48085
+Project page: https://guanjiechen118.github.io/WeaveWAM/
 
 #egocentric #robotlearning
 ```
@@ -297,7 +263,7 @@ arXiv: https://arxiv.org/abs/2612.41875
 
 **Published:** 2026-12-30 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
 
-**Why surfaced:** "egocentric dataset" in abstract; project page; posted in last 2 days
+**Why surfaced:** "egocentric dataset" in abstract; project page
 
 **Links:** 🔗 [arXiv](https://arxiv.org/abs/2612.47990) | [PDF](https://arxiv.org/pdf/2612.47990) | [Project Page](https://deep-vision-lab.github.io/MAD/)
 
@@ -430,40 +396,6 @@ arXiv: https://arxiv.org/abs/2612.44148
 
 ---
 
-### [EgoHID: Video-based Human Identification from an Egocentric Perspective](https://arxiv.org/abs/2612.47925)
-
-**Authors:** Shiwen Cao, Chuanfu Shen, Zirui Zhou, Lingfei Li, Manuel J. Marín-Jiménez et al. (6 authors)
-
-**Published:** 2026-12-30 | **Categories:** cs.CV | **Relevance:** ★★☆☆☆
-
-**Why surfaced:** "egocentric human" in abstract; posted in last 2 days
-
-**Links:** [arXiv](https://arxiv.org/abs/2612.47925) | [PDF](https://arxiv.org/pdf/2612.47925)
-
-<details>
-<summary>Abstract</summary>
-
-Embodied robots extend human identification from fixed cameras to locating and identifying a target user online in crowds. Perceiving crowds from a moving egocentric view brings three challenges: invisible faces, clothing changes, and frequent occlusions. Image-based person search locates and identifies targets in scenes, but relies on single-frame appearance and fails under these challenges. Video-based methods accumulate clothes-invariant shape and motion cues across frames, yet existing video ReID and gait methods only match pre-cropped clips without multi-person localization, as prior data...
-
-</details>
-
-<details>
-<summary>Share</summary>
-
-```
-EgoHID: Video-based Human Identification from an Egocentric Perspective
-
-Embodied robots extend human identification from fixed cameras to locating and identifying a target user online in crowds.
-
-arXiv: https://arxiv.org/abs/2612.47925
-
-#egocentric #robotlearning
-```
-
-</details>
-
----
-
 ### [One Action Protocol for All Robots](https://arxiv.org/abs/2612.45982)
 
 **Authors:** Fengxiaoxiao Li, Chao Liang, Xu Huang, Yufeng Sun, Ke Chen et al. (9 authors)
@@ -490,6 +422,40 @@ One Action Protocol for All Robots
 Scaling embodied intelligence requires not only stronger foundation-model agents (System2) and policies (System1), but also a shared physical execution layer (System0) that generalizes across robots and evolves indepe...
 
 arXiv: https://arxiv.org/abs/2612.45982
+
+#egocentric #robotlearning
+```
+
+</details>
+
+---
+
+### [EgoHID: Video-based Human Identification from an Egocentric Perspective](https://arxiv.org/abs/2612.47925)
+
+**Authors:** Shiwen Cao, Chuanfu Shen, Zirui Zhou, Lingfei Li, Manuel J. Marín-Jiménez et al. (6 authors)
+
+**Published:** 2026-12-30 | **Categories:** cs.CV | **Relevance:** ★☆☆☆☆
+
+**Why surfaced:** "egocentric human" in abstract
+
+**Links:** [arXiv](https://arxiv.org/abs/2612.47925) | [PDF](https://arxiv.org/pdf/2612.47925)
+
+<details>
+<summary>Abstract</summary>
+
+Embodied robots extend human identification from fixed cameras to locating and identifying a target user online in crowds. Perceiving crowds from a moving egocentric view brings three challenges: invisible faces, clothing changes, and frequent occlusions. Image-based person search locates and identifies targets in scenes, but relies on single-frame appearance and fails under these challenges. Video-based methods accumulate clothes-invariant shape and motion cues across frames, yet existing video ReID and gait methods only match pre-cropped clips without multi-person localization, as prior data...
+
+</details>
+
+<details>
+<summary>Share</summary>
+
+```
+EgoHID: Video-based Human Identification from an Egocentric Perspective
+
+Embodied robots extend human identification from fixed cameras to locating and identifying a target user online in crowds.
+
+arXiv: https://arxiv.org/abs/2612.47925
 
 #egocentric #robotlearning
 ```
